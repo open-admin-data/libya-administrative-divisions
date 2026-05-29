@@ -1,0 +1,632 @@
+[
+  {
+    "id": "LY0318088_abu-kadcod",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابو قدقود",
+      "en": "Abu Kadcod",
+      "slug": "abu-kadcod"
+    },
+    "code": {
+      "id": "LY0318088_abu-kadcod",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318088",
+      "level": 3,
+      "name": {
+        "local": "إدري الشاطئ",
+        "en": "Adiri",
+        "slug": "adiri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318088",
+        "level": 3,
+        "name": {
+          "local": "إدري الشاطئ",
+          "en": "Adiri",
+          "slug": "adiri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.444",
+      "lon": "13.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318088_abu-salim",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أبو سليم",
+      "en": "Abu Salim",
+      "slug": "abu-salim"
+    },
+    "code": {
+      "id": "LY0318088_abu-salim",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318088",
+      "level": 3,
+      "name": {
+        "local": "إدري الشاطئ",
+        "en": "Adiri",
+        "slug": "adiri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318088",
+        "level": 3,
+        "name": {
+          "local": "إدري الشاطئ",
+          "en": "Adiri",
+          "slug": "adiri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.444",
+      "lon": "13.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318088_brguen",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "برقن",
+      "en": "Brguen",
+      "slug": "brguen"
+    },
+    "code": {
+      "id": "LY0318088_brguen",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318088",
+      "level": 3,
+      "name": {
+        "local": "إدري الشاطئ",
+        "en": "Adiri",
+        "slug": "adiri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318088",
+        "level": 3,
+        "name": {
+          "local": "إدري الشاطئ",
+          "en": "Adiri",
+          "slug": "adiri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.548",
+      "lon": "13.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318088_edri",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ادري",
+      "en": "Edri",
+      "slug": "edri"
+    },
+    "code": {
+      "id": "LY0318088_edri",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318088",
+      "level": 3,
+      "name": {
+        "local": "إدري الشاطئ",
+        "en": "Adiri",
+        "slug": "adiri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318088",
+        "level": 3,
+        "name": {
+          "local": "إدري الشاطئ",
+          "en": "Adiri",
+          "slug": "adiri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.5",
+      "lon": "13.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318088_ein-el-machachia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عين المشاشية",
+      "en": "Ein el Machachia",
+      "slug": "ein-el-machachia"
+    },
+    "code": {
+      "id": "LY0318088_ein-el-machachia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318088",
+      "level": 3,
+      "name": {
+        "local": "إدري الشاطئ",
+        "en": "Adiri",
+        "slug": "adiri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318088",
+        "level": 3,
+        "name": {
+          "local": "إدري الشاطئ",
+          "en": "Adiri",
+          "slug": "adiri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.444",
+      "lon": "13.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318088_ketah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قطة",
+      "en": "Ketah",
+      "slug": "ketah"
+    },
+    "code": {
+      "id": "LY0318088_ketah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318088",
+      "level": 3,
+      "name": {
+        "local": "إدري الشاطئ",
+        "en": "Adiri",
+        "slug": "adiri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318088",
+        "level": 3,
+        "name": {
+          "local": "إدري الشاطئ",
+          "en": "Adiri",
+          "slug": "adiri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.444",
+      "lon": "13.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318088_mansoura",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المنصورة",
+      "en": "Mansoura",
+      "slug": "mansoura"
+    },
+    "code": {
+      "id": "LY0318088_mansoura",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318088",
+      "level": 3,
+      "name": {
+        "local": "إدري الشاطئ",
+        "en": "Adiri",
+        "slug": "adiri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318088",
+        "level": 3,
+        "name": {
+          "local": "إدري الشاطئ",
+          "en": "Adiri",
+          "slug": "adiri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.489",
+      "lon": "13.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318088_ounzureik",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ونزريك",
+      "en": "Ounzureik",
+      "slug": "ounzureik"
+    },
+    "code": {
+      "id": "LY0318088_ounzureik",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318088",
+      "level": 3,
+      "name": {
+        "local": "إدري الشاطئ",
+        "en": "Adiri",
+        "slug": "adiri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318088",
+        "level": 3,
+        "name": {
+          "local": "إدري الشاطئ",
+          "en": "Adiri",
+          "slug": "adiri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.479",
+      "lon": "13.323"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318088_thomsan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تمسان",
+      "en": "Thomsan",
+      "slug": "thomsan"
+    },
+    "code": {
+      "id": "LY0318088_thomsan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318088",
+      "level": 3,
+      "name": {
+        "local": "إدري الشاطئ",
+        "en": "Adiri",
+        "slug": "adiri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318088",
+        "level": 3,
+        "name": {
+          "local": "إدري الشاطئ",
+          "en": "Adiri",
+          "slug": "adiri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.485",
+      "lon": "13.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318088_zahra",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزهراء",
+      "en": "Zahra",
+      "slug": "zahra"
+    },
+    "code": {
+      "id": "LY0318088_zahra",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318088",
+      "level": 3,
+      "name": {
+        "local": "إدري الشاطئ",
+        "en": "Adiri",
+        "slug": "adiri"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318088",
+        "level": 3,
+        "name": {
+          "local": "إدري الشاطئ",
+          "en": "Adiri",
+          "slug": "adiri"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.559",
+      "lon": "13.546"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

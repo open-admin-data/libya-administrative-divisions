@@ -1,0 +1,48 @@
+{
+  "id": "LY0106",
+  "level": 2,
+  "level_name": {
+    "local": "شعبية",
+    "en": "District"
+  },
+  "name": {
+    "local": "الجبل الاخضر",
+    "en": "Al Jabal Al Akhdar",
+    "slug": "al-jabal-al-akhdar-ly0106"
+  },
+  "code": {
+    "id": "LY0106",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY01",
+    "level": 1,
+    "name": {
+      "local": "الشرق",
+      "en": "East",
+      "slug": "east-ly01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    }
+  ],
+  "children_count": {
+    "baladiya": 2,
+    "muhalla": 32
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "32.007",
+    "lon": "21.742"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "LY0213058_al-fasi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الفاسي",
+      "en": "Al fasi",
+      "slug": "al-fasi"
+    },
+    "code": {
+      "id": "LY0213058_al-fasi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.763",
+      "lon": "12.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_al-haj-abid",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحاج عبيد",
+      "en": "Al haj Abid",
+      "slug": "al-haj-abid"
+    },
+    "code": {
+      "id": "LY0213058_al-haj-abid",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.763",
+      "lon": "12.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_al-hay-al-kadim",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحي القديم",
+      "en": "Al hay al kadim",
+      "slug": "al-hay-al-kadim"
+    },
+    "code": {
+      "id": "LY0213058_al-hay-al-kadim",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.763",
+      "lon": "12.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_al-maktaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المقطع",
+      "en": "Al maktaa",
+      "slug": "al-maktaa"
+    },
+    "code": {
+      "id": "LY0213058_al-maktaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.763",
+      "lon": "12.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_al-uziyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العوزية",
+      "en": "Al uziyah",
+      "slug": "al-uziyah"
+    },
+    "code": {
+      "id": "LY0213058_al-uziyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.631",
+      "lon": "12.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_al-walani",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الولاني",
+      "en": "Al walani",
+      "slug": "al-walani"
+    },
+    "code": {
+      "id": "LY0213058_al-walani",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.763",
+      "lon": "12.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_ashurafaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشرفاء",
+      "en": "Ashurafaa",
+      "slug": "ashurafaa"
+    },
+    "code": {
+      "id": "LY0213058_ashurafaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.763",
+      "lon": "12.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_assaida-zinab",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السيدة زينب",
+      "en": "Assaida zinab",
+      "slug": "assaida-zinab"
+    },
+    "code": {
+      "id": "LY0213058_assaida-zinab",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.674",
+      "lon": "12.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_assamariyat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السمريات",
+      "en": "Assamariyat",
+      "slug": "assamariyat"
+    },
+    "code": {
+      "id": "LY0213058_assamariyat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.787",
+      "lon": "12.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_azzawiyah-al-madina",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزاويةالمدينة",
+      "en": "Azzawiyah al madina",
+      "slug": "azzawiyah-al-madina"
+    },
+    "code": {
+      "id": "LY0213058_azzawiyah-al-madina",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.752",
+      "lon": "12.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_azzawiyah-asharkiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزاوية الشرقية",
+      "en": "Azzawiyah asharkiyah",
+      "slug": "azzawiyah-asharkiyah"
+    },
+    "code": {
+      "id": "LY0213058_azzawiyah-asharkiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.763",
+      "lon": "12.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_bahr-assamah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بحر السماح",
+      "en": "Bahr assamah",
+      "slug": "bahr-assamah"
+    },
+    "code": {
+      "id": "LY0213058_bahr-assamah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.763",
+      "lon": "12.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_ber-mouammar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بئر معمر",
+      "en": "Ber Mouammar",
+      "slug": "ber-mouammar"
+    },
+    "code": {
+      "id": "LY0213058_ber-mouammar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.671",
+      "lon": "12.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_bin-sbaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بن سباع",
+      "en": "Bin sbaa",
+      "slug": "bin-sbaa"
+    },
+    "code": {
+      "id": "LY0213058_bin-sbaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.763",
+      "lon": "12.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_bir-bin-hssin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بئر بن حسن",
+      "en": "Bir bin hssin",
+      "slug": "bir-bin-hssin"
+    },
+    "code": {
+      "id": "LY0213058_bir-bin-hssin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.636",
+      "lon": "12.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_dhaa-al-hilal",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ضئ الهلال",
+      "en": "dhaa al hilal",
+      "slug": "dhaa-al-hilal"
+    },
+    "code": {
+      "id": "LY0213058_dhaa-al-hilal",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.772",
+      "lon": "12.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_dila",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ديلة",
+      "en": "Dila",
+      "slug": "dila"
+    },
+    "code": {
+      "id": "LY0213058_dila",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.787",
+      "lon": "12.736"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_jami-al-haja",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جامع الحاجة",
+      "en": "jami al haja",
+      "slug": "jami-al-haja"
+    },
+    "code": {
+      "id": "LY0213058_jami-al-haja",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.763",
+      "lon": "12.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_jami-al-kmudi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جامع القمودي",
+      "en": "Jami al kmudi",
+      "slug": "jami-al-kmudi"
+    },
+    "code": {
+      "id": "LY0213058_jami-al-kmudi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.777",
+      "lon": "12.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_ju-daim",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جود دائم",
+      "en": "Ju daim",
+      "slug": "ju-daim"
+    },
+    "code": {
+      "id": "LY0213058_ju-daim",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.78",
+      "lon": "12.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_sidi-issa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي عيسى",
+      "en": "Sidi issa",
+      "slug": "sidi-issa"
+    },
+    "code": {
+      "id": "LY0213058_sidi-issa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.763",
+      "lon": "12.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_sidi-nasr",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي نصر",
+      "en": "Sidi nasr",
+      "slug": "sidi-nasr"
+    },
+    "code": {
+      "id": "LY0213058_sidi-nasr",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.763",
+      "lon": "12.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_tirfass",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ترفاس",
+      "en": "Tirfass",
+      "slug": "tirfass"
+    },
+    "code": {
+      "id": "LY0213058_tirfass",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.635",
+      "lon": "12.691"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213058_wasat-az-zawiah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "وسط الزاوية",
+      "en": "Wasat Az Zawiah",
+      "slug": "wasat-az-zawiah"
+    },
+    "code": {
+      "id": "LY0213058_wasat-az-zawiah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213058",
+      "level": 3,
+      "name": {
+        "local": "الزاوية",
+        "en": "Az Zawiyah",
+        "slug": "az-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213058",
+        "level": 3,
+        "name": {
+          "local": "الزاوية",
+          "en": "Az Zawiyah",
+          "slug": "az-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.752",
+      "lon": "12.728"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

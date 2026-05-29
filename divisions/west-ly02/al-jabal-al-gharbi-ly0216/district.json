@@ -1,0 +1,48 @@
+{
+  "id": "LY0216",
+  "level": 2,
+  "level_name": {
+    "local": "شعبية",
+    "en": "District"
+  },
+  "name": {
+    "local": "الجبل الغربي",
+    "en": "Al Jabal Al Gharbi",
+    "slug": "al-jabal-al-gharbi-ly0216"
+  },
+  "code": {
+    "id": "LY0216",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY02",
+    "level": 1,
+    "name": {
+      "local": "الغرب",
+      "en": "West",
+      "slug": "west-ly02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    }
+  ],
+  "children_count": {
+    "baladiya": 16,
+    "muhalla": 190
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "30.593",
+    "lon": "13.022"
+  },
+  "metadata": {},
+  "source": {}
+}

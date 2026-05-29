@@ -1,0 +1,56 @@
+{
+  "id": "LY0209033",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "نالوت",
+    "en": "Nalut",
+    "slug": "nalut"
+  },
+  "code": {
+    "id": "LY0209033",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0209",
+    "level": 2,
+    "name": {
+      "local": "نالوت",
+      "en": "Nalut",
+      "slug": "nalut-ly0209"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    {
+      "id": "LY0209",
+      "level": 2,
+      "name": {
+        "local": "نالوت",
+        "en": "Nalut",
+        "slug": "nalut-ly0209"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "31.864",
+    "lon": "10.983"
+  },
+  "metadata": {},
+  "source": {}
+}

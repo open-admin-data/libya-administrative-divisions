@@ -1,0 +1,338 @@
+[
+  {
+    "id": "LY0106",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "الجبل الاخضر",
+      "en": "Al Jabal Al Akhdar",
+      "slug": "al-jabal-al-akhdar-ly0106"
+    },
+    "code": {
+      "id": "LY0106",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 2,
+      "muhalla": 32
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.007",
+      "lon": "21.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0107",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "الكفرة",
+      "en": "Alkufra",
+      "slug": "alkufra-ly0107"
+    },
+    "code": {
+      "id": "LY0107",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 2,
+      "muhalla": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.29",
+      "lon": "22.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "المرج",
+      "en": "Almarj",
+      "slug": "almarj-ly0102"
+    },
+    "code": {
+      "id": "LY0102",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 3,
+      "muhalla": 46
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.908",
+      "lon": "21.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "بنغازي",
+      "en": "Benghazi",
+      "slug": "benghazi-ly0103"
+    },
+    "code": {
+      "id": "LY0103",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 5,
+      "muhalla": 88
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.778",
+      "lon": "20.443"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "درنه",
+      "en": "Derna",
+      "slug": "derna-ly0101"
+    },
+    "code": {
+      "id": "LY0101",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 5,
+      "muhalla": 46
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.869",
+      "lon": "22.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "اجدابيا",
+      "en": "Ejdabia",
+      "slug": "ejdabia-ly0105"
+    },
+    "code": {
+      "id": "LY0105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 5,
+      "muhalla": 28
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.02",
+      "lon": "20.784"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "طبرق",
+      "en": "Tobruk",
+      "slug": "tobruk-ly0104"
+    },
+    "code": {
+      "id": "LY0104",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 4,
+      "muhalla": 30
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.155",
+      "lon": "23.879"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

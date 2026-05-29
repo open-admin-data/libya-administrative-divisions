@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "LY0216081_abu-hussein-echamali",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابو حسين الشمالي",
+      "en": "Abu Hussein Echamali",
+      "slug": "abu-hussein-echamali"
+    },
+    "code": {
+      "id": "LY0216081_abu-hussein-echamali",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216081",
+      "level": 3,
+      "name": {
+        "local": "الرياينة",
+        "en": "Ar Rayayna",
+        "slug": "ar-rayayna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216081",
+        "level": 3,
+        "name": {
+          "local": "الرياينة",
+          "en": "Ar Rayayna",
+          "slug": "ar-rayayna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.004",
+      "lon": "12.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216081_abu-lijam",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابو لجام",
+      "en": "Abu Lijam",
+      "slug": "abu-lijam"
+    },
+    "code": {
+      "id": "LY0216081_abu-lijam",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216081",
+      "level": 3,
+      "name": {
+        "local": "الرياينة",
+        "en": "Ar Rayayna",
+        "slug": "ar-rayayna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216081",
+        "level": 3,
+        "name": {
+          "local": "الرياينة",
+          "en": "Ar Rayayna",
+          "slug": "ar-rayayna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.995",
+      "lon": "12.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216081_alaguiba",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العقيبة",
+      "en": "Alaguiba",
+      "slug": "alaguiba"
+    },
+    "code": {
+      "id": "LY0216081_alaguiba",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216081",
+      "level": 3,
+      "name": {
+        "local": "الرياينة",
+        "en": "Ar Rayayna",
+        "slug": "ar-rayayna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216081",
+        "level": 3,
+        "name": {
+          "local": "الرياينة",
+          "en": "Ar Rayayna",
+          "slug": "ar-rayayna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.995",
+      "lon": "12.304"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216081_aoulad-abdul-aziz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد عبد العزيز",
+      "en": "Aoulad Abdul Aziz",
+      "slug": "aoulad-abdul-aziz"
+    },
+    "code": {
+      "id": "LY0216081_aoulad-abdul-aziz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216081",
+      "level": 3,
+      "name": {
+        "local": "الرياينة",
+        "en": "Ar Rayayna",
+        "slug": "ar-rayayna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216081",
+        "level": 3,
+        "name": {
+          "local": "الرياينة",
+          "en": "Ar Rayayna",
+          "slug": "ar-rayayna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.988",
+      "lon": "12.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216081_aoulad-abu-hussein",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد بو حسين",
+      "en": "Aoulad Abu Hussein",
+      "slug": "aoulad-abu-hussein"
+    },
+    "code": {
+      "id": "LY0216081_aoulad-abu-hussein",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216081",
+      "level": 3,
+      "name": {
+        "local": "الرياينة",
+        "en": "Ar Rayayna",
+        "slug": "ar-rayayna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216081",
+        "level": 3,
+        "name": {
+          "local": "الرياينة",
+          "en": "Ar Rayayna",
+          "slug": "ar-rayayna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.004",
+      "lon": "12.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216081_aoulad-amer",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد عامر",
+      "en": "Aoulad Amer",
+      "slug": "aoulad-amer"
+    },
+    "code": {
+      "id": "LY0216081_aoulad-amer",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216081",
+      "level": 3,
+      "name": {
+        "local": "الرياينة",
+        "en": "Ar Rayayna",
+        "slug": "ar-rayayna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216081",
+        "level": 3,
+        "name": {
+          "local": "الرياينة",
+          "en": "Ar Rayayna",
+          "slug": "ar-rayayna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.003",
+      "lon": "12.344"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216081_awlad-annan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد عنان",
+      "en": "Awlad Annan",
+      "slug": "awlad-annan"
+    },
+    "code": {
+      "id": "LY0216081_awlad-annan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216081",
+      "level": 3,
+      "name": {
+        "local": "الرياينة",
+        "en": "Ar Rayayna",
+        "slug": "ar-rayayna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216081",
+        "level": 3,
+        "name": {
+          "local": "الرياينة",
+          "en": "Ar Rayayna",
+          "slug": "ar-rayayna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.003",
+      "lon": "12.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216081_awlad-jaber",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد جابر",
+      "en": "Awlad Jaber",
+      "slug": "awlad-jaber"
+    },
+    "code": {
+      "id": "LY0216081_awlad-jaber",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216081",
+      "level": 3,
+      "name": {
+        "local": "الرياينة",
+        "en": "Ar Rayayna",
+        "slug": "ar-rayayna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216081",
+        "level": 3,
+        "name": {
+          "local": "الرياينة",
+          "en": "Ar Rayayna",
+          "slug": "ar-rayayna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.994",
+      "lon": "12.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216081_awlad-rayan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد ريان",
+      "en": "Awlad Rayan",
+      "slug": "awlad-rayan"
+    },
+    "code": {
+      "id": "LY0216081_awlad-rayan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216081",
+      "level": 3,
+      "name": {
+        "local": "الرياينة",
+        "en": "Ar Rayayna",
+        "slug": "ar-rayayna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216081",
+        "level": 3,
+        "name": {
+          "local": "الرياينة",
+          "en": "Ar Rayayna",
+          "slug": "ar-rayayna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.983",
+      "lon": "12.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216081_el-aanaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المنعة",
+      "en": "El Aanaa",
+      "slug": "el-aanaa"
+    },
+    "code": {
+      "id": "LY0216081_el-aanaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216081",
+      "level": 3,
+      "name": {
+        "local": "الرياينة",
+        "en": "Ar Rayayna",
+        "slug": "ar-rayayna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216081",
+        "level": 3,
+        "name": {
+          "local": "الرياينة",
+          "en": "Ar Rayayna",
+          "slug": "ar-rayayna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.995",
+      "lon": "12.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216081_el-afadhel",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الافاضل",
+      "en": "El Afadhel",
+      "slug": "el-afadhel"
+    },
+    "code": {
+      "id": "LY0216081_el-afadhel",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216081",
+      "level": 3,
+      "name": {
+        "local": "الرياينة",
+        "en": "Ar Rayayna",
+        "slug": "ar-rayayna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216081",
+        "level": 3,
+        "name": {
+          "local": "الرياينة",
+          "en": "Ar Rayayna",
+          "slug": "ar-rayayna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.009",
+      "lon": "12.306"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216081_el-ain-riyaanh",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العين \\الرياينة",
+      "en": "El Ain\\ Riyaanh",
+      "slug": "el-ain-riyaanh"
+    },
+    "code": {
+      "id": "LY0216081_el-ain-riyaanh",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216081",
+      "level": 3,
+      "name": {
+        "local": "الرياينة",
+        "en": "Ar Rayayna",
+        "slug": "ar-rayayna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216081",
+        "level": 3,
+        "name": {
+          "local": "الرياينة",
+          "en": "Ar Rayayna",
+          "slug": "ar-rayayna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.995",
+      "lon": "12.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216081_el-allalba",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحلالبة",
+      "en": "El Allalba",
+      "slug": "el-allalba"
+    },
+    "code": {
+      "id": "LY0216081_el-allalba",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216081",
+      "level": 3,
+      "name": {
+        "local": "الرياينة",
+        "en": "Ar Rayayna",
+        "slug": "ar-rayayna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216081",
+        "level": 3,
+        "name": {
+          "local": "الرياينة",
+          "en": "Ar Rayayna",
+          "slug": "ar-rayayna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.995",
+      "lon": "12.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216081_el-charquia-riyaanh",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشرقية \\الرياينة",
+      "en": "EL Charquia\\ Riyaanh",
+      "slug": "el-charquia-riyaanh"
+    },
+    "code": {
+      "id": "LY0216081_el-charquia-riyaanh",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216081",
+      "level": 3,
+      "name": {
+        "local": "الرياينة",
+        "en": "Ar Rayayna",
+        "slug": "ar-rayayna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216081",
+        "level": 3,
+        "name": {
+          "local": "الرياينة",
+          "en": "Ar Rayayna",
+          "slug": "ar-rayayna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.995",
+      "lon": "12.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216081_el-gharbia-riyaanh",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغربية \\الرياينة",
+      "en": "El Gharbia\\ Riyaanh",
+      "slug": "el-gharbia-riyaanh"
+    },
+    "code": {
+      "id": "LY0216081_el-gharbia-riyaanh",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216081",
+      "level": 3,
+      "name": {
+        "local": "الرياينة",
+        "en": "Ar Rayayna",
+        "slug": "ar-rayayna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216081",
+        "level": 3,
+        "name": {
+          "local": "الرياينة",
+          "en": "Ar Rayayna",
+          "slug": "ar-rayayna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.995",
+      "lon": "12.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216081_el-maghaloriah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المغالرية",
+      "en": "El Maghaloriah",
+      "slug": "el-maghaloriah"
+    },
+    "code": {
+      "id": "LY0216081_el-maghaloriah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216081",
+      "level": 3,
+      "name": {
+        "local": "الرياينة",
+        "en": "Ar Rayayna",
+        "slug": "ar-rayayna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216081",
+        "level": 3,
+        "name": {
+          "local": "الرياينة",
+          "en": "Ar Rayayna",
+          "slug": "ar-rayayna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.995",
+      "lon": "12.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216081_el-ouassat-riyaanh",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوسط \\الرياينة",
+      "en": "El ouassat \\ Riyaanh",
+      "slug": "el-ouassat-riyaanh"
+    },
+    "code": {
+      "id": "LY0216081_el-ouassat-riyaanh",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216081",
+      "level": 3,
+      "name": {
+        "local": "الرياينة",
+        "en": "Ar Rayayna",
+        "slug": "ar-rayayna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216081",
+        "level": 3,
+        "name": {
+          "local": "الرياينة",
+          "en": "Ar Rayayna",
+          "slug": "ar-rayayna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.995",
+      "lon": "12.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216081_el-quouaiyda",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القوايدة",
+      "en": "EL Quouaiyda",
+      "slug": "el-quouaiyda"
+    },
+    "code": {
+      "id": "LY0216081_el-quouaiyda",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216081",
+      "level": 3,
+      "name": {
+        "local": "الرياينة",
+        "en": "Ar Rayayna",
+        "slug": "ar-rayayna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216081",
+        "level": 3,
+        "name": {
+          "local": "الرياينة",
+          "en": "Ar Rayayna",
+          "slug": "ar-rayayna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.995",
+      "lon": "12.346"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

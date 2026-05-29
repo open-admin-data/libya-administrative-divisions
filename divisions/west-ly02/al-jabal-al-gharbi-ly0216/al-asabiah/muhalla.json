@@ -1,0 +1,1451 @@
+[
+  {
+    "id": "LY0216072_adhaw",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الضوء",
+      "en": "Adhaw",
+      "slug": "adhaw"
+    },
+    "code": {
+      "id": "LY0216072_adhaw",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_al-bashirat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البشيرات",
+      "en": "Al bashirat",
+      "slug": "al-bashirat"
+    },
+    "code": {
+      "id": "LY0216072_al-bashirat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_al-dhahir-gharyan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الظاهر / غريان",
+      "en": "Al dhahir / Gharyan",
+      "slug": "al-dhahir-gharyan"
+    },
+    "code": {
+      "id": "LY0216072_al-dhahir-gharyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_al-hawamid",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحوامد",
+      "en": "Al hawamid",
+      "slug": "al-hawamid"
+    },
+    "code": {
+      "id": "LY0216072_al-hawamid",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_al-hinshirr",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الهنشير",
+      "en": "Al hinshirr",
+      "slug": "al-hinshirr"
+    },
+    "code": {
+      "id": "LY0216072_al-hinshirr",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_al-jafara",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجفارة",
+      "en": "Al jafara",
+      "slug": "al-jafara"
+    },
+    "code": {
+      "id": "LY0216072_al-jafara",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_al-mhalhill",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المهلهل",
+      "en": "Al mhalhill",
+      "slug": "al-mhalhill"
+    },
+    "code": {
+      "id": "LY0216072_al-mhalhill",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_al-rabitah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الرابطة",
+      "en": "Al rabitah",
+      "slug": "al-rabitah"
+    },
+    "code": {
+      "id": "LY0216072_al-rabitah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_al-wadi-al-hay",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوادي الحي",
+      "en": "Al wadi al hay",
+      "slug": "al-wadi-al-hay"
+    },
+    "code": {
+      "id": "LY0216072_al-wadi-al-hay",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_al-wasatt-al-assabaah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوسط  / الاصابعة",
+      "en": "Al wasatt / Al assabaah",
+      "slug": "al-wasatt-al-assabaah"
+    },
+    "code": {
+      "id": "LY0216072_al-wasatt-al-assabaah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_aljbur",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجبور",
+      "en": "Aljbur",
+      "slug": "aljbur"
+    },
+    "code": {
+      "id": "LY0216072_aljbur",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_asharaf",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشرف",
+      "en": "Asharaf",
+      "slug": "asharaf"
+    },
+    "code": {
+      "id": "LY0216072_asharaf",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_assananin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السنانين",
+      "en": "Assananin",
+      "slug": "assananin"
+    },
+    "code": {
+      "id": "LY0216072_assananin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_awlad-al-haj",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد الحاج",
+      "en": "Awlad al haj",
+      "slug": "awlad-al-haj"
+    },
+    "code": {
+      "id": "LY0216072_awlad-al-haj",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_awlad-baninah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد بنينة",
+      "en": "Awlad Baninah",
+      "slug": "awlad-baninah"
+    },
+    "code": {
+      "id": "LY0216072_awlad-baninah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_awlad-faraj",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد فرج",
+      "en": "Awlad faraj",
+      "slug": "awlad-faraj"
+    },
+    "code": {
+      "id": "LY0216072_awlad-faraj",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.082",
+      "lon": "12.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_awlad-idriss",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد ادريس",
+      "en": "Awlad Idriss",
+      "slug": "awlad-idriss"
+    },
+    "code": {
+      "id": "LY0216072_awlad-idriss",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.645",
+      "lon": "12.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_awlad-mubarak",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد مبارك",
+      "en": "Awlad mubarak",
+      "slug": "awlad-mubarak"
+    },
+    "code": {
+      "id": "LY0216072_awlad-mubarak",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_awlad-mussa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد موسى",
+      "en": "Awlad mussa",
+      "slug": "awlad-mussa"
+    },
+    "code": {
+      "id": "LY0216072_awlad-mussa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.03",
+      "lon": "12.86"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_birr-ghani",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بئر غني",
+      "en": "Birr ghani",
+      "slug": "birr-ghani"
+    },
+    "code": {
+      "id": "LY0216072_birr-ghani",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_jindoubah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جندوبة",
+      "en": "Jindoubah",
+      "slug": "jindoubah"
+    },
+    "code": {
+      "id": "LY0216072_jindoubah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.101",
+      "lon": "12.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_misskah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مسكة",
+      "en": "Misskah",
+      "slug": "misskah"
+    },
+    "code": {
+      "id": "LY0216072_misskah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216072_sayf-annasr",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيف النصر",
+      "en": "Sayf annasr",
+      "slug": "sayf-annasr"
+    },
+    "code": {
+      "id": "LY0216072_sayf-annasr",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216072",
+      "level": 3,
+      "name": {
+        "local": "الأصابعة",
+        "en": "Al Asabiah",
+        "slug": "al-asabiah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216072",
+        "level": 3,
+        "name": {
+          "local": "الأصابعة",
+          "en": "Al Asabiah",
+          "slug": "al-asabiah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.867"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

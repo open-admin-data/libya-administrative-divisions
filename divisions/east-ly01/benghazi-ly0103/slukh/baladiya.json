@@ -1,0 +1,56 @@
+{
+  "id": "LY0103010",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "سلوق",
+    "en": "Slukh",
+    "slug": "slukh"
+  },
+  "code": {
+    "id": "LY0103010",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0103",
+    "level": 2,
+    "name": {
+      "local": "بنغازي",
+      "en": "Benghazi",
+      "slug": "benghazi-ly0103"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    {
+      "id": "LY0103",
+      "level": 2,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi-ly0103"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "31.667",
+    "lon": "20.25"
+  },
+  "metadata": {},
+  "source": {}
+}

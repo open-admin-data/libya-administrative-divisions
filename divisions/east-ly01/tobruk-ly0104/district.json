@@ -1,0 +1,48 @@
+{
+  "id": "LY0104",
+  "level": 2,
+  "level_name": {
+    "local": "شعبية",
+    "en": "District"
+  },
+  "name": {
+    "local": "طبرق",
+    "en": "Tobruk",
+    "slug": "tobruk-ly0104"
+  },
+  "code": {
+    "id": "LY0104",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY01",
+    "level": 1,
+    "name": {
+      "local": "الشرق",
+      "en": "East",
+      "slug": "east-ly01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    }
+  ],
+  "children_count": {
+    "baladiya": 4,
+    "muhalla": 30
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "30.155",
+    "lon": "23.879"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+{
+  "id": "LY0322096",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "القطرون",
+    "en": "Al Qatrun",
+    "slug": "al-qatrun"
+  },
+  "code": {
+    "id": "LY0322096",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0322",
+    "level": 2,
+    "name": {
+      "local": "مرزق",
+      "en": "Murzuq",
+      "slug": "murzuq-ly0322"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY03",
+      "level": 1,
+      "name": {
+        "local": "الجنوب",
+        "en": "South",
+        "slug": "south-ly03"
+      }
+    },
+    {
+      "id": "LY0322",
+      "level": 2,
+      "name": {
+        "local": "مرزق",
+        "en": "Murzuq",
+        "slug": "murzuq-ly0322"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.889",
+    "lon": "14.531"
+  },
+  "metadata": {},
+  "source": {}
+}

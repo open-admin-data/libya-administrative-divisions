@@ -1,0 +1,380 @@
+[
+  {
+    "id": "LY0212050_al-awanin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العوانين",
+      "en": "al awanin",
+      "slug": "al-awanin"
+    },
+    "code": {
+      "id": "LY0212050_al-awanin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212050",
+      "level": 3,
+      "name": {
+        "local": "قصر بن غشير",
+        "en": "Qasr Bin Ghashir",
+        "slug": "qasr-bin-ghashir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212050",
+        "level": 3,
+        "name": {
+          "local": "قصر بن غشير",
+          "en": "Qasr Bin Ghashir",
+          "slug": "qasr-bin-ghashir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.691",
+      "lon": "13.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212050_al-matar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المطار",
+      "en": "Al matar",
+      "slug": "al-matar"
+    },
+    "code": {
+      "id": "LY0212050_al-matar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212050",
+      "level": 3,
+      "name": {
+        "local": "قصر بن غشير",
+        "en": "Qasr Bin Ghashir",
+        "slug": "qasr-bin-ghashir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212050",
+        "level": 3,
+        "name": {
+          "local": "قصر بن غشير",
+          "en": "Qasr Bin Ghashir",
+          "slug": "qasr-bin-ghashir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.67",
+      "lon": "13.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212050_bir-attutah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بئر التوته",
+      "en": "Bir attutah",
+      "slug": "bir-attutah"
+    },
+    "code": {
+      "id": "LY0212050_bir-attutah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212050",
+      "level": 3,
+      "name": {
+        "local": "قصر بن غشير",
+        "en": "Qasr Bin Ghashir",
+        "slug": "qasr-bin-ghashir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212050",
+        "level": 3,
+        "name": {
+          "local": "قصر بن غشير",
+          "en": "Qasr Bin Ghashir",
+          "slug": "qasr-bin-ghashir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.653",
+      "lon": "13.294"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212050_khwilid",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "خويلد",
+      "en": "Khwilid",
+      "slug": "khwilid"
+    },
+    "code": {
+      "id": "LY0212050_khwilid",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212050",
+      "level": 3,
+      "name": {
+        "local": "قصر بن غشير",
+        "en": "Qasr Bin Ghashir",
+        "slug": "qasr-bin-ghashir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212050",
+        "level": 3,
+        "name": {
+          "local": "قصر بن غشير",
+          "en": "Qasr Bin Ghashir",
+          "slug": "qasr-bin-ghashir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.713",
+      "lon": "13.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212050_rudud-azzawiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ردود الزاوية",
+      "en": "Rudud azzawiyah",
+      "slug": "rudud-azzawiyah"
+    },
+    "code": {
+      "id": "LY0212050_rudud-azzawiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212050",
+      "level": 3,
+      "name": {
+        "local": "قصر بن غشير",
+        "en": "Qasr Bin Ghashir",
+        "slug": "qasr-bin-ghashir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212050",
+        "level": 3,
+        "name": {
+          "local": "قصر بن غشير",
+          "en": "Qasr Bin Ghashir",
+          "slug": "qasr-bin-ghashir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.682",
+      "lon": "13.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212050_suk-assabt",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سوق السبت",
+      "en": "suk assabt",
+      "slug": "suk-assabt"
+    },
+    "code": {
+      "id": "LY0212050_suk-assabt",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212050",
+      "level": 3,
+      "name": {
+        "local": "قصر بن غشير",
+        "en": "Qasr Bin Ghashir",
+        "slug": "qasr-bin-ghashir"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212050",
+        "level": 3,
+        "name": {
+          "local": "قصر بن غشير",
+          "en": "Qasr Bin Ghashir",
+          "slug": "qasr-bin-ghashir"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.65",
+      "lon": "13.02"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

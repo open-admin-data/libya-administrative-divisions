@@ -1,0 +1,380 @@
+[
+  {
+    "id": "LY0212051_abu-arkub",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أبو عرقوب",
+      "en": "Abu arkub",
+      "slug": "abu-arkub"
+    },
+    "code": {
+      "id": "LY0212051_abu-arkub",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212051",
+      "level": 3,
+      "name": {
+        "local": "السبيعة",
+        "en": "Espiaa",
+        "slug": "espiaa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212051",
+        "level": 3,
+        "name": {
+          "local": "السبيعة",
+          "en": "Espiaa",
+          "slug": "espiaa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.592",
+      "lon": "13.073"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212051_al-anwar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الأنوار",
+      "en": "al anwar",
+      "slug": "al-anwar"
+    },
+    "code": {
+      "id": "LY0212051_al-anwar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212051",
+      "level": 3,
+      "name": {
+        "local": "السبيعة",
+        "en": "Espiaa",
+        "slug": "espiaa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212051",
+        "level": 3,
+        "name": {
+          "local": "السبيعة",
+          "en": "Espiaa",
+          "slug": "espiaa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.537",
+      "lon": "13.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212051_awlad-ahmad",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أولاد أحمد",
+      "en": "awlad ahmad",
+      "slug": "awlad-ahmad"
+    },
+    "code": {
+      "id": "LY0212051_awlad-ahmad",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212051",
+      "level": 3,
+      "name": {
+        "local": "السبيعة",
+        "en": "Espiaa",
+        "slug": "espiaa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212051",
+        "level": 3,
+        "name": {
+          "local": "السبيعة",
+          "en": "Espiaa",
+          "slug": "espiaa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.576",
+      "lon": "13.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212051_awlad-bu-aisha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد ابو عائشة",
+      "en": "Awlad bu Aisha",
+      "slug": "awlad-bu-aisha"
+    },
+    "code": {
+      "id": "LY0212051_awlad-bu-aisha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212051",
+      "level": 3,
+      "name": {
+        "local": "السبيعة",
+        "en": "Espiaa",
+        "slug": "espiaa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212051",
+        "level": 3,
+        "name": {
+          "local": "السبيعة",
+          "en": "Espiaa",
+          "slug": "espiaa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.537",
+      "lon": "13.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212051_awlad-margham",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أولاد مرغم",
+      "en": "Awlad margham",
+      "slug": "awlad-margham"
+    },
+    "code": {
+      "id": "LY0212051_awlad-margham",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212051",
+      "level": 3,
+      "name": {
+        "local": "السبيعة",
+        "en": "Espiaa",
+        "slug": "espiaa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212051",
+        "level": 3,
+        "name": {
+          "local": "السبيعة",
+          "en": "Espiaa",
+          "slug": "espiaa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.549",
+      "lon": "13.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212051_bani-attiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بني عطية",
+      "en": "Bani attiyah",
+      "slug": "bani-attiyah"
+    },
+    "code": {
+      "id": "LY0212051_bani-attiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212051",
+      "level": 3,
+      "name": {
+        "local": "السبيعة",
+        "en": "Espiaa",
+        "slug": "espiaa"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212051",
+        "level": 3,
+        "name": {
+          "local": "السبيعة",
+          "en": "Espiaa",
+          "slug": "espiaa"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.537",
+      "lon": "13.177"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

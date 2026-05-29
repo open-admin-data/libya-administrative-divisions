@@ -1,0 +1,56 @@
+{
+  "id": "LY0101004",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "القيقب",
+    "en": "Al Qayqab",
+    "slug": "al-qayqab"
+  },
+  "code": {
+    "id": "LY0101004",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0101",
+    "level": 2,
+    "name": {
+      "local": "درنه",
+      "en": "Derna",
+      "slug": "derna-ly0101"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    {
+      "id": "LY0101",
+      "level": 2,
+      "name": {
+        "local": "درنه",
+        "en": "Derna",
+        "slug": "derna-ly0101"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "32.725",
+    "lon": "22.024"
+  },
+  "metadata": {},
+  "source": {}
+}

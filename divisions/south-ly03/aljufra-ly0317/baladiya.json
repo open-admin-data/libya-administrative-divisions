@@ -1,0 +1,58 @@
+[
+  {
+    "id": "LY0317086",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "الجفرة",
+      "en": "Al Jufrah",
+      "slug": "al-jufrah"
+    },
+    "code": {
+      "id": "LY0317086",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0317",
+      "level": 2,
+      "name": {
+        "local": "الجفرة",
+        "en": "Aljufra",
+        "slug": "aljufra-ly0317"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0317",
+        "level": 2,
+        "name": {
+          "local": "الجفرة",
+          "en": "Aljufra",
+          "slug": "aljufra-ly0317"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.161",
+      "lon": "16.141"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

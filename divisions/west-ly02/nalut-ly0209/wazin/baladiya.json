@@ -1,0 +1,56 @@
+{
+  "id": "LY0209034",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "وازن",
+    "en": "Wazin",
+    "slug": "wazin"
+  },
+  "code": {
+    "id": "LY0209034",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0209",
+    "level": 2,
+    "name": {
+      "local": "نالوت",
+      "en": "Nalut",
+      "slug": "nalut-ly0209"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    {
+      "id": "LY0209",
+      "level": 2,
+      "name": {
+        "local": "نالوت",
+        "en": "Nalut",
+        "slug": "nalut-ly0209"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "31.946",
+    "lon": "10.67"
+  },
+  "metadata": {},
+  "source": {}
+}

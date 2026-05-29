@@ -1,0 +1,380 @@
+[
+  {
+    "id": "LY0321095_al-awinat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العوينات",
+      "en": "Al Awinat",
+      "slug": "al-awinat"
+    },
+    "code": {
+      "id": "LY0321095_al-awinat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0321095",
+      "level": 3,
+      "name": {
+        "local": "غات",
+        "en": "Ghat",
+        "slug": "ghat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0321",
+        "level": 2,
+        "name": {
+          "local": "غات",
+          "en": "Ghat",
+          "slug": "ghat-ly0321"
+        }
+      },
+      {
+        "id": "LY0321095",
+        "level": 3,
+        "name": {
+          "local": "غات",
+          "en": "Ghat",
+          "slug": "ghat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.963",
+      "lon": "10.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0321095_al-barkat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البركت",
+      "en": "Al barkat",
+      "slug": "al-barkat"
+    },
+    "code": {
+      "id": "LY0321095_al-barkat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0321095",
+      "level": 3,
+      "name": {
+        "local": "غات",
+        "en": "Ghat",
+        "slug": "ghat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0321",
+        "level": 2,
+        "name": {
+          "local": "غات",
+          "en": "Ghat",
+          "slug": "ghat-ly0321"
+        }
+      },
+      {
+        "id": "LY0321095",
+        "level": 3,
+        "name": {
+          "local": "غات",
+          "en": "Ghat",
+          "slug": "ghat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.963",
+      "lon": "10.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0321095_alfyout",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الفيوت",
+      "en": "Alfyout",
+      "slug": "alfyout"
+    },
+    "code": {
+      "id": "LY0321095_alfyout",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0321095",
+      "level": 3,
+      "name": {
+        "local": "غات",
+        "en": "Ghat",
+        "slug": "ghat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0321",
+        "level": 2,
+        "name": {
+          "local": "غات",
+          "en": "Ghat",
+          "slug": "ghat-ly0321"
+        }
+      },
+      {
+        "id": "LY0321095",
+        "level": 3,
+        "name": {
+          "local": "غات",
+          "en": "Ghat",
+          "slug": "ghat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.951",
+      "lon": "10.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0321095_eisin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ايسين",
+      "en": "Eisin",
+      "slug": "eisin"
+    },
+    "code": {
+      "id": "LY0321095_eisin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0321095",
+      "level": 3,
+      "name": {
+        "local": "غات",
+        "en": "Ghat",
+        "slug": "ghat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0321",
+        "level": 2,
+        "name": {
+          "local": "غات",
+          "en": "Ghat",
+          "slug": "ghat-ly0321"
+        }
+      },
+      {
+        "id": "LY0321095",
+        "level": 3,
+        "name": {
+          "local": "غات",
+          "en": "Ghat",
+          "slug": "ghat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.786",
+      "lon": "10.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0321095_ghat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "غات",
+      "en": "Ghat",
+      "slug": "ghat"
+    },
+    "code": {
+      "id": "LY0321095_ghat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0321095",
+      "level": 3,
+      "name": {
+        "local": "غات",
+        "en": "Ghat",
+        "slug": "ghat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0321",
+        "level": 2,
+        "name": {
+          "local": "غات",
+          "en": "Ghat",
+          "slug": "ghat-ly0321"
+        }
+      },
+      {
+        "id": "LY0321095",
+        "level": 3,
+        "name": {
+          "local": "غات",
+          "en": "Ghat",
+          "slug": "ghat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.963",
+      "lon": "10.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0321095_tehala",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تهالا",
+      "en": "Tehala",
+      "slug": "tehala"
+    },
+    "code": {
+      "id": "LY0321095_tehala",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0321095",
+      "level": 3,
+      "name": {
+        "local": "غات",
+        "en": "Ghat",
+        "slug": "ghat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0321",
+        "level": 2,
+        "name": {
+          "local": "غات",
+          "en": "Ghat",
+          "slug": "ghat-ly0321"
+        }
+      },
+      {
+        "id": "LY0321095",
+        "level": 3,
+        "name": {
+          "local": "غات",
+          "en": "Ghat",
+          "slug": "ghat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.42",
+      "lon": "10.355"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

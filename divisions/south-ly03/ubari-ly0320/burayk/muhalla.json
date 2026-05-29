@@ -1,0 +1,632 @@
+[
+  {
+    "id": "LY0320092_aerasah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العراسه",
+      "en": "Aerasah",
+      "slug": "aerasah"
+    },
+    "code": {
+      "id": "LY0320092_aerasah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320092",
+      "level": 3,
+      "name": {
+        "local": "البريقة",
+        "en": "Burayk",
+        "slug": "burayk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320092",
+        "level": 3,
+        "name": {
+          "local": "البريقة",
+          "en": "Burayk",
+          "slug": "burayk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.35",
+      "lon": "19.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320092_aqeela",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العقيلة",
+      "en": "Aqeela",
+      "slug": "aqeela"
+    },
+    "code": {
+      "id": "LY0320092_aqeela",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320092",
+      "level": 3,
+      "name": {
+        "local": "البريقة",
+        "en": "Burayk",
+        "slug": "burayk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320092",
+        "level": 3,
+        "name": {
+          "local": "البريقة",
+          "en": "Burayk",
+          "slug": "burayk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.256",
+      "lon": "19.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320092_arkoub",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العرقوب",
+      "en": "Arkoub",
+      "slug": "arkoub"
+    },
+    "code": {
+      "id": "LY0320092_arkoub",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320092",
+      "level": 3,
+      "name": {
+        "local": "البريقة",
+        "en": "Burayk",
+        "slug": "burayk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320092",
+        "level": 3,
+        "name": {
+          "local": "البريقة",
+          "en": "Burayk",
+          "slug": "burayk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.326",
+      "lon": "19.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320092_bechr",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بشر",
+      "en": "Bechr",
+      "slug": "bechr"
+    },
+    "code": {
+      "id": "LY0320092_bechr",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320092",
+      "level": 3,
+      "name": {
+        "local": "البريقة",
+        "en": "Burayk",
+        "slug": "burayk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320092",
+        "level": 3,
+        "name": {
+          "local": "البريقة",
+          "en": "Burayk",
+          "slug": "burayk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.308",
+      "lon": "19.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320092_brega",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البريقة",
+      "en": "Brega",
+      "slug": "brega"
+    },
+    "code": {
+      "id": "LY0320092_brega",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320092",
+      "level": 3,
+      "name": {
+        "local": "البريقة",
+        "en": "Burayk",
+        "slug": "burayk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320092",
+        "level": 3,
+        "name": {
+          "local": "البريقة",
+          "en": "Burayk",
+          "slug": "burayk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.409",
+      "lon": "19.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320092_brega-jadida",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البريقة الجديدة",
+      "en": "Brega jadida",
+      "slug": "brega-jadida"
+    },
+    "code": {
+      "id": "LY0320092_brega-jadida",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320092",
+      "level": 3,
+      "name": {
+        "local": "البريقة",
+        "en": "Burayk",
+        "slug": "burayk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320092",
+        "level": 3,
+        "name": {
+          "local": "البريقة",
+          "en": "Burayk",
+          "slug": "burayk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.557",
+      "lon": "13.113"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320092_el-hay-el-jamii",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحي الجامعي",
+      "en": "El Hay El jamii",
+      "slug": "el-hay-el-jamii"
+    },
+    "code": {
+      "id": "LY0320092_el-hay-el-jamii",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320092",
+      "level": 3,
+      "name": {
+        "local": "البريقة",
+        "en": "Burayk",
+        "slug": "burayk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320092",
+        "level": 3,
+        "name": {
+          "local": "البريقة",
+          "en": "Burayk",
+          "slug": "burayk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.688",
+      "lon": "13.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320092_eloua-hada",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "علوه حده",
+      "en": "Eloua Hada",
+      "slug": "eloua-hada"
+    },
+    "code": {
+      "id": "LY0320092_eloua-hada",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320092",
+      "level": 3,
+      "name": {
+        "local": "البريقة",
+        "en": "Burayk",
+        "slug": "burayk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320092",
+        "level": 3,
+        "name": {
+          "local": "البريقة",
+          "en": "Burayk",
+          "slug": "burayk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.402",
+      "lon": "19.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320092_khor-aoukidah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "خور اوقيده",
+      "en": "Khor Aoukidah",
+      "slug": "khor-aoukidah"
+    },
+    "code": {
+      "id": "LY0320092_khor-aoukidah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320092",
+      "level": 3,
+      "name": {
+        "local": "البريقة",
+        "en": "Burayk",
+        "slug": "burayk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320092",
+        "level": 3,
+        "name": {
+          "local": "البريقة",
+          "en": "Burayk",
+          "slug": "burayk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.557",
+      "lon": "13.113"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320092_marsa-brega",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البريقة المرسى",
+      "en": "Marsa Brega",
+      "slug": "marsa-brega"
+    },
+    "code": {
+      "id": "LY0320092_marsa-brega",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320092",
+      "level": 3,
+      "name": {
+        "local": "البريقة",
+        "en": "Burayk",
+        "slug": "burayk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320092",
+        "level": 3,
+        "name": {
+          "local": "البريقة",
+          "en": "Burayk",
+          "slug": "burayk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.346",
+      "lon": "13.102"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

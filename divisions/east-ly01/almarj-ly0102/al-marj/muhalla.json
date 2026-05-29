@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "LY0102007_al-chleyona",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشليوني",
+      "en": "Al chleyona",
+      "slug": "al-chleyona"
+    },
+    "code": {
+      "id": "LY0102007_al-chleyona",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102007",
+      "level": 3,
+      "name": {
+        "local": "المرج",
+        "en": "Al Marj",
+        "slug": "al-marj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102007",
+        "level": 3,
+        "name": {
+          "local": "المرج",
+          "en": "Al Marj",
+          "slug": "al-marj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.486",
+      "lon": "20.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102007_al-marj-chamali",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المرج الشمالي",
+      "en": "Al Marj Chamali",
+      "slug": "al-marj-chamali"
+    },
+    "code": {
+      "id": "LY0102007_al-marj-chamali",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102007",
+      "level": 3,
+      "name": {
+        "local": "المرج",
+        "en": "Al Marj",
+        "slug": "al-marj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102007",
+        "level": 3,
+        "name": {
+          "local": "المرج",
+          "en": "Al Marj",
+          "slug": "al-marj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.486",
+      "lon": "20.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102007_al-marj-el-charquia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المرج الشرقي",
+      "en": "Al Marj El Charquia",
+      "slug": "al-marj-el-charquia"
+    },
+    "code": {
+      "id": "LY0102007_al-marj-el-charquia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102007",
+      "level": 3,
+      "name": {
+        "local": "المرج",
+        "en": "Al Marj",
+        "slug": "al-marj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102007",
+        "level": 3,
+        "name": {
+          "local": "المرج",
+          "en": "Al Marj",
+          "slug": "al-marj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.502",
+      "lon": "20.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102007_al-marj-el-gharbia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المرج الغربي",
+      "en": "Al Marj El Gharbia",
+      "slug": "al-marj-el-gharbia"
+    },
+    "code": {
+      "id": "LY0102007_al-marj-el-gharbia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102007",
+      "level": 3,
+      "name": {
+        "local": "المرج",
+        "en": "Al Marj",
+        "slug": "al-marj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102007",
+        "level": 3,
+        "name": {
+          "local": "المرج",
+          "en": "Al Marj",
+          "slug": "al-marj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.466",
+      "lon": "20.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102007_al-marj-el-janoubi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المرج الجنوبي",
+      "en": "Al Marj El janoubi",
+      "slug": "al-marj-el-janoubi"
+    },
+    "code": {
+      "id": "LY0102007_al-marj-el-janoubi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102007",
+      "level": 3,
+      "name": {
+        "local": "المرج",
+        "en": "Al Marj",
+        "slug": "al-marj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102007",
+        "level": 3,
+        "name": {
+          "local": "المرج",
+          "en": "Al Marj",
+          "slug": "al-marj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.017",
+      "lon": "20.322"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102007_al-marj-el-kadim",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المرج القديم",
+      "en": "Al Marj El kadim",
+      "slug": "al-marj-el-kadim"
+    },
+    "code": {
+      "id": "LY0102007_al-marj-el-kadim",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102007",
+      "level": 3,
+      "name": {
+        "local": "المرج",
+        "en": "Al Marj",
+        "slug": "al-marj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102007",
+        "level": 3,
+        "name": {
+          "local": "المرج",
+          "en": "Al Marj",
+          "slug": "al-marj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.499",
+      "lon": "20.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102007_albakur",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الباكور",
+      "en": "Albakur",
+      "slug": "albakur"
+    },
+    "code": {
+      "id": "LY0102007_albakur",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102007",
+      "level": 3,
+      "name": {
+        "local": "المرج",
+        "en": "Al Marj",
+        "slug": "al-marj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102007",
+        "level": 3,
+        "name": {
+          "local": "المرج",
+          "en": "Al Marj",
+          "slug": "al-marj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.486",
+      "lon": "20.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102007_alhamdah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحمده",
+      "en": "Alhamdah",
+      "slug": "alhamdah"
+    },
+    "code": {
+      "id": "LY0102007_alhamdah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102007",
+      "level": 3,
+      "name": {
+        "local": "المرج",
+        "en": "Al Marj",
+        "slug": "al-marj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102007",
+        "level": 3,
+        "name": {
+          "local": "المرج",
+          "en": "Al Marj",
+          "slug": "al-marj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.423",
+      "lon": "20.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102007_el-uweilia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العويليه",
+      "en": "El Uweilia",
+      "slug": "el-uweilia"
+    },
+    "code": {
+      "id": "LY0102007_el-uweilia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102007",
+      "level": 3,
+      "name": {
+        "local": "المرج",
+        "en": "Al Marj",
+        "slug": "al-marj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102007",
+        "level": 3,
+        "name": {
+          "local": "المرج",
+          "en": "Al Marj",
+          "slug": "al-marj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.557",
+      "lon": "20.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102007_el-uweilia-charquia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العويلية الشرقية",
+      "en": "El Uweilia Charquia",
+      "slug": "el-uweilia-charquia"
+    },
+    "code": {
+      "id": "LY0102007_el-uweilia-charquia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102007",
+      "level": 3,
+      "name": {
+        "local": "المرج",
+        "en": "Al Marj",
+        "slug": "al-marj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102007",
+        "level": 3,
+        "name": {
+          "local": "المرج",
+          "en": "Al Marj",
+          "slug": "al-marj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.557",
+      "lon": "20.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102007_el-uweilia-gharbia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العويلية الغربية",
+      "en": "El Uweilia Gharbia",
+      "slug": "el-uweilia-gharbia"
+    },
+    "code": {
+      "id": "LY0102007_el-uweilia-gharbia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102007",
+      "level": 3,
+      "name": {
+        "local": "المرج",
+        "en": "Al Marj",
+        "slug": "al-marj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102007",
+        "level": 3,
+        "name": {
+          "local": "المرج",
+          "en": "Al Marj",
+          "slug": "al-marj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.552",
+      "lon": "20.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102007_farzoughah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "فرزوغة",
+      "en": "Farzoughah",
+      "slug": "farzoughah"
+    },
+    "code": {
+      "id": "LY0102007_farzoughah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102007",
+      "level": 3,
+      "name": {
+        "local": "المرج",
+        "en": "Al Marj",
+        "slug": "al-marj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102007",
+        "level": 3,
+        "name": {
+          "local": "المرج",
+          "en": "Al Marj",
+          "slug": "al-marj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.501",
+      "lon": "20.702"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102007_khawabi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الخوابي",
+      "en": "Khawabi",
+      "slug": "khawabi"
+    },
+    "code": {
+      "id": "LY0102007_khawabi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102007",
+      "level": 3,
+      "name": {
+        "local": "المرج",
+        "en": "Al Marj",
+        "slug": "al-marj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102007",
+        "level": 3,
+        "name": {
+          "local": "المرج",
+          "en": "Al Marj",
+          "slug": "al-marj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.486",
+      "lon": "20.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102007_sidi-bouzid",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي بوزيد",
+      "en": "Sidi Bouzid",
+      "slug": "sidi-bouzid"
+    },
+    "code": {
+      "id": "LY0102007_sidi-bouzid",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102007",
+      "level": 3,
+      "name": {
+        "local": "المرج",
+        "en": "Al Marj",
+        "slug": "al-marj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102007",
+        "level": 3,
+        "name": {
+          "local": "المرج",
+          "en": "Al Marj",
+          "slug": "al-marj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.486",
+      "lon": "20.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102007_sidi-erhouma",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي ارحومه",
+      "en": "Sidi Erhouma",
+      "slug": "sidi-erhouma"
+    },
+    "code": {
+      "id": "LY0102007_sidi-erhouma",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102007",
+      "level": 3,
+      "name": {
+        "local": "المرج",
+        "en": "Al Marj",
+        "slug": "al-marj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102007",
+        "level": 3,
+        "name": {
+          "local": "المرج",
+          "en": "Al Marj",
+          "slug": "al-marj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.486",
+      "lon": "20.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102007_sidi-said",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي سعيد",
+      "en": "Sidi Said",
+      "slug": "sidi-said"
+    },
+    "code": {
+      "id": "LY0102007_sidi-said",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102007",
+      "level": 3,
+      "name": {
+        "local": "المرج",
+        "en": "Al Marj",
+        "slug": "al-marj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102007",
+        "level": 3,
+        "name": {
+          "local": "المرج",
+          "en": "Al Marj",
+          "slug": "al-marj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.486",
+      "lon": "20.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102007_tanumah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تنقومه",
+      "en": "Tanumah",
+      "slug": "tanumah"
+    },
+    "code": {
+      "id": "LY0102007_tanumah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102007",
+      "level": 3,
+      "name": {
+        "local": "المرج",
+        "en": "Al Marj",
+        "slug": "al-marj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102007",
+        "level": 3,
+        "name": {
+          "local": "المرج",
+          "en": "Al Marj",
+          "slug": "al-marj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.486",
+      "lon": "20.834"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

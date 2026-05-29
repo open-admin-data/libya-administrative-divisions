@@ -1,0 +1,443 @@
+[
+  {
+    "id": "LY0215068_al-issa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العسة",
+      "en": "Al issa",
+      "slug": "al-issa"
+    },
+    "code": {
+      "id": "LY0215068_al-issa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215068",
+      "level": 3,
+      "name": {
+        "local": "رقدالين",
+        "en": "Riqdalin",
+        "slug": "riqdalin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215068",
+        "level": 3,
+        "name": {
+          "local": "رقدالين",
+          "en": "Riqdalin",
+          "slug": "riqdalin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.887",
+      "lon": "11.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215068_al-wasat-riqdalin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوسط  / رقدالين",
+      "en": "Al Wasat / riqdalin",
+      "slug": "al-wasat-riqdalin"
+    },
+    "code": {
+      "id": "LY0215068_al-wasat-riqdalin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215068",
+      "level": 3,
+      "name": {
+        "local": "رقدالين",
+        "en": "Riqdalin",
+        "slug": "riqdalin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215068",
+        "level": 3,
+        "name": {
+          "local": "رقدالين",
+          "en": "Riqdalin",
+          "slug": "riqdalin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.887",
+      "lon": "11.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215068_alalin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العلين",
+      "en": "Alalin",
+      "slug": "alalin"
+    },
+    "code": {
+      "id": "LY0215068_alalin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215068",
+      "level": 3,
+      "name": {
+        "local": "رقدالين",
+        "en": "Riqdalin",
+        "slug": "riqdalin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215068",
+        "level": 3,
+        "name": {
+          "local": "رقدالين",
+          "en": "Riqdalin",
+          "slug": "riqdalin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.887",
+      "lon": "11.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215068_assabkha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السبخة",
+      "en": "Assabkha",
+      "slug": "assabkha"
+    },
+    "code": {
+      "id": "LY0215068_assabkha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215068",
+      "level": 3,
+      "name": {
+        "local": "رقدالين",
+        "en": "Riqdalin",
+        "slug": "riqdalin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215068",
+        "level": 3,
+        "name": {
+          "local": "رقدالين",
+          "en": "Riqdalin",
+          "slug": "riqdalin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.887",
+      "lon": "11.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215068_attawilah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الطويلة",
+      "en": "Attawilah",
+      "slug": "attawilah"
+    },
+    "code": {
+      "id": "LY0215068_attawilah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215068",
+      "level": 3,
+      "name": {
+        "local": "رقدالين",
+        "en": "Riqdalin",
+        "slug": "riqdalin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215068",
+        "level": 3,
+        "name": {
+          "local": "رقدالين",
+          "en": "Riqdalin",
+          "slug": "riqdalin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.822",
+      "lon": "12.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215068_hamdun",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "حمدون",
+      "en": "Hamdun",
+      "slug": "hamdun"
+    },
+    "code": {
+      "id": "LY0215068_hamdun",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215068",
+      "level": 3,
+      "name": {
+        "local": "رقدالين",
+        "en": "Riqdalin",
+        "slug": "riqdalin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215068",
+        "level": 3,
+        "name": {
+          "local": "رقدالين",
+          "en": "Riqdalin",
+          "slug": "riqdalin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.887",
+      "lon": "11.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215068_riqdalin-al-markaz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "رقدالين المركز",
+      "en": "Riqdalin Al markaz",
+      "slug": "riqdalin-al-markaz"
+    },
+    "code": {
+      "id": "LY0215068_riqdalin-al-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215068",
+      "level": 3,
+      "name": {
+        "local": "رقدالين",
+        "en": "Riqdalin",
+        "slug": "riqdalin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215068",
+        "level": 3,
+        "name": {
+          "local": "رقدالين",
+          "en": "Riqdalin",
+          "slug": "riqdalin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.887",
+      "lon": "11.987"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

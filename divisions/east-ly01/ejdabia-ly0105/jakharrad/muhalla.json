@@ -1,0 +1,65 @@
+[
+  {
+    "id": "LY0105017_ijkharra",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اجخرة",
+      "en": "Ijkharra",
+      "slug": "ijkharra"
+    },
+    "code": {
+      "id": "LY0105017_ijkharra",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105017",
+      "level": 3,
+      "name": {
+        "local": "إجخرة",
+        "en": "Jakharrad",
+        "slug": "jakharrad"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105017",
+        "level": 3,
+        "name": {
+          "local": "إجخرة",
+          "en": "Jakharrad",
+          "slug": "jakharrad"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.296",
+      "lon": "21.65"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

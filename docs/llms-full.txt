@@ -1,0 +1,17 @@
+# Libya Administrative Divisions — Full Reference
+
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Per-Region Data Files
+
+- [East](https://github.com/open-admin-data/libya-administrative-divisions/blob/main/docs/llms-full/east-ly01.txt) — 7 districts, 26 baladiyas, 287 muhallas
+- [West](https://github.com/open-admin-data/libya-administrative-divisions/blob/main/docs/llms-full/west-ly02.txt) — 9 districts, 63 baladiyas, 741 muhallas
+- [South](https://github.com/open-admin-data/libya-administrative-divisions/blob/main/docs/llms-full/south-ly03.txt) — 6 districts, 15 baladiyas, 137 muhallas
+
+## Summary
+
+| Region | Districts | Baladiyas | Muhallas | 
+|---|---|---|---|
+| East | 7 | 26 | 287 | 
+| West | 9 | 63 | 741 | 
+| South | 6 | 15 | 137 | 

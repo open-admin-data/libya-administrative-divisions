@@ -1,0 +1,56 @@
+{
+  "id": "LY0107024",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "الكفرة",
+    "en": "Al Kufrah",
+    "slug": "al-kufrah"
+  },
+  "code": {
+    "id": "LY0107024",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0107",
+    "level": 2,
+    "name": {
+      "local": "الكفرة",
+      "en": "Alkufra",
+      "slug": "alkufra-ly0107"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    {
+      "id": "LY0107",
+      "level": 2,
+      "name": {
+        "local": "الكفرة",
+        "en": "Alkufra",
+        "slug": "alkufra-ly0107"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.199",
+    "lon": "23.293"
+  },
+  "metadata": {},
+  "source": {}
+}

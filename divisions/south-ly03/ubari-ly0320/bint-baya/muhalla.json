@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "LY0320091_akhalif",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اخليف",
+      "en": "Akhalif",
+      "slug": "akhalif"
+    },
+    "code": {
+      "id": "LY0320091_akhalif",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320091",
+      "level": 3,
+      "name": {
+        "local": "بنت بية",
+        "en": "Bint Baya",
+        "slug": "bint-baya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320091",
+        "level": 3,
+        "name": {
+          "local": "بنت بية",
+          "en": "Bint Baya",
+          "slug": "bint-baya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.696",
+      "lon": "13.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320091_al-tnahma",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "التناحمة",
+      "en": "Al tnahma",
+      "slug": "al-tnahma"
+    },
+    "code": {
+      "id": "LY0320091_al-tnahma",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320091",
+      "level": 3,
+      "name": {
+        "local": "بنت بية",
+        "en": "Bint Baya",
+        "slug": "bint-baya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320091",
+        "level": 3,
+        "name": {
+          "local": "بنت بية",
+          "en": "Bint Baya",
+          "slug": "bint-baya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.624",
+      "lon": "13.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320091_alaqrayah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القراية",
+      "en": "Alaqrayah",
+      "slug": "alaqrayah"
+    },
+    "code": {
+      "id": "LY0320091_alaqrayah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320091",
+      "level": 3,
+      "name": {
+        "local": "بنت بية",
+        "en": "Bint Baya",
+        "slug": "bint-baya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320091",
+        "level": 3,
+        "name": {
+          "local": "بنت بية",
+          "en": "Bint Baya",
+          "slug": "bint-baya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.543",
+      "lon": "13.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320091_bin-harith",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بن حارث",
+      "en": "Bin Harith",
+      "slug": "bin-harith"
+    },
+    "code": {
+      "id": "LY0320091_bin-harith",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320091",
+      "level": 3,
+      "name": {
+        "local": "بنت بية",
+        "en": "Bint Baya",
+        "slug": "bint-baya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320091",
+        "level": 3,
+        "name": {
+          "local": "بنت بية",
+          "en": "Bint Baya",
+          "slug": "bint-baya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.746",
+      "lon": "13.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320091_bint-baya-chamalia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بنت بية \\الشمالية",
+      "en": "Bint Baya chamalia",
+      "slug": "bint-baya-chamalia"
+    },
+    "code": {
+      "id": "LY0320091_bint-baya-chamalia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320091",
+      "level": 3,
+      "name": {
+        "local": "بنت بية",
+        "en": "Bint Baya",
+        "slug": "bint-baya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320091",
+        "level": 3,
+        "name": {
+          "local": "بنت بية",
+          "en": "Bint Baya",
+          "slug": "bint-baya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.644",
+      "lon": "13.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320091_bint-baya-el-janoubia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بنت بية \\الجنوبية",
+      "en": "Bint Baya El janoubia",
+      "slug": "bint-baya-el-janoubia"
+    },
+    "code": {
+      "id": "LY0320091_bint-baya-el-janoubia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320091",
+      "level": 3,
+      "name": {
+        "local": "بنت بية",
+        "en": "Bint Baya",
+        "slug": "bint-baya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320091",
+        "level": 3,
+        "name": {
+          "local": "بنت بية",
+          "en": "Bint Baya",
+          "slug": "bint-baya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.644",
+      "lon": "13.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320091_bint-baya-el-ouesta",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بنت بية \\الوسطى",
+      "en": "Bint Baya El ouesta",
+      "slug": "bint-baya-el-ouesta"
+    },
+    "code": {
+      "id": "LY0320091_bint-baya-el-ouesta",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320091",
+      "level": 3,
+      "name": {
+        "local": "بنت بية",
+        "en": "Bint Baya",
+        "slug": "bint-baya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320091",
+        "level": 3,
+        "name": {
+          "local": "بنت بية",
+          "en": "Bint Baya",
+          "slug": "bint-baya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.644",
+      "lon": "13.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320091_bint-baya-gharbia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بنت بية \\الغربية",
+      "en": "Bint Baya Gharbia",
+      "slug": "bint-baya-gharbia"
+    },
+    "code": {
+      "id": "LY0320091_bint-baya-gharbia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320091",
+      "level": 3,
+      "name": {
+        "local": "بنت بية",
+        "en": "Bint Baya",
+        "slug": "bint-baya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320091",
+        "level": 3,
+        "name": {
+          "local": "بنت بية",
+          "en": "Bint Baya",
+          "slug": "bint-baya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.644",
+      "lon": "13.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320091_bint-baya-markaz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بنت بية \\المركز",
+      "en": "Bint Baya markaz",
+      "slug": "bint-baya-markaz"
+    },
+    "code": {
+      "id": "LY0320091_bint-baya-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320091",
+      "level": 3,
+      "name": {
+        "local": "بنت بية",
+        "en": "Bint Baya",
+        "slug": "bint-baya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320091",
+        "level": 3,
+        "name": {
+          "local": "بنت بية",
+          "en": "Bint Baya",
+          "slug": "bint-baya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.644",
+      "lon": "13.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320091_el-abyadh",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الأبيض",
+      "en": "El Abyadh",
+      "slug": "el-abyadh"
+    },
+    "code": {
+      "id": "LY0320091_el-abyadh",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320091",
+      "level": 3,
+      "name": {
+        "local": "بنت بية",
+        "en": "Bint Baya",
+        "slug": "bint-baya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320091",
+        "level": 3,
+        "name": {
+          "local": "بنت بية",
+          "en": "Bint Baya",
+          "slug": "bint-baya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.759",
+      "lon": "14.001"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320091_el-hamra",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحمراء",
+      "en": "El Hamra",
+      "slug": "el-hamra"
+    },
+    "code": {
+      "id": "LY0320091_el-hamra",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320091",
+      "level": 3,
+      "name": {
+        "local": "بنت بية",
+        "en": "Bint Baya",
+        "slug": "bint-baya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320091",
+        "level": 3,
+        "name": {
+          "local": "بنت بية",
+          "en": "Bint Baya",
+          "slug": "bint-baya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.711",
+      "lon": "13.878"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320091_el-kalaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القلعة",
+      "en": "El Kalaa",
+      "slug": "el-kalaa"
+    },
+    "code": {
+      "id": "LY0320091_el-kalaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320091",
+      "level": 3,
+      "name": {
+        "local": "بنت بية",
+        "en": "Bint Baya",
+        "slug": "bint-baya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320091",
+        "level": 3,
+        "name": {
+          "local": "بنت بية",
+          "en": "Bint Baya",
+          "slug": "bint-baya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.678",
+      "lon": "13.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320091_fjij",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "فجيج",
+      "en": "Fjij",
+      "slug": "fjij"
+    },
+    "code": {
+      "id": "LY0320091_fjij",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320091",
+      "level": 3,
+      "name": {
+        "local": "بنت بية",
+        "en": "Bint Baya",
+        "slug": "bint-baya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320091",
+        "level": 3,
+        "name": {
+          "local": "بنت بية",
+          "en": "Bint Baya",
+          "slug": "bint-baya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.543",
+      "lon": "13.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320091_kbar-oun",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قبرعون",
+      "en": "Kbar Oun",
+      "slug": "kbar-oun"
+    },
+    "code": {
+      "id": "LY0320091_kbar-oun",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320091",
+      "level": 3,
+      "name": {
+        "local": "بنت بية",
+        "en": "Bint Baya",
+        "slug": "bint-baya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320091",
+        "level": 3,
+        "name": {
+          "local": "بنت بية",
+          "en": "Bint Baya",
+          "slug": "bint-baya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.576",
+      "lon": "13.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320091_larco",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "لاركو",
+      "en": "Larco",
+      "slug": "larco"
+    },
+    "code": {
+      "id": "LY0320091_larco",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320091",
+      "level": 3,
+      "name": {
+        "local": "بنت بية",
+        "en": "Bint Baya",
+        "slug": "bint-baya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320091",
+        "level": 3,
+        "name": {
+          "local": "بنت بية",
+          "en": "Bint Baya",
+          "slug": "bint-baya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.543",
+      "lon": "13.364"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320091_rkiba",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الرقيبة",
+      "en": "Rkiba",
+      "slug": "rkiba"
+    },
+    "code": {
+      "id": "LY0320091_rkiba",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320091",
+      "level": 3,
+      "name": {
+        "local": "بنت بية",
+        "en": "Bint Baya",
+        "slug": "bint-baya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320091",
+        "level": 3,
+        "name": {
+          "local": "بنت بية",
+          "en": "Bint Baya",
+          "slug": "bint-baya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.644",
+      "lon": "13.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320091_tkirkibah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تكركيبة",
+      "en": "Tkirkibah",
+      "slug": "tkirkibah"
+    },
+    "code": {
+      "id": "LY0320091_tkirkibah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320091",
+      "level": 3,
+      "name": {
+        "local": "بنت بية",
+        "en": "Bint Baya",
+        "slug": "bint-baya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320091",
+        "level": 3,
+        "name": {
+          "local": "بنت بية",
+          "en": "Bint Baya",
+          "slug": "bint-baya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.561",
+      "lon": "13.246"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

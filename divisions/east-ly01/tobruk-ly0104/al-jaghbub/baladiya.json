@@ -1,0 +1,56 @@
+{
+  "id": "LY0104015",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "الجغبوب",
+    "en": "Al Jaghbub",
+    "slug": "al-jaghbub"
+  },
+  "code": {
+    "id": "LY0104015",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0104",
+    "level": 2,
+    "name": {
+      "local": "طبرق",
+      "en": "Tobruk",
+      "slug": "tobruk-ly0104"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    {
+      "id": "LY0104",
+      "level": 2,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk-ly0104"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "29.741",
+    "lon": "24.516"
+  },
+  "metadata": {},
+  "source": {}
+}

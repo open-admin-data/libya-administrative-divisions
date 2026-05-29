@@ -1,0 +1,1325 @@
+[
+  {
+    "id": "LY0211044_abd-al-muniim-riadh",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عبدالمنعم رياض",
+      "en": "Abd al muniim riadh",
+      "slug": "abd-al-muniim-riadh"
+    },
+    "code": {
+      "id": "LY0211044_abd-al-muniim-riadh",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.813",
+      "lon": "13.27"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_abu-naim-jamaa-attahar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابو نعيم جامع الطاهر",
+      "en": "Abu naim jamaa attahar",
+      "slug": "abu-naim-jamaa-attahar"
+    },
+    "code": {
+      "id": "LY0211044_abu-naim-jamaa-attahar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.855",
+      "lon": "13.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_ain-zara",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عين زارة",
+      "en": "Ain zara",
+      "slug": "ain-zara"
+    },
+    "code": {
+      "id": "LY0211044_ain-zara",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.813",
+      "lon": "12.27"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_ain-zara-al-janubi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عين زارة الجنوبي",
+      "en": "Ain zara al janubi",
+      "slug": "ain-zara-al-janubi"
+    },
+    "code": {
+      "id": "LY0211044_ain-zara-al-janubi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.815",
+      "lon": "13.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_ain-zara-al-wasat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عين زارة الوسط",
+      "en": "Ain zara al wasat",
+      "slug": "ain-zara-al-wasat"
+    },
+    "code": {
+      "id": "LY0211044_ain-zara-al-wasat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.813",
+      "lon": "13.27"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_ain-zara-ashamali",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عين زارة الشمالي",
+      "en": "Ain zara ashamali",
+      "slug": "ain-zara-ashamali"
+    },
+    "code": {
+      "id": "LY0211044_ain-zara-ashamali",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.767",
+      "lon": "13.321"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_al-badri",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البدري",
+      "en": "Al badri",
+      "slug": "al-badri"
+    },
+    "code": {
+      "id": "LY0211044_al-badri",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.836",
+      "lon": "13.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_al-batata-bin-dkhil",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البطاطا بن دخيل",
+      "en": "Al batata bin dkhil",
+      "slug": "al-batata-bin-dkhil"
+    },
+    "code": {
+      "id": "LY0211044_al-batata-bin-dkhil",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.86",
+      "lon": "13.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_al-firdaws",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الفردوس",
+      "en": "Al firdaws",
+      "slug": "al-firdaws"
+    },
+    "code": {
+      "id": "LY0211044_al-firdaws",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.838",
+      "lon": "13.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_al-firnaj",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الفرناج",
+      "en": "Al firnaj",
+      "slug": "al-firnaj"
+    },
+    "code": {
+      "id": "LY0211044_al-firnaj",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.851",
+      "lon": "13.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_al-sibaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السبعة",
+      "en": "Al sibaa",
+      "slug": "al-sibaa"
+    },
+    "code": {
+      "id": "LY0211044_al-sibaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.856",
+      "lon": "13.262"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_asharkiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشرقية",
+      "en": "Asharkiyah",
+      "slug": "asharkiyah"
+    },
+    "code": {
+      "id": "LY0211044_asharkiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.833",
+      "lon": "13.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_augustus",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "20 اغسطس",
+      "en": "Augustus",
+      "slug": "augustus"
+    },
+    "code": {
+      "id": "LY0211044_augustus",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.85",
+      "lon": "13.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_bir-al-asta-milad",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بئر الأسطي ميلاد",
+      "en": "Bir al asta milad",
+      "slug": "bir-al-asta-milad"
+    },
+    "code": {
+      "id": "LY0211044_bir-al-asta-milad",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.813",
+      "lon": "13.27"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_fitra",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "فطرة",
+      "en": "Fitra",
+      "slug": "fitra"
+    },
+    "code": {
+      "id": "LY0211044_fitra",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.748",
+      "lon": "13.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_jabir-bin-hayan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جابر بن حيان",
+      "en": "Jabir bin hayan",
+      "slug": "jabir-bin-hayan"
+    },
+    "code": {
+      "id": "LY0211044_jabir-bin-hayan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.826",
+      "lon": "13.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_khalat-al-firjan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "خلة الفرجان",
+      "en": "Khalat al firjan",
+      "slug": "khalat-al-firjan"
+    },
+    "code": {
+      "id": "LY0211044_khalat-al-firjan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.79",
+      "lon": "13.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_salah-addin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "صلاح الدين",
+      "en": "Salah addin",
+      "slug": "salah-addin"
+    },
+    "code": {
+      "id": "LY0211044_salah-addin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.832",
+      "lon": "13.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_shuhadaa-ain-zara",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شهداء عين زارة",
+      "en": "Shuhadaa ain zara",
+      "slug": "shuhadaa-ain-zara"
+    },
+    "code": {
+      "id": "LY0211044_shuhadaa-ain-zara",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.82",
+      "lon": "13.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_shuhadaa-libya",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شهداء ليبيا",
+      "en": "Shuhadaa libya",
+      "slug": "shuhadaa-libya"
+    },
+    "code": {
+      "id": "LY0211044_shuhadaa-libya",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.895",
+      "lon": "13.181"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211044_tarik-ashuk",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "طريق الشوك",
+      "en": "Tarik ashuk",
+      "slug": "tarik-ashuk"
+    },
+    "code": {
+      "id": "LY0211044_tarik-ashuk",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211044",
+      "level": 3,
+      "name": {
+        "local": "عين زارة",
+        "en": "Ain Zara",
+        "slug": "ain-zara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211044",
+        "level": 3,
+        "name": {
+          "local": "عين زارة",
+          "en": "Ain Zara",
+          "slug": "ain-zara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.838",
+      "lon": "13.23"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

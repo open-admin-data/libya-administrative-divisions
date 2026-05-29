@@ -1,0 +1,56 @@
+{
+  "id": "LY0216083",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "الشرقية",
+    "en": "Al Sharqiyah",
+    "slug": "al-sharqiyah"
+  },
+  "code": {
+    "id": "LY0216083",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0216",
+    "level": 2,
+    "name": {
+      "local": "الجبل الغربي",
+      "en": "Al Jabal Al Gharbi",
+      "slug": "al-jabal-al-gharbi-ly0216"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    {
+      "id": "LY0216",
+      "level": 2,
+      "name": {
+        "local": "الجبل الغربي",
+        "en": "Al Jabal Al Gharbi",
+        "slug": "al-jabal-al-gharbi-ly0216"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "30.389",
+    "lon": "13.582"
+  },
+  "metadata": {},
+  "source": {}
+}

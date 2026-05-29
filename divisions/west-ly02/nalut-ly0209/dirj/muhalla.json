@@ -1,0 +1,443 @@
+[
+  {
+    "id": "LY0209035_al-chawaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشعواء",
+      "en": "Al Chawaa",
+      "slug": "al-chawaa"
+    },
+    "code": {
+      "id": "LY0209035_al-chawaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209035",
+      "level": 3,
+      "name": {
+        "local": "درج",
+        "en": "Dirj",
+        "slug": "dirj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209035",
+        "level": 3,
+        "name": {
+          "local": "درج",
+          "en": "Dirj",
+          "slug": "dirj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.983",
+      "lon": "10.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209035_awal",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أوال",
+      "en": "Awal",
+      "slug": "awal"
+    },
+    "code": {
+      "id": "LY0209035_awal",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209035",
+      "level": 3,
+      "name": {
+        "local": "درج",
+        "en": "Dirj",
+        "slug": "dirj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209035",
+        "level": 3,
+        "name": {
+          "local": "درج",
+          "en": "Dirj",
+          "slug": "dirj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.164",
+      "lon": "10.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209035_bangestan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بنغستان",
+      "en": "Bangestan",
+      "slug": "bangestan"
+    },
+    "code": {
+      "id": "LY0209035_bangestan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209035",
+      "level": 3,
+      "name": {
+        "local": "درج",
+        "en": "Dirj",
+        "slug": "dirj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209035",
+        "level": 3,
+        "name": {
+          "local": "درج",
+          "en": "Dirj",
+          "slug": "dirj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.164",
+      "lon": "10.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209035_dirj",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "درج",
+      "en": "Dirj",
+      "slug": "dirj"
+    },
+    "code": {
+      "id": "LY0209035_dirj",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209035",
+      "level": 3,
+      "name": {
+        "local": "درج",
+        "en": "Dirj",
+        "slug": "dirj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209035",
+        "level": 3,
+        "name": {
+          "local": "درج",
+          "en": "Dirj",
+          "slug": "dirj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.164",
+      "lon": "10.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209035_mattress",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ماترس",
+      "en": "Mattress",
+      "slug": "mattress"
+    },
+    "code": {
+      "id": "LY0209035_mattress",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209035",
+      "level": 3,
+      "name": {
+        "local": "درج",
+        "en": "Dirj",
+        "slug": "dirj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209035",
+        "level": 3,
+        "name": {
+          "local": "درج",
+          "en": "Dirj",
+          "slug": "dirj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.164",
+      "lon": "10.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209035_nokta",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "نقطة",
+      "en": "Nokta",
+      "slug": "nokta"
+    },
+    "code": {
+      "id": "LY0209035_nokta",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209035",
+      "level": 3,
+      "name": {
+        "local": "درج",
+        "en": "Dirj",
+        "slug": "dirj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209035",
+        "level": 3,
+        "name": {
+          "local": "درج",
+          "en": "Dirj",
+          "slug": "dirj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.192",
+      "lon": "10.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209035_sinaon",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيناون",
+      "en": "Sinaon",
+      "slug": "sinaon"
+    },
+    "code": {
+      "id": "LY0209035_sinaon",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209035",
+      "level": 3,
+      "name": {
+        "local": "درج",
+        "en": "Dirj",
+        "slug": "dirj"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209035",
+        "level": 3,
+        "name": {
+          "local": "درج",
+          "en": "Dirj",
+          "slug": "dirj"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.024",
+      "lon": "10.603"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

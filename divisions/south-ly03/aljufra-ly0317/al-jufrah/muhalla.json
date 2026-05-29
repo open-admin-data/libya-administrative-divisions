@@ -1,0 +1,569 @@
+[
+  {
+    "id": "LY0317086_el-foukaha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الفقهاء",
+      "en": "El Foukaha",
+      "slug": "el-foukaha"
+    },
+    "code": {
+      "id": "LY0317086_el-foukaha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0317086",
+      "level": 3,
+      "name": {
+        "local": "الجفرة",
+        "en": "Al Jufrah",
+        "slug": "al-jufrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0317",
+        "level": 2,
+        "name": {
+          "local": "الجفرة",
+          "en": "Aljufra",
+          "slug": "aljufra-ly0317"
+        }
+      },
+      {
+        "id": "LY0317086",
+        "level": 3,
+        "name": {
+          "local": "الجفرة",
+          "en": "Al Jufrah",
+          "slug": "al-jufrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.806",
+      "lon": "16.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0317086_hun",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "هون",
+      "en": "Hun",
+      "slug": "hun"
+    },
+    "code": {
+      "id": "LY0317086_hun",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0317086",
+      "level": 3,
+      "name": {
+        "local": "الجفرة",
+        "en": "Al Jufrah",
+        "slug": "al-jufrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0317",
+        "level": 2,
+        "name": {
+          "local": "الجفرة",
+          "en": "Aljufra",
+          "slug": "aljufra-ly0317"
+        }
+      },
+      {
+        "id": "LY0317086",
+        "level": 3,
+        "name": {
+          "local": "الجفرة",
+          "en": "Al Jufrah",
+          "slug": "al-jufrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.065",
+      "lon": "15.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0317086_hun-el-chamalia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "هون الشمالية",
+      "en": "Hun El chamalia",
+      "slug": "hun-el-chamalia"
+    },
+    "code": {
+      "id": "LY0317086_hun-el-chamalia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0317086",
+      "level": 3,
+      "name": {
+        "local": "الجفرة",
+        "en": "Al Jufrah",
+        "slug": "al-jufrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0317",
+        "level": 2,
+        "name": {
+          "local": "الجفرة",
+          "en": "Aljufra",
+          "slug": "aljufra-ly0317"
+        }
+      },
+      {
+        "id": "LY0317086",
+        "level": 3,
+        "name": {
+          "local": "الجفرة",
+          "en": "Al Jufrah",
+          "slug": "al-jufrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.122",
+      "lon": "15.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0317086_hun-el-janoubia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "هون الجنوبية",
+      "en": "Hun El Janoubia",
+      "slug": "hun-el-janoubia"
+    },
+    "code": {
+      "id": "LY0317086_hun-el-janoubia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0317086",
+      "level": 3,
+      "name": {
+        "local": "الجفرة",
+        "en": "Al Jufrah",
+        "slug": "al-jufrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0317",
+        "level": 2,
+        "name": {
+          "local": "الجفرة",
+          "en": "Aljufra",
+          "slug": "aljufra-ly0317"
+        }
+      },
+      {
+        "id": "LY0317086",
+        "level": 3,
+        "name": {
+          "local": "الجفرة",
+          "en": "Al Jufrah",
+          "slug": "al-jufrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.08",
+      "lon": "15.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0317086_oudan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ودان",
+      "en": "Oudan",
+      "slug": "oudan"
+    },
+    "code": {
+      "id": "LY0317086_oudan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0317086",
+      "level": 3,
+      "name": {
+        "local": "الجفرة",
+        "en": "Al Jufrah",
+        "slug": "al-jufrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0317",
+        "level": 2,
+        "name": {
+          "local": "الجفرة",
+          "en": "Aljufra",
+          "slug": "aljufra-ly0317"
+        }
+      },
+      {
+        "id": "LY0317086",
+        "level": 3,
+        "name": {
+          "local": "الجفرة",
+          "en": "Al Jufrah",
+          "slug": "al-jufrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.147",
+      "lon": "16.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0317086_oudan-el-chamalia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ودان الشمالية",
+      "en": "Oudan El chamalia",
+      "slug": "oudan-el-chamalia"
+    },
+    "code": {
+      "id": "LY0317086_oudan-el-chamalia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0317086",
+      "level": 3,
+      "name": {
+        "local": "الجفرة",
+        "en": "Al Jufrah",
+        "slug": "al-jufrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0317",
+        "level": 2,
+        "name": {
+          "local": "الجفرة",
+          "en": "Aljufra",
+          "slug": "aljufra-ly0317"
+        }
+      },
+      {
+        "id": "LY0317086",
+        "level": 3,
+        "name": {
+          "local": "الجفرة",
+          "en": "Al Jufrah",
+          "slug": "al-jufrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.161",
+      "lon": "16.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0317086_oudan-el-janoubia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ودان الجنوبية",
+      "en": "Oudan El janoubia",
+      "slug": "oudan-el-janoubia"
+    },
+    "code": {
+      "id": "LY0317086_oudan-el-janoubia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0317086",
+      "level": 3,
+      "name": {
+        "local": "الجفرة",
+        "en": "Al Jufrah",
+        "slug": "al-jufrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0317",
+        "level": 2,
+        "name": {
+          "local": "الجفرة",
+          "en": "Aljufra",
+          "slug": "aljufra-ly0317"
+        }
+      },
+      {
+        "id": "LY0317086",
+        "level": 3,
+        "name": {
+          "local": "الجفرة",
+          "en": "Al Jufrah",
+          "slug": "al-jufrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.148",
+      "lon": "16.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0317086_suknah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سوكنه",
+      "en": "Suknah",
+      "slug": "suknah"
+    },
+    "code": {
+      "id": "LY0317086_suknah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0317086",
+      "level": 3,
+      "name": {
+        "local": "الجفرة",
+        "en": "Al Jufrah",
+        "slug": "al-jufrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0317",
+        "level": 2,
+        "name": {
+          "local": "الجفرة",
+          "en": "Aljufra",
+          "slug": "aljufra-ly0317"
+        }
+      },
+      {
+        "id": "LY0317086",
+        "level": 3,
+        "name": {
+          "local": "الجفرة",
+          "en": "Al Jufrah",
+          "slug": "al-jufrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.022",
+      "lon": "15.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0317086_zalah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "زله",
+      "en": "Zalah",
+      "slug": "zalah"
+    },
+    "code": {
+      "id": "LY0317086_zalah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0317086",
+      "level": 3,
+      "name": {
+        "local": "الجفرة",
+        "en": "Al Jufrah",
+        "slug": "al-jufrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0317",
+        "level": 2,
+        "name": {
+          "local": "الجفرة",
+          "en": "Aljufra",
+          "slug": "aljufra-ly0317"
+        }
+      },
+      {
+        "id": "LY0317086",
+        "level": 3,
+        "name": {
+          "local": "الجفرة",
+          "en": "Al Jufrah",
+          "slug": "al-jufrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "28.547",
+      "lon": "17.54"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

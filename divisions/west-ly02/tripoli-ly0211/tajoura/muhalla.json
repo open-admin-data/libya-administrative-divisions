@@ -1,0 +1,569 @@
+[
+  {
+    "id": "LY0211043_al-barahiniyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الباراهنية",
+      "en": "Al barahiniyah",
+      "slug": "al-barahiniyah"
+    },
+    "code": {
+      "id": "LY0211043_al-barahiniyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211043",
+      "level": 3,
+      "name": {
+        "local": "تاجوراء",
+        "en": "Tajoura",
+        "slug": "tajoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211043",
+        "level": 3,
+        "name": {
+          "local": "تاجوراء",
+          "en": "Tajoura",
+          "slug": "tajoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.886",
+      "lon": "13.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211043_al-hamidiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحميدية",
+      "en": "Al hamidiyah",
+      "slug": "al-hamidiyah"
+    },
+    "code": {
+      "id": "LY0211043_al-hamidiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211043",
+      "level": 3,
+      "name": {
+        "local": "تاجوراء",
+        "en": "Tajoura",
+        "slug": "tajoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211043",
+        "level": 3,
+        "name": {
+          "local": "تاجوراء",
+          "en": "Tajoura",
+          "slug": "tajoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.877",
+      "lon": "13.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211043_al-hurriyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحرية",
+      "en": "Al hurriyah",
+      "slug": "al-hurriyah"
+    },
+    "code": {
+      "id": "LY0211043_al-hurriyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211043",
+      "level": 3,
+      "name": {
+        "local": "تاجوراء",
+        "en": "Tajoura",
+        "slug": "tajoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211043",
+        "level": 3,
+        "name": {
+          "local": "تاجوراء",
+          "en": "Tajoura",
+          "slug": "tajoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.881",
+      "lon": "13.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211043_al-mashay",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المشاي",
+      "en": "Al mashay",
+      "slug": "al-mashay"
+    },
+    "code": {
+      "id": "LY0211043_al-mashay",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211043",
+      "level": 3,
+      "name": {
+        "local": "تاجوراء",
+        "en": "Tajoura",
+        "slug": "tajoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211043",
+        "level": 3,
+        "name": {
+          "local": "تاجوراء",
+          "en": "Tajoura",
+          "slug": "tajoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.883",
+      "lon": "13.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211043_al-ottmaniyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العثمانية",
+      "en": "Al ottmaniyah",
+      "slug": "al-ottmaniyah"
+    },
+    "code": {
+      "id": "LY0211043_al-ottmaniyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211043",
+      "level": 3,
+      "name": {
+        "local": "تاجوراء",
+        "en": "Tajoura",
+        "slug": "tajoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211043",
+        "level": 3,
+        "name": {
+          "local": "تاجوراء",
+          "en": "Tajoura",
+          "slug": "tajoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.879",
+      "lon": "13.344"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211043_al-wadi-al-gharbi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوادي الغربي",
+      "en": "Al wadi al gharbi",
+      "slug": "al-wadi-al-gharbi"
+    },
+    "code": {
+      "id": "LY0211043_al-wadi-al-gharbi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211043",
+      "level": 3,
+      "name": {
+        "local": "تاجوراء",
+        "en": "Tajoura",
+        "slug": "tajoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211043",
+        "level": 3,
+        "name": {
+          "local": "تاجوراء",
+          "en": "Tajoura",
+          "slug": "tajoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.832",
+      "lon": "13.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211043_al-wadi-asharki",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوادى الشرقي",
+      "en": "Al wadi asharki",
+      "slug": "al-wadi-asharki"
+    },
+    "code": {
+      "id": "LY0211043_al-wadi-asharki",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211043",
+      "level": 3,
+      "name": {
+        "local": "تاجوراء",
+        "en": "Tajoura",
+        "slug": "tajoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211043",
+        "level": 3,
+        "name": {
+          "local": "تاجوراء",
+          "en": "Tajoura",
+          "slug": "tajoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.806",
+      "lon": "13.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211043_bil-ashhur",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بالأشهر",
+      "en": "Bil ashhur",
+      "slug": "bil-ashhur"
+    },
+    "code": {
+      "id": "LY0211043_bil-ashhur",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211043",
+      "level": 3,
+      "name": {
+        "local": "تاجوراء",
+        "en": "Tajoura",
+        "slug": "tajoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211043",
+        "level": 3,
+        "name": {
+          "local": "تاجوراء",
+          "en": "Tajoura",
+          "slug": "tajoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.883",
+      "lon": "13.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211043_sidi-khalifa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي خليفة",
+      "en": "Sidi Khalifa",
+      "slug": "sidi-khalifa"
+    },
+    "code": {
+      "id": "LY0211043_sidi-khalifa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211043",
+      "level": 3,
+      "name": {
+        "local": "تاجوراء",
+        "en": "Tajoura",
+        "slug": "tajoura"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211043",
+        "level": 3,
+        "name": {
+          "local": "تاجوراء",
+          "en": "Tajoura",
+          "slug": "tajoura"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.859",
+      "lon": "13.353"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

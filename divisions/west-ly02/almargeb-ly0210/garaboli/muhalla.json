@@ -1,0 +1,506 @@
+[
+  {
+    "id": "LY0210040_al-attiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العاطية",
+      "en": "Al attiyah",
+      "slug": "al-attiyah"
+    },
+    "code": {
+      "id": "LY0210040_al-attiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210040",
+      "level": 3,
+      "name": {
+        "local": "القره بولي",
+        "en": "Garaboli",
+        "slug": "garaboli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210040",
+        "level": 3,
+        "name": {
+          "local": "القره بولي",
+          "en": "Garaboli",
+          "slug": "garaboli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.768",
+      "lon": "13.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210040_al-khawalik",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الخوالق",
+      "en": "Al khawalik",
+      "slug": "al-khawalik"
+    },
+    "code": {
+      "id": "LY0210040_al-khawalik",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210040",
+      "level": 3,
+      "name": {
+        "local": "القره بولي",
+        "en": "Garaboli",
+        "slug": "garaboli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210040",
+        "level": 3,
+        "name": {
+          "local": "القره بولي",
+          "en": "Garaboli",
+          "slug": "garaboli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.741",
+      "lon": "13.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210040_al-kirwaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الكرواع",
+      "en": "Al kirwaa",
+      "slug": "al-kirwaa"
+    },
+    "code": {
+      "id": "LY0210040_al-kirwaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210040",
+      "level": 3,
+      "name": {
+        "local": "القره بولي",
+        "en": "Garaboli",
+        "slug": "garaboli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210040",
+        "level": 3,
+        "name": {
+          "local": "القره بولي",
+          "en": "Garaboli",
+          "slug": "garaboli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.738",
+      "lon": "13.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210040_al-krawa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الكراوة",
+      "en": "Al krawa",
+      "slug": "al-krawa"
+    },
+    "code": {
+      "id": "LY0210040_al-krawa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210040",
+      "level": 3,
+      "name": {
+        "local": "القره بولي",
+        "en": "Garaboli",
+        "slug": "garaboli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210040",
+        "level": 3,
+        "name": {
+          "local": "القره بولي",
+          "en": "Garaboli",
+          "slug": "garaboli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.743",
+      "lon": "13.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210040_al-kwiaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القويعة",
+      "en": "Al kwiaa",
+      "slug": "al-kwiaa"
+    },
+    "code": {
+      "id": "LY0210040_al-kwiaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210040",
+      "level": 3,
+      "name": {
+        "local": "القره بولي",
+        "en": "Garaboli",
+        "slug": "garaboli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210040",
+        "level": 3,
+        "name": {
+          "local": "القره بولي",
+          "en": "Garaboli",
+          "slug": "garaboli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.769",
+      "lon": "13.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210040_al-mirwej",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المرواج",
+      "en": "Al mirwej",
+      "slug": "al-mirwej"
+    },
+    "code": {
+      "id": "LY0210040_al-mirwej",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210040",
+      "level": 3,
+      "name": {
+        "local": "القره بولي",
+        "en": "Garaboli",
+        "slug": "garaboli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210040",
+        "level": 3,
+        "name": {
+          "local": "القره بولي",
+          "en": "Garaboli",
+          "slug": "garaboli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.717",
+      "lon": "13.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210040_arawajih",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الرواجح",
+      "en": "Arawajih",
+      "slug": "arawajih"
+    },
+    "code": {
+      "id": "LY0210040_arawajih",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210040",
+      "level": 3,
+      "name": {
+        "local": "القره بولي",
+        "en": "Garaboli",
+        "slug": "garaboli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210040",
+        "level": 3,
+        "name": {
+          "local": "القره بولي",
+          "en": "Garaboli",
+          "slug": "garaboli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.743",
+      "lon": "13.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210040_asharkiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشرقية",
+      "en": "Asharkiyah",
+      "slug": "asharkiyah"
+    },
+    "code": {
+      "id": "LY0210040_asharkiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210040",
+      "level": 3,
+      "name": {
+        "local": "القره بولي",
+        "en": "Garaboli",
+        "slug": "garaboli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210040",
+        "level": 3,
+        "name": {
+          "local": "القره بولي",
+          "en": "Garaboli",
+          "slug": "garaboli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.758",
+      "lon": "13.829"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "id": "LY0107",
+  "level": 2,
+  "level_name": {
+    "local": "شعبية",
+    "en": "District"
+  },
+  "name": {
+    "local": "الكفرة",
+    "en": "Alkufra",
+    "slug": "alkufra-ly0107"
+  },
+  "code": {
+    "id": "LY0107",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY01",
+    "level": 1,
+    "name": {
+      "local": "الشرق",
+      "en": "East",
+      "slug": "east-ly01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    }
+  ],
+  "children_count": {
+    "baladiya": 2,
+    "muhalla": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "23.29",
+    "lon": "22.09"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,48 @@
+{
+  "id": "LY0209",
+  "level": 2,
+  "level_name": {
+    "local": "شعبية",
+    "en": "District"
+  },
+  "name": {
+    "local": "نالوت",
+    "en": "Nalut",
+    "slug": "nalut-ly0209"
+  },
+  "code": {
+    "id": "LY0209",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY02",
+    "level": 1,
+    "name": {
+      "local": "الغرب",
+      "en": "West",
+      "slug": "west-ly02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    }
+  ],
+  "children_count": {
+    "baladiya": 8,
+    "muhalla": 62
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "30.598",
+    "lon": "11.024"
+  },
+  "metadata": {},
+  "source": {}
+}

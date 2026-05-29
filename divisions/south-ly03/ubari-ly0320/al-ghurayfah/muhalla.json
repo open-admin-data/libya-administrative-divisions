@@ -1,0 +1,632 @@
+[
+  {
+    "id": "LY0320093_al-jarma",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جرمة",
+      "en": "Al jarma",
+      "slug": "al-jarma"
+    },
+    "code": {
+      "id": "LY0320093_al-jarma",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320093",
+      "level": 3,
+      "name": {
+        "local": "الغريفة",
+        "en": "Al Ghurayfah",
+        "slug": "al-ghurayfah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320093",
+        "level": 3,
+        "name": {
+          "local": "الغريفة",
+          "en": "Al Ghurayfah",
+          "slug": "al-ghurayfah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.526",
+      "lon": "13.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320093_alfakhfakha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الفخفاخة",
+      "en": "Alfakhfakha",
+      "slug": "alfakhfakha"
+    },
+    "code": {
+      "id": "LY0320093_alfakhfakha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320093",
+      "level": 3,
+      "name": {
+        "local": "الغريفة",
+        "en": "Al Ghurayfah",
+        "slug": "al-ghurayfah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320093",
+        "level": 3,
+        "name": {
+          "local": "الغريفة",
+          "en": "Al Ghurayfah",
+          "slug": "al-ghurayfah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.563",
+      "lon": "13.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320093_alqairat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القعيرات",
+      "en": "Alqairat",
+      "slug": "alqairat"
+    },
+    "code": {
+      "id": "LY0320093_alqairat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320093",
+      "level": 3,
+      "name": {
+        "local": "الغريفة",
+        "en": "Al Ghurayfah",
+        "slug": "al-ghurayfah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320093",
+        "level": 3,
+        "name": {
+          "local": "الغريفة",
+          "en": "Al Ghurayfah",
+          "slug": "al-ghurayfah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.527",
+      "lon": "12.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320093_chamalia-ghuraifa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشمالية \\الغريفة",
+      "en": "Chamalia \\ Ghuraifa",
+      "slug": "chamalia-ghuraifa"
+    },
+    "code": {
+      "id": "LY0320093_chamalia-ghuraifa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320093",
+      "level": 3,
+      "name": {
+        "local": "الغريفة",
+        "en": "Al Ghurayfah",
+        "slug": "al-ghurayfah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320093",
+        "level": 3,
+        "name": {
+          "local": "الغريفة",
+          "en": "Al Ghurayfah",
+          "slug": "al-ghurayfah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.526",
+      "lon": "13.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320093_ghuraifa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغريفة",
+      "en": "Ghuraifa",
+      "slug": "ghuraifa"
+    },
+    "code": {
+      "id": "LY0320093_ghuraifa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320093",
+      "level": 3,
+      "name": {
+        "local": "الغريفة",
+        "en": "Al Ghurayfah",
+        "slug": "al-ghurayfah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320093",
+        "level": 3,
+        "name": {
+          "local": "الغريفة",
+          "en": "Al Ghurayfah",
+          "slug": "al-ghurayfah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.526",
+      "lon": "13.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320093_ibrik",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابريك",
+      "en": "Ibrik",
+      "slug": "ibrik"
+    },
+    "code": {
+      "id": "LY0320093_ibrik",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320093",
+      "level": 3,
+      "name": {
+        "local": "الغريفة",
+        "en": "Al Ghurayfah",
+        "slug": "al-ghurayfah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320093",
+        "level": 3,
+        "name": {
+          "local": "الغريفة",
+          "en": "Al Ghurayfah",
+          "slug": "al-ghurayfah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.553",
+      "lon": "13.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320093_kheraiq",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الخرائق",
+      "en": "Kheraiq",
+      "slug": "kheraiq"
+    },
+    "code": {
+      "id": "LY0320093_kheraiq",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320093",
+      "level": 3,
+      "name": {
+        "local": "الغريفة",
+        "en": "Al Ghurayfah",
+        "slug": "al-ghurayfah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320093",
+        "level": 3,
+        "name": {
+          "local": "الغريفة",
+          "en": "Al Ghurayfah",
+          "slug": "al-ghurayfah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.559",
+      "lon": "13.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320093_qraqrah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قراقرة",
+      "en": "Qraqrah",
+      "slug": "qraqrah"
+    },
+    "code": {
+      "id": "LY0320093_qraqrah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320093",
+      "level": 3,
+      "name": {
+        "local": "الغريفة",
+        "en": "Al Ghurayfah",
+        "slug": "al-ghurayfah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320093",
+        "level": 3,
+        "name": {
+          "local": "الغريفة",
+          "en": "Al Ghurayfah",
+          "slug": "al-ghurayfah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.526",
+      "lon": "13.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320093_touche",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "توش",
+      "en": "Touche",
+      "slug": "touche"
+    },
+    "code": {
+      "id": "LY0320093_touche",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320093",
+      "level": 3,
+      "name": {
+        "local": "الغريفة",
+        "en": "Al Ghurayfah",
+        "slug": "al-ghurayfah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320093",
+        "level": 3,
+        "name": {
+          "local": "الغريفة",
+          "en": "Al Ghurayfah",
+          "slug": "al-ghurayfah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.541",
+      "lon": "13.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320093_toyota",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تويوة",
+      "en": "Toyota",
+      "slug": "toyota"
+    },
+    "code": {
+      "id": "LY0320093_toyota",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320093",
+      "level": 3,
+      "name": {
+        "local": "الغريفة",
+        "en": "Al Ghurayfah",
+        "slug": "al-ghurayfah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      },
+      {
+        "id": "LY0320093",
+        "level": 3,
+        "name": {
+          "local": "الغريفة",
+          "en": "Al Ghurayfah",
+          "slug": "al-ghurayfah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.564",
+      "lon": "13.168"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

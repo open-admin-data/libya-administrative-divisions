@@ -1,0 +1,31 @@
+{
+  "id": "LY02",
+  "level": 1,
+  "level_name": {
+    "local": "إقليم",
+    "en": "Region"
+  },
+  "name": {
+    "local": "الغرب",
+    "en": "West",
+    "slug": "west-ly02"
+  },
+  "code": {
+    "id": "LY02",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 9,
+    "muhalla": 741,
+    "baladiya": 63
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "30.826",
+    "lon": "14.155"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,821 @@
+[
+  {
+    "id": "LY0101005_ablakhna",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابلخنة",
+      "en": "Ablakhna",
+      "slug": "ablakhna"
+    },
+    "code": {
+      "id": "LY0101005_ablakhna",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101005",
+      "level": 3,
+      "name": {
+        "local": "الأبرق",
+        "en": "Labraq",
+        "slug": "labraq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101005",
+        "level": 3,
+        "name": {
+          "local": "الأبرق",
+          "en": "Labraq",
+          "slug": "labraq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.787",
+      "lon": "21.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101005_abraq-el-chamali",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الابرق الشمالي",
+      "en": "Abraq El Chamali",
+      "slug": "abraq-el-chamali"
+    },
+    "code": {
+      "id": "LY0101005_abraq-el-chamali",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101005",
+      "level": 3,
+      "name": {
+        "local": "الأبرق",
+        "en": "Labraq",
+        "slug": "labraq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101005",
+        "level": 3,
+        "name": {
+          "local": "الأبرق",
+          "en": "Labraq",
+          "slug": "labraq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.787",
+      "lon": "21.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101005_abraq-el-janoubi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الابرق الجنوبي",
+      "en": "Abraq El Janoubi",
+      "slug": "abraq-el-janoubi"
+    },
+    "code": {
+      "id": "LY0101005_abraq-el-janoubi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101005",
+      "level": 3,
+      "name": {
+        "local": "الأبرق",
+        "en": "Labraq",
+        "slug": "labraq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101005",
+        "level": 3,
+        "name": {
+          "local": "الأبرق",
+          "en": "Labraq",
+          "slug": "labraq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.787",
+      "lon": "21.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101005_abraq-el-markaz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الابرق المركز",
+      "en": "Abraq El Markaz",
+      "slug": "abraq-el-markaz"
+    },
+    "code": {
+      "id": "LY0101005_abraq-el-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101005",
+      "level": 3,
+      "name": {
+        "local": "الأبرق",
+        "en": "Labraq",
+        "slug": "labraq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101005",
+        "level": 3,
+        "name": {
+          "local": "الأبرق",
+          "en": "Labraq",
+          "slug": "labraq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.787",
+      "lon": "21.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101005_alsufsaf",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الصفصاف",
+      "en": "Alsufsaf",
+      "slug": "alsufsaf"
+    },
+    "code": {
+      "id": "LY0101005_alsufsaf",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101005",
+      "level": 3,
+      "name": {
+        "local": "الأبرق",
+        "en": "Labraq",
+        "slug": "labraq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101005",
+        "level": 3,
+        "name": {
+          "local": "الأبرق",
+          "en": "Labraq",
+          "slug": "labraq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.778",
+      "lon": "21.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101005_el-ezzeiat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العزيات",
+      "en": "El Ezzeiat",
+      "slug": "el-ezzeiat"
+    },
+    "code": {
+      "id": "LY0101005_el-ezzeiat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101005",
+      "level": 3,
+      "name": {
+        "local": "الأبرق",
+        "en": "Labraq",
+        "slug": "labraq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101005",
+        "level": 3,
+        "name": {
+          "local": "الأبرق",
+          "en": "Labraq",
+          "slug": "labraq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.787",
+      "lon": "21.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101005_el-matar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المطار",
+      "en": "EL Matar",
+      "slug": "el-matar"
+    },
+    "code": {
+      "id": "LY0101005_el-matar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101005",
+      "level": 3,
+      "name": {
+        "local": "الأبرق",
+        "en": "Labraq",
+        "slug": "labraq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101005",
+        "level": 3,
+        "name": {
+          "local": "الأبرق",
+          "en": "Labraq",
+          "slug": "labraq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.789",
+      "lon": "21.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101005_khawlan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "خـــــولان",
+      "en": "Khawlan",
+      "slug": "khawlan"
+    },
+    "code": {
+      "id": "LY0101005_khawlan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101005",
+      "level": 3,
+      "name": {
+        "local": "الأبرق",
+        "en": "Labraq",
+        "slug": "labraq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101005",
+        "level": 3,
+        "name": {
+          "local": "الأبرق",
+          "en": "Labraq",
+          "slug": "labraq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.787",
+      "lon": "21.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101005_lali",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "لا لــــي",
+      "en": "Lali",
+      "slug": "lali"
+    },
+    "code": {
+      "id": "LY0101005_lali",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101005",
+      "level": 3,
+      "name": {
+        "local": "الأبرق",
+        "en": "Labraq",
+        "slug": "labraq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101005",
+        "level": 3,
+        "name": {
+          "local": "الأبرق",
+          "en": "Labraq",
+          "slug": "labraq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.724",
+      "lon": "21.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101005_mekhili",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المخيلـــي",
+      "en": "Mekhili",
+      "slug": "mekhili"
+    },
+    "code": {
+      "id": "LY0101005_mekhili",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101005",
+      "level": 3,
+      "name": {
+        "local": "الأبرق",
+        "en": "Labraq",
+        "slug": "labraq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101005",
+        "level": 3,
+        "name": {
+          "local": "الأبرق",
+          "en": "Labraq",
+          "slug": "labraq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.787",
+      "lon": "21.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101005_tert",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ترت",
+      "en": "Tert",
+      "slug": "tert"
+    },
+    "code": {
+      "id": "LY0101005_tert",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101005",
+      "level": 3,
+      "name": {
+        "local": "الأبرق",
+        "en": "Labraq",
+        "slug": "labraq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101005",
+        "level": 3,
+        "name": {
+          "local": "الأبرق",
+          "en": "Labraq",
+          "slug": "labraq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.795",
+      "lon": "22.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101005_tert-el-jadida",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تـــرت الجديدة",
+      "en": "Tert El Jadida",
+      "slug": "tert-el-jadida"
+    },
+    "code": {
+      "id": "LY0101005_tert-el-jadida",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101005",
+      "level": 3,
+      "name": {
+        "local": "الأبرق",
+        "en": "Labraq",
+        "slug": "labraq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101005",
+        "level": 3,
+        "name": {
+          "local": "الأبرق",
+          "en": "Labraq",
+          "slug": "labraq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.795",
+      "lon": "22.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101005_tert-el-kadima",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ترت القديمة",
+      "en": "Tert El Kadima",
+      "slug": "tert-el-kadima"
+    },
+    "code": {
+      "id": "LY0101005_tert-el-kadima",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101005",
+      "level": 3,
+      "name": {
+        "local": "الأبرق",
+        "en": "Labraq",
+        "slug": "labraq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101005",
+        "level": 3,
+        "name": {
+          "local": "الأبرق",
+          "en": "Labraq",
+          "slug": "labraq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.787",
+      "lon": "21.998"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "LY0322096_al-boukha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البخي",
+      "en": "Al boukha",
+      "slug": "al-boukha"
+    },
+    "code": {
+      "id": "LY0322096_al-boukha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322096",
+      "level": 3,
+      "name": {
+        "local": "القطرون",
+        "en": "Al Qatrun",
+        "slug": "al-qatrun"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322096",
+        "level": 3,
+        "name": {
+          "local": "القطرون",
+          "en": "Al Qatrun",
+          "slug": "al-qatrun"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.889",
+      "lon": "14.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322096_al-qatrun",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القطرون",
+      "en": "Al Qatrun",
+      "slug": "al-qatrun"
+    },
+    "code": {
+      "id": "LY0322096_al-qatrun",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322096",
+      "level": 3,
+      "name": {
+        "local": "القطرون",
+        "en": "Al Qatrun",
+        "slug": "al-qatrun"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322096",
+        "level": 3,
+        "name": {
+          "local": "القطرون",
+          "en": "Al Qatrun",
+          "slug": "al-qatrun"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.889",
+      "lon": "14.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322096_el-janoubia-al-qatrun",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجنوبية \\القطرون",
+      "en": "El janoubia \\ Al Qatrun",
+      "slug": "el-janoubia-al-qatrun"
+    },
+    "code": {
+      "id": "LY0322096_el-janoubia-al-qatrun",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322096",
+      "level": 3,
+      "name": {
+        "local": "القطرون",
+        "en": "Al Qatrun",
+        "slug": "al-qatrun"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322096",
+        "level": 3,
+        "name": {
+          "local": "القطرون",
+          "en": "Al Qatrun",
+          "slug": "al-qatrun"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.889",
+      "lon": "14.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322096_enkercnamah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "نقركنما",
+      "en": "Enkercnamah",
+      "slug": "enkercnamah"
+    },
+    "code": {
+      "id": "LY0322096_enkercnamah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322096",
+      "level": 3,
+      "name": {
+        "local": "القطرون",
+        "en": "Al Qatrun",
+        "slug": "al-qatrun"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322096",
+        "level": 3,
+        "name": {
+          "local": "القطرون",
+          "en": "Al Qatrun",
+          "slug": "al-qatrun"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.889",
+      "lon": "14.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322096_madroussa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مدروسة",
+      "en": "Madroussa",
+      "slug": "madroussa"
+    },
+    "code": {
+      "id": "LY0322096_madroussa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322096",
+      "level": 3,
+      "name": {
+        "local": "القطرون",
+        "en": "Al Qatrun",
+        "slug": "al-qatrun"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322096",
+        "level": 3,
+        "name": {
+          "local": "القطرون",
+          "en": "Al Qatrun",
+          "slug": "al-qatrun"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.889",
+      "lon": "14.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322096_tjrhi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تجرهي",
+      "en": "Tjrhi",
+      "slug": "tjrhi"
+    },
+    "code": {
+      "id": "LY0322096_tjrhi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322096",
+      "level": 3,
+      "name": {
+        "local": "القطرون",
+        "en": "Al Qatrun",
+        "slug": "al-qatrun"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322096",
+        "level": 3,
+        "name": {
+          "local": "القطرون",
+          "en": "Al Qatrun",
+          "slug": "al-qatrun"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.332",
+      "lon": "14.272"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

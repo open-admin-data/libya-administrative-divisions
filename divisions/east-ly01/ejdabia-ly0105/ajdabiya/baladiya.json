@@ -1,0 +1,56 @@
+{
+  "id": "LY0105020",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "اجدابيا",
+    "en": "Ajdabiya",
+    "slug": "ajdabiya"
+  },
+  "code": {
+    "id": "LY0105020",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0105",
+    "level": 2,
+    "name": {
+      "local": "اجدابيا",
+      "en": "Ejdabia",
+      "slug": "ejdabia-ly0105"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    {
+      "id": "LY0105",
+      "level": 2,
+      "name": {
+        "local": "اجدابيا",
+        "en": "Ejdabia",
+        "slug": "ejdabia-ly0105"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "30.755",
+    "lon": "20.223"
+  },
+  "metadata": {},
+  "source": {}
+}

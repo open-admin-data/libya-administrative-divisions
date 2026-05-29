@@ -1,0 +1,317 @@
+[
+  {
+    "id": "LY0209034_almadina",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المدينة",
+      "en": "Almadina",
+      "slug": "almadina"
+    },
+    "code": {
+      "id": "LY0209034_almadina",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209034",
+      "level": 3,
+      "name": {
+        "local": "وازن",
+        "en": "Wazin",
+        "slug": "wazin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209034",
+        "level": 3,
+        "name": {
+          "local": "وازن",
+          "en": "Wazin",
+          "slug": "wazin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.161",
+      "lon": "10.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209034_amosuf",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اموسوف",
+      "en": "Amosuf",
+      "slug": "amosuf"
+    },
+    "code": {
+      "id": "LY0209034_amosuf",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209034",
+      "level": 3,
+      "name": {
+        "local": "وازن",
+        "en": "Wazin",
+        "slug": "wazin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209034",
+        "level": 3,
+        "name": {
+          "local": "وازن",
+          "en": "Wazin",
+          "slug": "wazin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.946",
+      "lon": "10.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209034_tamesru",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تمسرو",
+      "en": "Tamesru",
+      "slug": "tamesru"
+    },
+    "code": {
+      "id": "LY0209034_tamesru",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209034",
+      "level": 3,
+      "name": {
+        "local": "وازن",
+        "en": "Wazin",
+        "slug": "wazin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209034",
+        "level": 3,
+        "name": {
+          "local": "وازن",
+          "en": "Wazin",
+          "slug": "wazin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.946",
+      "lon": "10.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209034_tenfweyat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تنفويات",
+      "en": "Tenfweyat",
+      "slug": "tenfweyat"
+    },
+    "code": {
+      "id": "LY0209034_tenfweyat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209034",
+      "level": 3,
+      "name": {
+        "local": "وازن",
+        "en": "Wazin",
+        "slug": "wazin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209034",
+        "level": 3,
+        "name": {
+          "local": "وازن",
+          "en": "Wazin",
+          "slug": "wazin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.946",
+      "lon": "10.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209034_wazin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "وازن",
+      "en": "Wazin",
+      "slug": "wazin"
+    },
+    "code": {
+      "id": "LY0209034_wazin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209034",
+      "level": 3,
+      "name": {
+        "local": "وازن",
+        "en": "Wazin",
+        "slug": "wazin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209034",
+        "level": 3,
+        "name": {
+          "local": "وازن",
+          "en": "Wazin",
+          "slug": "wazin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.946",
+      "lon": "10.67"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

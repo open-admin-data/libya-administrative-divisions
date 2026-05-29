@@ -1,0 +1,48 @@
+{
+  "id": "LY0317",
+  "level": 2,
+  "level_name": {
+    "local": "شعبية",
+    "en": "District"
+  },
+  "name": {
+    "local": "الجفرة",
+    "en": "Aljufra",
+    "slug": "aljufra-ly0317"
+  },
+  "code": {
+    "id": "LY0317",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY03",
+    "level": 1,
+    "name": {
+      "local": "الجنوب",
+      "en": "South",
+      "slug": "south-ly03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY03",
+      "level": 1,
+      "name": {
+        "local": "الجنوب",
+        "en": "South",
+        "slug": "south-ly03"
+      }
+    }
+  ],
+  "children_count": {
+    "baladiya": 1,
+    "muhalla": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "27.956",
+    "lon": "17.527"
+  },
+  "metadata": {},
+  "source": {}
+}

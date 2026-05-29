@@ -1,0 +1,632 @@
+[
+  {
+    "id": "LY0107024_bzimah-jadida",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بزيمة الجديدة",
+      "en": "Bzimah jadida",
+      "slug": "bzimah-jadida"
+    },
+    "code": {
+      "id": "LY0107024_bzimah-jadida",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0107024",
+      "level": 3,
+      "name": {
+        "local": "الكفرة",
+        "en": "Al Kufrah",
+        "slug": "al-kufrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0107",
+        "level": 2,
+        "name": {
+          "local": "الكفرة",
+          "en": "Alkufra",
+          "slug": "alkufra-ly0107"
+        }
+      },
+      {
+        "id": "LY0107024",
+        "level": 3,
+        "name": {
+          "local": "الكفرة",
+          "en": "Al Kufrah",
+          "slug": "al-kufrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.917",
+      "lon": "22.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0107024_hawari",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الهواري",
+      "en": "Hawari",
+      "slug": "hawari"
+    },
+    "code": {
+      "id": "LY0107024_hawari",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0107024",
+      "level": 3,
+      "name": {
+        "local": "الكفرة",
+        "en": "Al Kufrah",
+        "slug": "al-kufrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0107",
+        "level": 2,
+        "name": {
+          "local": "الكفرة",
+          "en": "Alkufra",
+          "slug": "alkufra-ly0107"
+        }
+      },
+      {
+        "id": "LY0107024",
+        "level": 3,
+        "name": {
+          "local": "الكفرة",
+          "en": "Al Kufrah",
+          "slug": "al-kufrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.324",
+      "lon": "23.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0107024_hay-shura",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "حي الشورى",
+      "en": "Hay Shura",
+      "slug": "hay-shura"
+    },
+    "code": {
+      "id": "LY0107024_hay-shura",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0107024",
+      "level": 3,
+      "name": {
+        "local": "الكفرة",
+        "en": "Al Kufrah",
+        "slug": "al-kufrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0107",
+        "level": 2,
+        "name": {
+          "local": "الكفرة",
+          "en": "Alkufra",
+          "slug": "alkufra-ly0107"
+        }
+      },
+      {
+        "id": "LY0107024",
+        "level": 3,
+        "name": {
+          "local": "الكفرة",
+          "en": "Al Kufrah",
+          "slug": "al-kufrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.192",
+      "lon": "23.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0107024_huwiri",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الهوويري",
+      "en": "Huwiri",
+      "slug": "huwiri"
+    },
+    "code": {
+      "id": "LY0107024_huwiri",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0107024",
+      "level": 3,
+      "name": {
+        "local": "الكفرة",
+        "en": "Al Kufrah",
+        "slug": "al-kufrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0107",
+        "level": 2,
+        "name": {
+          "local": "الكفرة",
+          "en": "Alkufra",
+          "slug": "alkufra-ly0107"
+        }
+      },
+      {
+        "id": "LY0107024",
+        "level": 3,
+        "name": {
+          "local": "الكفرة",
+          "en": "Al Kufrah",
+          "slug": "al-kufrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.199",
+      "lon": "23.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0107024_jawf-charqui",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجوف الشرقي (حي المطار)",
+      "en": "Jawf charqui",
+      "slug": "jawf-charqui"
+    },
+    "code": {
+      "id": "LY0107024_jawf-charqui",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0107024",
+      "level": 3,
+      "name": {
+        "local": "الكفرة",
+        "en": "Al Kufrah",
+        "slug": "al-kufrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0107",
+        "level": 2,
+        "name": {
+          "local": "الكفرة",
+          "en": "Alkufra",
+          "slug": "alkufra-ly0107"
+        }
+      },
+      {
+        "id": "LY0107024",
+        "level": 3,
+        "name": {
+          "local": "الكفرة",
+          "en": "Al Kufrah",
+          "slug": "al-kufrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.237",
+      "lon": "23.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0107024_jawf-gharbi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجوف الغربي",
+      "en": "Jawf Gharbi",
+      "slug": "jawf-gharbi"
+    },
+    "code": {
+      "id": "LY0107024_jawf-gharbi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0107024",
+      "level": 3,
+      "name": {
+        "local": "الكفرة",
+        "en": "Al Kufrah",
+        "slug": "al-kufrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0107",
+        "level": 2,
+        "name": {
+          "local": "الكفرة",
+          "en": "Alkufra",
+          "slug": "alkufra-ly0107"
+        }
+      },
+      {
+        "id": "LY0107024",
+        "level": 3,
+        "name": {
+          "local": "الكفرة",
+          "en": "Al Kufrah",
+          "slug": "al-kufrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.214",
+      "lon": "23.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0107024_jawf-markaz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجوف المركز",
+      "en": "Jawf markaz",
+      "slug": "jawf-markaz"
+    },
+    "code": {
+      "id": "LY0107024_jawf-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0107024",
+      "level": 3,
+      "name": {
+        "local": "الكفرة",
+        "en": "Al Kufrah",
+        "slug": "al-kufrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0107",
+        "level": 2,
+        "name": {
+          "local": "الكفرة",
+          "en": "Alkufra",
+          "slug": "alkufra-ly0107"
+        }
+      },
+      {
+        "id": "LY0107024",
+        "level": 3,
+        "name": {
+          "local": "الكفرة",
+          "en": "Al Kufrah",
+          "slug": "al-kufrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.203",
+      "lon": "23.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0107024_kafra-el-jadida",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الكفرة الجديدة",
+      "en": "Kafra El jadida",
+      "slug": "kafra-el-jadida"
+    },
+    "code": {
+      "id": "LY0107024_kafra-el-jadida",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0107024",
+      "level": 3,
+      "name": {
+        "local": "الكفرة",
+        "en": "Al Kufrah",
+        "slug": "al-kufrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0107",
+        "level": 2,
+        "name": {
+          "local": "الكفرة",
+          "en": "Alkufra",
+          "slug": "alkufra-ly0107"
+        }
+      },
+      {
+        "id": "LY0107024",
+        "level": 3,
+        "name": {
+          "local": "الكفرة",
+          "en": "Al Kufrah",
+          "slug": "al-kufrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.19",
+      "lon": "23.302"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0107024_rbaaniah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ربيانة",
+      "en": "Rbaaniah",
+      "slug": "rbaaniah"
+    },
+    "code": {
+      "id": "LY0107024_rbaaniah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0107024",
+      "level": 3,
+      "name": {
+        "local": "الكفرة",
+        "en": "Al Kufrah",
+        "slug": "al-kufrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0107",
+        "level": 2,
+        "name": {
+          "local": "الكفرة",
+          "en": "Alkufra",
+          "slug": "alkufra-ly0107"
+        }
+      },
+      {
+        "id": "LY0107024",
+        "level": 3,
+        "name": {
+          "local": "الكفرة",
+          "en": "Al Kufrah",
+          "slug": "al-kufrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.189",
+      "lon": "21.993"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0107024_talaba",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الطلابه",
+      "en": "Talaba",
+      "slug": "talaba"
+    },
+    "code": {
+      "id": "LY0107024_talaba",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0107024",
+      "level": 3,
+      "name": {
+        "local": "الكفرة",
+        "en": "Al Kufrah",
+        "slug": "al-kufrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0107",
+        "level": 2,
+        "name": {
+          "local": "الكفرة",
+          "en": "Alkufra",
+          "slug": "alkufra-ly0107"
+        }
+      },
+      {
+        "id": "LY0107024",
+        "level": 3,
+        "name": {
+          "local": "الكفرة",
+          "en": "Al Kufrah",
+          "slug": "al-kufrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.031",
+      "lon": "23.128"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

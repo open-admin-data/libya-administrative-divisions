@@ -1,0 +1,56 @@
+{
+  "id": "LY0211044",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "عين زارة",
+    "en": "Ain Zara",
+    "slug": "ain-zara"
+  },
+  "code": {
+    "id": "LY0211044",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0211",
+    "level": 2,
+    "name": {
+      "local": "طرابلس",
+      "en": "Tripoli",
+      "slug": "tripoli-ly0211"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    {
+      "id": "LY0211",
+      "level": 2,
+      "name": {
+        "local": "طرابلس",
+        "en": "Tripoli",
+        "slug": "tripoli-ly0211"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "32.813",
+    "lon": "13.27"
+  },
+  "metadata": {},
+  "source": {}
+}

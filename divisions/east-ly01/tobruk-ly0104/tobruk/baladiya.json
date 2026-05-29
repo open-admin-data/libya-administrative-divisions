@@ -1,0 +1,56 @@
+{
+  "id": "LY0104016",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "طبرق",
+    "en": "Tobruk",
+    "slug": "tobruk"
+  },
+  "code": {
+    "id": "LY0104016",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0104",
+    "level": 2,
+    "name": {
+      "local": "طبرق",
+      "en": "Tobruk",
+      "slug": "tobruk-ly0104"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    {
+      "id": "LY0104",
+      "level": 2,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk-ly0104"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "32.077",
+    "lon": "23.96"
+  },
+  "metadata": {},
+  "source": {}
+}

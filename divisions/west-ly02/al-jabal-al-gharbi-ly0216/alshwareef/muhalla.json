@@ -1,0 +1,191 @@
+[
+  {
+    "id": "LY0216084_alchuirif",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشويريف",
+      "en": "Alchuirif",
+      "slug": "alchuirif"
+    },
+    "code": {
+      "id": "LY0216084_alchuirif",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216084",
+      "level": 3,
+      "name": {
+        "local": "الشويريف",
+        "en": "AlShwareef",
+        "slug": "alshwareef"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216084",
+        "level": 3,
+        "name": {
+          "local": "الشويريف",
+          "en": "AlShwareef",
+          "slug": "alshwareef"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.979",
+      "lon": "14.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216084_alchuirif-el-charquia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشويرف الشرقية",
+      "en": "Alchuirif El charquia",
+      "slug": "alchuirif-el-charquia"
+    },
+    "code": {
+      "id": "LY0216084_alchuirif-el-charquia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216084",
+      "level": 3,
+      "name": {
+        "local": "الشويريف",
+        "en": "AlShwareef",
+        "slug": "alshwareef"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216084",
+        "level": 3,
+        "name": {
+          "local": "الشويريف",
+          "en": "AlShwareef",
+          "slug": "alshwareef"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.981",
+      "lon": "14.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216084_alchuirif-el-gharbia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشويرف الغربية",
+      "en": "Alchuirif El gharbia",
+      "slug": "alchuirif-el-gharbia"
+    },
+    "code": {
+      "id": "LY0216084_alchuirif-el-gharbia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216084",
+      "level": 3,
+      "name": {
+        "local": "الشويريف",
+        "en": "AlShwareef",
+        "slug": "alshwareef"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216084",
+        "level": 3,
+        "name": {
+          "local": "الشويريف",
+          "en": "AlShwareef",
+          "slug": "alshwareef"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.992",
+      "lon": "14.24"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

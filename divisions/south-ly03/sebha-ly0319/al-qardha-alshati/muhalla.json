@@ -1,0 +1,443 @@
+[
+  {
+    "id": "LY0319090_disi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الديسة",
+      "en": "Disi",
+      "slug": "disi"
+    },
+    "code": {
+      "id": "LY0319090_disi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319090",
+      "level": 3,
+      "name": {
+        "local": "القرضة الشاطئ",
+        "en": "Al Qardha AlShati",
+        "slug": "al-qardha-alshati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319090",
+        "level": 3,
+        "name": {
+          "local": "القرضة الشاطئ",
+          "en": "Al Qardha AlShati",
+          "slug": "al-qardha-alshati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.511",
+      "lon": "13.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319090_el-ouyoun",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العيون",
+      "en": "El Ouyoun",
+      "slug": "el-ouyoun"
+    },
+    "code": {
+      "id": "LY0319090_el-ouyoun",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319090",
+      "level": 3,
+      "name": {
+        "local": "القرضة الشاطئ",
+        "en": "Al Qardha AlShati",
+        "slug": "al-qardha-alshati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319090",
+        "level": 3,
+        "name": {
+          "local": "القرضة الشاطئ",
+          "en": "Al Qardha AlShati",
+          "slug": "al-qardha-alshati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.49",
+      "lon": "14.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319090_fakm",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ققم",
+      "en": "Fakm",
+      "slug": "fakm"
+    },
+    "code": {
+      "id": "LY0319090_fakm",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319090",
+      "level": 3,
+      "name": {
+        "local": "القرضة الشاطئ",
+        "en": "Al Qardha AlShati",
+        "slug": "al-qardha-alshati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319090",
+        "level": 3,
+        "name": {
+          "local": "القرضة الشاطئ",
+          "en": "Al Qardha AlShati",
+          "slug": "al-qardha-alshati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.029",
+      "lon": "14.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319090_gardah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القرضة",
+      "en": "Gardah",
+      "slug": "gardah"
+    },
+    "code": {
+      "id": "LY0319090_gardah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319090",
+      "level": 3,
+      "name": {
+        "local": "القرضة الشاطئ",
+        "en": "Al Qardha AlShati",
+        "slug": "al-qardha-alshati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319090",
+        "level": 3,
+        "name": {
+          "local": "القرضة الشاطئ",
+          "en": "Al Qardha AlShati",
+          "slug": "al-qardha-alshati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.532",
+      "lon": "13.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319090_mahrouka",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "محروقة",
+      "en": "Mahrouka",
+      "slug": "mahrouka"
+    },
+    "code": {
+      "id": "LY0319090_mahrouka",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319090",
+      "level": 3,
+      "name": {
+        "local": "القرضة الشاطئ",
+        "en": "Al Qardha AlShati",
+        "slug": "al-qardha-alshati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319090",
+        "level": 3,
+        "name": {
+          "local": "القرضة الشاطئ",
+          "en": "Al Qardha AlShati",
+          "slug": "al-qardha-alshati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.491",
+      "lon": "13.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319090_tamzawh",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تامزاوه",
+      "en": "Tamzawh",
+      "slug": "tamzawh"
+    },
+    "code": {
+      "id": "LY0319090_tamzawh",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319090",
+      "level": 3,
+      "name": {
+        "local": "القرضة الشاطئ",
+        "en": "Al Qardha AlShati",
+        "slug": "al-qardha-alshati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319090",
+        "level": 3,
+        "name": {
+          "local": "القرضة الشاطئ",
+          "en": "Al Qardha AlShati",
+          "slug": "al-qardha-alshati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.58",
+      "lon": "14.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319090_tarot",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تاروت",
+      "en": "Tarot",
+      "slug": "tarot"
+    },
+    "code": {
+      "id": "LY0319090_tarot",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319090",
+      "level": 3,
+      "name": {
+        "local": "القرضة الشاطئ",
+        "en": "Al Qardha AlShati",
+        "slug": "al-qardha-alshati"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319090",
+        "level": 3,
+        "name": {
+          "local": "القرضة الشاطئ",
+          "en": "Al Qardha AlShati",
+          "slug": "al-qardha-alshati"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.517",
+      "lon": "13.869"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

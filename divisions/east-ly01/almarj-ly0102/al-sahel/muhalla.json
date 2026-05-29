@@ -1,0 +1,884 @@
+[
+  {
+    "id": "LY0102103_aqfanta",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اقفنطة",
+      "en": "Aqfanta",
+      "slug": "aqfanta"
+    },
+    "code": {
+      "id": "LY0102103_aqfanta",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102103",
+      "level": 3,
+      "name": {
+        "local": "الساحل",
+        "en": "Al Sahel",
+        "slug": "al-sahel"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102103",
+        "level": 3,
+        "name": {
+          "local": "الساحل",
+          "en": "Al Sahel",
+          "slug": "al-sahel"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.752",
+      "lon": "21.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102103_batah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بطـــه",
+      "en": "Batah",
+      "slug": "batah"
+    },
+    "code": {
+      "id": "LY0102103_batah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102103",
+      "level": 3,
+      "name": {
+        "local": "الساحل",
+        "en": "Al Sahel",
+        "slug": "al-sahel"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102103",
+        "level": 3,
+        "name": {
+          "local": "الساحل",
+          "en": "Al Sahel",
+          "slug": "al-sahel"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.658",
+      "lon": "21.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102103_bayada",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البياضه",
+      "en": "Bayada",
+      "slug": "bayada"
+    },
+    "code": {
+      "id": "LY0102103_bayada",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102103",
+      "level": 3,
+      "name": {
+        "local": "الساحل",
+        "en": "Al Sahel",
+        "slug": "al-sahel"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102103",
+        "level": 3,
+        "name": {
+          "local": "الساحل",
+          "en": "Al Sahel",
+          "slug": "al-sahel"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.562",
+      "lon": "21.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102103_bayada-el-charquia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البياضة الشرقية",
+      "en": "Bayada El Charquia",
+      "slug": "bayada-el-charquia"
+    },
+    "code": {
+      "id": "LY0102103_bayada-el-charquia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102103",
+      "level": 3,
+      "name": {
+        "local": "الساحل",
+        "en": "Al Sahel",
+        "slug": "al-sahel"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102103",
+        "level": 3,
+        "name": {
+          "local": "الساحل",
+          "en": "Al Sahel",
+          "slug": "al-sahel"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.562",
+      "lon": "21.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102103_bayada-el-gharbia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البياضة الغربية",
+      "en": "Bayada El Gharbia",
+      "slug": "bayada-el-gharbia"
+    },
+    "code": {
+      "id": "LY0102103_bayada-el-gharbia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102103",
+      "level": 3,
+      "name": {
+        "local": "الساحل",
+        "en": "Al Sahel",
+        "slug": "al-sahel"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102103",
+        "level": 3,
+        "name": {
+          "local": "الساحل",
+          "en": "Al Sahel",
+          "slug": "al-sahel"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.562",
+      "lon": "21.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102103_el-arkoub-zawiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "زاوية العرقوب",
+      "en": "El Arkoub Zawiyah",
+      "slug": "el-arkoub-zawiyah"
+    },
+    "code": {
+      "id": "LY0102103_el-arkoub-zawiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102103",
+      "level": 3,
+      "name": {
+        "local": "الساحل",
+        "en": "Al Sahel",
+        "slug": "al-sahel"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102103",
+        "level": 3,
+        "name": {
+          "local": "الساحل",
+          "en": "Al Sahel",
+          "slug": "al-sahel"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.703",
+      "lon": "21.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102103_el-hamama",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحمامه",
+      "en": "El Hamama",
+      "slug": "el-hamama"
+    },
+    "code": {
+      "id": "LY0102103_el-hamama",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102103",
+      "level": 3,
+      "name": {
+        "local": "الساحل",
+        "en": "Al Sahel",
+        "slug": "al-sahel"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102103",
+        "level": 3,
+        "name": {
+          "local": "الساحل",
+          "en": "Al Sahel",
+          "slug": "al-sahel"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.916",
+      "lon": "21.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102103_el-hnia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحنية",
+      "en": "EL Hnia",
+      "slug": "el-hnia"
+    },
+    "code": {
+      "id": "LY0102103_el-hnia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102103",
+      "level": 3,
+      "name": {
+        "local": "الساحل",
+        "en": "Al Sahel",
+        "slug": "al-sahel"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102103",
+        "level": 3,
+        "name": {
+          "local": "الساحل",
+          "en": "Al Sahel",
+          "slug": "al-sahel"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.841",
+      "lon": "21.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102103_jihad",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجهاد",
+      "en": "jihad",
+      "slug": "jihad"
+    },
+    "code": {
+      "id": "LY0102103_jihad",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102103",
+      "level": 3,
+      "name": {
+        "local": "الساحل",
+        "en": "Al Sahel",
+        "slug": "al-sahel"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102103",
+        "level": 3,
+        "name": {
+          "local": "الساحل",
+          "en": "Al Sahel",
+          "slug": "al-sahel"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.562",
+      "lon": "21.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102103_jrjar-omah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جرجار امه",
+      "en": "Jrjar Omah",
+      "slug": "jrjar-omah"
+    },
+    "code": {
+      "id": "LY0102103_jrjar-omah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102103",
+      "level": 3,
+      "name": {
+        "local": "الساحل",
+        "en": "Al Sahel",
+        "slug": "al-sahel"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102103",
+        "level": 3,
+        "name": {
+          "local": "الساحل",
+          "en": "Al Sahel",
+          "slug": "al-sahel"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.562",
+      "lon": "21.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102103_qasr-libya",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قصر ليبيا",
+      "en": "Qasr Libya",
+      "slug": "qasr-libya"
+    },
+    "code": {
+      "id": "LY0102103_qasr-libya",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102103",
+      "level": 3,
+      "name": {
+        "local": "الساحل",
+        "en": "Al Sahel",
+        "slug": "al-sahel"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102103",
+        "level": 3,
+        "name": {
+          "local": "الساحل",
+          "en": "Al Sahel",
+          "slug": "al-sahel"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.614",
+      "lon": "21.399"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102103_tolmeita",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "طلميثة",
+      "en": "Tolmeita",
+      "slug": "tolmeita"
+    },
+    "code": {
+      "id": "LY0102103_tolmeita",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102103",
+      "level": 3,
+      "name": {
+        "local": "الساحل",
+        "en": "Al Sahel",
+        "slug": "al-sahel"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102103",
+        "level": 3,
+        "name": {
+          "local": "الساحل",
+          "en": "Al Sahel",
+          "slug": "al-sahel"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.562",
+      "lon": "21.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102103_zahf-el-akhdhar-el-charquia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزحف الاخضر الشرقية",
+      "en": "Zahf El Akhdhar El Charquia",
+      "slug": "zahf-el-akhdhar-el-charquia"
+    },
+    "code": {
+      "id": "LY0102103_zahf-el-akhdhar-el-charquia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102103",
+      "level": 3,
+      "name": {
+        "local": "الساحل",
+        "en": "Al Sahel",
+        "slug": "al-sahel"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102103",
+        "level": 3,
+        "name": {
+          "local": "الساحل",
+          "en": "Al Sahel",
+          "slug": "al-sahel"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.562",
+      "lon": "21.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102103_zahf-el-akhdhar-el-gharbia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزحف الاخضر الغربية",
+      "en": "Zahf El Akhdhar El Gharbia",
+      "slug": "zahf-el-akhdhar-el-gharbia"
+    },
+    "code": {
+      "id": "LY0102103_zahf-el-akhdhar-el-gharbia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102103",
+      "level": 3,
+      "name": {
+        "local": "الساحل",
+        "en": "Al Sahel",
+        "slug": "al-sahel"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102103",
+        "level": 3,
+        "name": {
+          "local": "الساحل",
+          "en": "Al Sahel",
+          "slug": "al-sahel"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.562",
+      "lon": "21.253"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

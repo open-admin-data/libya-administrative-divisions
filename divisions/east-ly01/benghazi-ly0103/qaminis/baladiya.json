@@ -1,0 +1,56 @@
+{
+  "id": "LY0103012",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "قمينس",
+    "en": "Qaminis",
+    "slug": "qaminis"
+  },
+  "code": {
+    "id": "LY0103012",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0103",
+    "level": 2,
+    "name": {
+      "local": "بنغازي",
+      "en": "Benghazi",
+      "slug": "benghazi-ly0103"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    {
+      "id": "LY0103",
+      "level": 2,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi-ly0103"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "31.657",
+    "lon": "20.016"
+  },
+  "metadata": {},
+  "source": {}
+}

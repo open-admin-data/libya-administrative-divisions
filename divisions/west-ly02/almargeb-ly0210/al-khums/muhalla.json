@@ -1,0 +1,947 @@
+[
+  {
+    "id": "LY0210037_al-baladiah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البلدية",
+      "en": "Al baladiah",
+      "slug": "al-baladiah"
+    },
+    "code": {
+      "id": "LY0210037_al-baladiah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210037",
+      "level": 3,
+      "name": {
+        "local": "الخمس",
+        "en": "Al Khums",
+        "slug": "al-khums"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210037",
+        "level": 3,
+        "name": {
+          "local": "الخمس",
+          "en": "Al Khums",
+          "slug": "al-khums"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.654",
+      "lon": "14.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210037_al-maakoula",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المعقولة",
+      "en": "Al maakoula",
+      "slug": "al-maakoula"
+    },
+    "code": {
+      "id": "LY0210037_al-maakoula",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210037",
+      "level": 3,
+      "name": {
+        "local": "الخمس",
+        "en": "Al Khums",
+        "slug": "al-khums"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210037",
+        "level": 3,
+        "name": {
+          "local": "الخمس",
+          "en": "Al Khums",
+          "slug": "al-khums"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.585",
+      "lon": "14.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210037_al-markab",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المرقب",
+      "en": "Al markab",
+      "slug": "al-markab"
+    },
+    "code": {
+      "id": "LY0210037_al-markab",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210037",
+      "level": 3,
+      "name": {
+        "local": "الخمس",
+        "en": "Al Khums",
+        "slug": "al-khums"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210037",
+        "level": 3,
+        "name": {
+          "local": "الخمس",
+          "en": "Al Khums",
+          "slug": "al-khums"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.679",
+      "lon": "14.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210037_aljuhaoat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجحاوات",
+      "en": "Aljuhaoat",
+      "slug": "aljuhaoat"
+    },
+    "code": {
+      "id": "LY0210037_aljuhaoat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210037",
+      "level": 3,
+      "name": {
+        "local": "الخمس",
+        "en": "Al Khums",
+        "slug": "al-khums"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210037",
+        "level": 3,
+        "name": {
+          "local": "الخمس",
+          "en": "Al Khums",
+          "slug": "al-khums"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.604",
+      "lon": "14.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210037_aouled-khalifa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أولاد خليفة",
+      "en": "Aouled Khalifa",
+      "slug": "aouled-khalifa"
+    },
+    "code": {
+      "id": "LY0210037_aouled-khalifa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210037",
+      "level": 3,
+      "name": {
+        "local": "الخمس",
+        "en": "Al Khums",
+        "slug": "al-khums"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210037",
+        "level": 3,
+        "name": {
+          "local": "الخمس",
+          "en": "Al Khums",
+          "slug": "al-khums"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.652",
+      "lon": "14.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210037_bani-juha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بن جحا",
+      "en": "Bani Juha",
+      "slug": "bani-juha"
+    },
+    "code": {
+      "id": "LY0210037_bani-juha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210037",
+      "level": 3,
+      "name": {
+        "local": "الخمس",
+        "en": "Al Khums",
+        "slug": "al-khums"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210037",
+        "level": 3,
+        "name": {
+          "local": "الخمس",
+          "en": "Al Khums",
+          "slug": "al-khums"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.65",
+      "lon": "14.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210037_celine",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيلين",
+      "en": "Celine",
+      "slug": "celine"
+    },
+    "code": {
+      "id": "LY0210037_celine",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210037",
+      "level": 3,
+      "name": {
+        "local": "الخمس",
+        "en": "Al Khums",
+        "slug": "al-khums"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210037",
+        "level": 3,
+        "name": {
+          "local": "الخمس",
+          "en": "Al Khums",
+          "slug": "al-khums"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.668",
+      "lon": "14.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210037_ghaneema",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "غنيمة",
+      "en": "Ghaneema",
+      "slug": "ghaneema"
+    },
+    "code": {
+      "id": "LY0210037_ghaneema",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210037",
+      "level": 3,
+      "name": {
+        "local": "الخمس",
+        "en": "Al Khums",
+        "slug": "al-khums"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210037",
+        "level": 3,
+        "name": {
+          "local": "الخمس",
+          "en": "Al Khums",
+          "slug": "al-khums"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.699",
+      "lon": "14.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210037_kaam",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "كعام",
+      "en": "Kaam",
+      "slug": "kaam"
+    },
+    "code": {
+      "id": "LY0210037_kaam",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210037",
+      "level": 3,
+      "name": {
+        "local": "الخمس",
+        "en": "Al Khums",
+        "slug": "al-khums"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210037",
+        "level": 3,
+        "name": {
+          "local": "الخمس",
+          "en": "Al Khums",
+          "slug": "al-khums"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.521",
+      "lon": "14.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210037_labda",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "لبدة",
+      "en": "Labda",
+      "slug": "labda"
+    },
+    "code": {
+      "id": "LY0210037_labda",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210037",
+      "level": 3,
+      "name": {
+        "local": "الخمس",
+        "en": "Al Khums",
+        "slug": "al-khums"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210037",
+        "level": 3,
+        "name": {
+          "local": "الخمس",
+          "en": "Al Khums",
+          "slug": "al-khums"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.634",
+      "lon": "14.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210037_ouedi-khoms",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوادي / الخمس",
+      "en": "Ouedi / khoms",
+      "slug": "ouedi-khoms"
+    },
+    "code": {
+      "id": "LY0210037_ouedi-khoms",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210037",
+      "level": 3,
+      "name": {
+        "local": "الخمس",
+        "en": "Al Khums",
+        "slug": "al-khums"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210037",
+        "level": 3,
+        "name": {
+          "local": "الخمس",
+          "en": "Al Khums",
+          "slug": "al-khums"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.652",
+      "lon": "14.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210037_pindar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بندار",
+      "en": "Pindar",
+      "slug": "pindar"
+    },
+    "code": {
+      "id": "LY0210037_pindar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210037",
+      "level": 3,
+      "name": {
+        "local": "الخمس",
+        "en": "Al Khums",
+        "slug": "al-khums"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210037",
+        "level": 3,
+        "name": {
+          "local": "الخمس",
+          "en": "Al Khums",
+          "slug": "al-khums"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.609",
+      "lon": "14.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210037_qoukas",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قوقاص",
+      "en": "Qoukas",
+      "slug": "qoukas"
+    },
+    "code": {
+      "id": "LY0210037_qoukas",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210037",
+      "level": 3,
+      "name": {
+        "local": "الخمس",
+        "en": "Al Khums",
+        "slug": "al-khums"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210037",
+        "level": 3,
+        "name": {
+          "local": "الخمس",
+          "en": "Al Khums",
+          "slug": "al-khums"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.652",
+      "lon": "14.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210037_ras-hamam",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "رأس الحمام",
+      "en": "Ras hamam",
+      "slug": "ras-hamam"
+    },
+    "code": {
+      "id": "LY0210037_ras-hamam",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210037",
+      "level": 3,
+      "name": {
+        "local": "الخمس",
+        "en": "Al Khums",
+        "slug": "al-khums"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210037",
+        "level": 3,
+        "name": {
+          "local": "الخمس",
+          "en": "Al Khums",
+          "slug": "al-khums"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.652",
+      "lon": "14.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210037_sahel",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الساحل",
+      "en": "Sahel",
+      "slug": "sahel"
+    },
+    "code": {
+      "id": "LY0210037_sahel",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210037",
+      "level": 3,
+      "name": {
+        "local": "الخمس",
+        "en": "Al Khums",
+        "slug": "al-khums"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210037",
+        "level": 3,
+        "name": {
+          "local": "الخمس",
+          "en": "Al Khums",
+          "slug": "al-khums"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.607",
+      "lon": "14.315"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

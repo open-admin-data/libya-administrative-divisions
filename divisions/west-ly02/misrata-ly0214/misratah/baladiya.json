@@ -1,0 +1,56 @@
+{
+  "id": "LY0214060",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "مصراتة",
+    "en": "Misratah",
+    "slug": "misratah"
+  },
+  "code": {
+    "id": "LY0214060",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0214",
+    "level": 2,
+    "name": {
+      "local": "مصراته",
+      "en": "Misrata",
+      "slug": "misrata-ly0214"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    {
+      "id": "LY0214",
+      "level": 2,
+      "name": {
+        "local": "مصراته",
+        "en": "Misrata",
+        "slug": "misrata-ly0214"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 24
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "31.978",
+    "lon": "12.481"
+  },
+  "metadata": {},
+  "source": {}
+}

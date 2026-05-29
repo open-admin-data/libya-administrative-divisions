@@ -1,0 +1,947 @@
+[
+  {
+    "id": "LY0102006_bayada-el-januubia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جنوب البياضة",
+      "en": "Bayada El januubia",
+      "slug": "bayada-el-januubia"
+    },
+    "code": {
+      "id": "LY0102006_bayada-el-januubia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102006",
+      "level": 3,
+      "name": {
+        "local": "جردس العبيد",
+        "en": "Jardas Al Abid",
+        "slug": "jardas-al-abid"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102006",
+        "level": 3,
+        "name": {
+          "local": "جردس العبيد",
+          "en": "Jardas Al Abid",
+          "slug": "jardas-al-abid"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.303",
+      "lon": "20.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102006_el-bnaya",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البنية",
+      "en": "EL Bnaya",
+      "slug": "el-bnaya"
+    },
+    "code": {
+      "id": "LY0102006_el-bnaya",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102006",
+      "level": 3,
+      "name": {
+        "local": "جردس العبيد",
+        "en": "Jardas Al Abid",
+        "slug": "jardas-al-abid"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102006",
+        "level": 3,
+        "name": {
+          "local": "جردس العبيد",
+          "en": "Jardas Al Abid",
+          "slug": "jardas-al-abid"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.265",
+      "lon": "20.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102006_el-zawiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزاوية",
+      "en": "El Zawiyah",
+      "slug": "el-zawiyah"
+    },
+    "code": {
+      "id": "LY0102006_el-zawiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102006",
+      "level": 3,
+      "name": {
+        "local": "جردس العبيد",
+        "en": "Jardas Al Abid",
+        "slug": "jardas-al-abid"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102006",
+        "level": 3,
+        "name": {
+          "local": "جردس العبيد",
+          "en": "Jardas Al Abid",
+          "slug": "jardas-al-abid"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.303",
+      "lon": "20.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102006_jrds",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جردس",
+      "en": "Jrds",
+      "slug": "jrds"
+    },
+    "code": {
+      "id": "LY0102006_jrds",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102006",
+      "level": 3,
+      "name": {
+        "local": "جردس العبيد",
+        "en": "Jardas Al Abid",
+        "slug": "jardas-al-abid"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102006",
+        "level": 3,
+        "name": {
+          "local": "جردس العبيد",
+          "en": "Jardas Al Abid",
+          "slug": "jardas-al-abid"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.303",
+      "lon": "20.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102006_jrds-el-chamalia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جردس الشمالية",
+      "en": "Jrds El Chamalia",
+      "slug": "jrds-el-chamalia"
+    },
+    "code": {
+      "id": "LY0102006_jrds-el-chamalia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102006",
+      "level": 3,
+      "name": {
+        "local": "جردس العبيد",
+        "en": "Jardas Al Abid",
+        "slug": "jardas-al-abid"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102006",
+        "level": 3,
+        "name": {
+          "local": "جردس العبيد",
+          "en": "Jardas Al Abid",
+          "slug": "jardas-al-abid"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.303",
+      "lon": "20.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102006_jrds-el-janoubia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جردس الجنوبية",
+      "en": "Jrds El janoubia",
+      "slug": "jrds-el-janoubia"
+    },
+    "code": {
+      "id": "LY0102006_jrds-el-janoubia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102006",
+      "level": 3,
+      "name": {
+        "local": "جردس العبيد",
+        "en": "Jardas Al Abid",
+        "slug": "jardas-al-abid"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102006",
+        "level": 3,
+        "name": {
+          "local": "جردس العبيد",
+          "en": "Jardas Al Abid",
+          "slug": "jardas-al-abid"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.303",
+      "lon": "20.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102006_kharouba",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الخروبة",
+      "en": "Kharouba",
+      "slug": "kharouba"
+    },
+    "code": {
+      "id": "LY0102006_kharouba",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102006",
+      "level": 3,
+      "name": {
+        "local": "جردس العبيد",
+        "en": "Jardas Al Abid",
+        "slug": "jardas-al-abid"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102006",
+        "level": 3,
+        "name": {
+          "local": "جردس العبيد",
+          "en": "Jardas Al Abid",
+          "slug": "jardas-al-abid"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.202",
+      "lon": "20.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102006_saliia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "صلعيايه",
+      "en": "Saliia",
+      "slug": "saliia"
+    },
+    "code": {
+      "id": "LY0102006_saliia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102006",
+      "level": 3,
+      "name": {
+        "local": "جردس العبيد",
+        "en": "Jardas Al Abid",
+        "slug": "jardas-al-abid"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102006",
+        "level": 3,
+        "name": {
+          "local": "جردس العبيد",
+          "en": "Jardas Al Abid",
+          "slug": "jardas-al-abid"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.374",
+      "lon": "20.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102006_sidi-mahios",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي مهيوس",
+      "en": "Sidi Mahios",
+      "slug": "sidi-mahios"
+    },
+    "code": {
+      "id": "LY0102006_sidi-mahios",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102006",
+      "level": 3,
+      "name": {
+        "local": "جردس العبيد",
+        "en": "Jardas Al Abid",
+        "slug": "jardas-al-abid"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102006",
+        "level": 3,
+        "name": {
+          "local": "جردس العبيد",
+          "en": "Jardas Al Abid",
+          "slug": "jardas-al-abid"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.247",
+      "lon": "20.738"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102006_sidi-sadiq",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي الصادق",
+      "en": "Sidi Sadiq",
+      "slug": "sidi-sadiq"
+    },
+    "code": {
+      "id": "LY0102006_sidi-sadiq",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102006",
+      "level": 3,
+      "name": {
+        "local": "جردس العبيد",
+        "en": "Jardas Al Abid",
+        "slug": "jardas-al-abid"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102006",
+        "level": 3,
+        "name": {
+          "local": "جردس العبيد",
+          "en": "Jardas Al Abid",
+          "slug": "jardas-al-abid"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.303",
+      "lon": "20.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102006_sidi-salim",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي سليم",
+      "en": "Sidi Salim",
+      "slug": "sidi-salim"
+    },
+    "code": {
+      "id": "LY0102006_sidi-salim",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102006",
+      "level": 3,
+      "name": {
+        "local": "جردس العبيد",
+        "en": "Jardas Al Abid",
+        "slug": "jardas-al-abid"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102006",
+        "level": 3,
+        "name": {
+          "local": "جردس العبيد",
+          "en": "Jardas Al Abid",
+          "slug": "jardas-al-abid"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.303",
+      "lon": "20.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102006_tacnis",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تاكنس",
+      "en": "Tacnis",
+      "slug": "tacnis"
+    },
+    "code": {
+      "id": "LY0102006_tacnis",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102006",
+      "level": 3,
+      "name": {
+        "local": "جردس العبيد",
+        "en": "Jardas Al Abid",
+        "slug": "jardas-al-abid"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102006",
+        "level": 3,
+        "name": {
+          "local": "جردس العبيد",
+          "en": "Jardas Al Abid",
+          "slug": "jardas-al-abid"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.133",
+      "lon": "20.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102006_tacnis-e-charquia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تاكنس الشرقية",
+      "en": "Tacnis E Charquia",
+      "slug": "tacnis-e-charquia"
+    },
+    "code": {
+      "id": "LY0102006_tacnis-e-charquia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102006",
+      "level": 3,
+      "name": {
+        "local": "جردس العبيد",
+        "en": "Jardas Al Abid",
+        "slug": "jardas-al-abid"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102006",
+        "level": 3,
+        "name": {
+          "local": "جردس العبيد",
+          "en": "Jardas Al Abid",
+          "slug": "jardas-al-abid"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.481",
+      "lon": "21.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102006_tacnis-el-gharbia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تاكنس الغربية",
+      "en": "Tacnis El Gharbia",
+      "slug": "tacnis-el-gharbia"
+    },
+    "code": {
+      "id": "LY0102006_tacnis-el-gharbia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102006",
+      "level": 3,
+      "name": {
+        "local": "جردس العبيد",
+        "en": "Jardas Al Abid",
+        "slug": "jardas-al-abid"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102006",
+        "level": 3,
+        "name": {
+          "local": "جردس العبيد",
+          "en": "Jardas Al Abid",
+          "slug": "jardas-al-abid"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.47",
+      "lon": "21.029"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102006_um-el-ghezlane",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ام الغزلان",
+      "en": "Um El Ghezlane",
+      "slug": "um-el-ghezlane"
+    },
+    "code": {
+      "id": "LY0102006_um-el-ghezlane",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0102006",
+      "level": 3,
+      "name": {
+        "local": "جردس العبيد",
+        "en": "Jardas Al Abid",
+        "slug": "jardas-al-abid"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0102",
+        "level": 2,
+        "name": {
+          "local": "المرج",
+          "en": "Almarj",
+          "slug": "almarj-ly0102"
+        }
+      },
+      {
+        "id": "LY0102006",
+        "level": 3,
+        "name": {
+          "local": "جردس العبيد",
+          "en": "Jardas Al Abid",
+          "slug": "jardas-al-abid"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.303",
+      "lon": "20.987"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

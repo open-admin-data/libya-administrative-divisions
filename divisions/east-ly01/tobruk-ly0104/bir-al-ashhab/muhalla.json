@@ -1,0 +1,632 @@
+[
+  {
+    "id": "LY0104014_algrapat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغرابات",
+      "en": "Algrapat",
+      "slug": "algrapat"
+    },
+    "code": {
+      "id": "LY0104014_algrapat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104014",
+      "level": 3,
+      "name": {
+        "local": "بير الأشهب",
+        "en": "Bir al Ashhab",
+        "slug": "bir-al-ashhab"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104014",
+        "level": 3,
+        "name": {
+          "local": "بير الأشهب",
+          "en": "Bir al Ashhab",
+          "slug": "bir-al-ashhab"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.492",
+      "lon": "24.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104014_bir-ashhab-elmarkaz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بئر الاشهب المركز",
+      "en": "Bir Ashhab Elmarkaz",
+      "slug": "bir-ashhab-elmarkaz"
+    },
+    "code": {
+      "id": "LY0104014_bir-ashhab-elmarkaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104014",
+      "level": 3,
+      "name": {
+        "local": "بير الأشهب",
+        "en": "Bir al Ashhab",
+        "slug": "bir-al-ashhab"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104014",
+        "level": 3,
+        "name": {
+          "local": "بير الأشهب",
+          "en": "Bir al Ashhab",
+          "slug": "bir-al-ashhab"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.531",
+      "lon": "24.395"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104014_comput-elchamalia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "كمبوت الشمالية",
+      "en": "Comput Elchamalia",
+      "slug": "comput-elchamalia"
+    },
+    "code": {
+      "id": "LY0104014_comput-elchamalia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104014",
+      "level": 3,
+      "name": {
+        "local": "بير الأشهب",
+        "en": "Bir al Ashhab",
+        "slug": "bir-al-ashhab"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104014",
+        "level": 3,
+        "name": {
+          "local": "بير الأشهب",
+          "en": "Bir al Ashhab",
+          "slug": "bir-al-ashhab"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.907",
+      "lon": "24.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104014_comput-eljanoubia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "كمبوت الجنوبية",
+      "en": "Comput Eljanoubia",
+      "slug": "comput-eljanoubia"
+    },
+    "code": {
+      "id": "LY0104014_comput-eljanoubia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104014",
+      "level": 3,
+      "name": {
+        "local": "بير الأشهب",
+        "en": "Bir al Ashhab",
+        "slug": "bir-al-ashhab"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104014",
+        "level": 3,
+        "name": {
+          "local": "بير الأشهب",
+          "en": "Bir al Ashhab",
+          "slug": "bir-al-ashhab"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.905",
+      "lon": "24.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104014_haflz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "حفلز",
+      "en": "Haflz",
+      "slug": "haflz"
+    },
+    "code": {
+      "id": "LY0104014_haflz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104014",
+      "level": 3,
+      "name": {
+        "local": "بير الأشهب",
+        "en": "Bir al Ashhab",
+        "slug": "bir-al-ashhab"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104014",
+        "level": 3,
+        "name": {
+          "local": "بير الأشهب",
+          "en": "Bir al Ashhab",
+          "slug": "bir-al-ashhab"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.523",
+      "lon": "24.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104014_janzur",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جنزور",
+      "en": "Janzur",
+      "slug": "janzur"
+    },
+    "code": {
+      "id": "LY0104014_janzur",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104014",
+      "level": 3,
+      "name": {
+        "local": "بير الأشهب",
+        "en": "Bir al Ashhab",
+        "slug": "bir-al-ashhab"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104014",
+        "level": 3,
+        "name": {
+          "local": "بير الأشهب",
+          "en": "Bir al Ashhab",
+          "slug": "bir-al-ashhab"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.982",
+      "lon": "24.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104014_lfrin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الفرين",
+      "en": "Lfrin",
+      "slug": "lfrin"
+    },
+    "code": {
+      "id": "LY0104014_lfrin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104014",
+      "level": 3,
+      "name": {
+        "local": "بير الأشهب",
+        "en": "Bir al Ashhab",
+        "slug": "bir-al-ashhab"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104014",
+        "level": 3,
+        "name": {
+          "local": "بير الأشهب",
+          "en": "Bir al Ashhab",
+          "slug": "bir-al-ashhab"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.513",
+      "lon": "24.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104014_qasr-jadi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قصر الجدي",
+      "en": "Qasr jadi",
+      "slug": "qasr-jadi"
+    },
+    "code": {
+      "id": "LY0104014_qasr-jadi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104014",
+      "level": 3,
+      "name": {
+        "local": "بير الأشهب",
+        "en": "Bir al Ashhab",
+        "slug": "bir-al-ashhab"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104014",
+        "level": 3,
+        "name": {
+          "local": "بير الأشهب",
+          "en": "Bir al Ashhab",
+          "slug": "bir-al-ashhab"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.854",
+      "lon": "24.788"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104014_um-rokba",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ام ركبة",
+      "en": "Um Rokba",
+      "slug": "um-rokba"
+    },
+    "code": {
+      "id": "LY0104014_um-rokba",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104014",
+      "level": 3,
+      "name": {
+        "local": "بير الأشهب",
+        "en": "Bir al Ashhab",
+        "slug": "bir-al-ashhab"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104014",
+        "level": 3,
+        "name": {
+          "local": "بير الأشهب",
+          "en": "Bir al Ashhab",
+          "slug": "bir-al-ashhab"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.561",
+      "lon": "24.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104014_um-shilling",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ام شلنق",
+      "en": "Um shilling",
+      "slug": "um-shilling"
+    },
+    "code": {
+      "id": "LY0104014_um-shilling",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104014",
+      "level": 3,
+      "name": {
+        "local": "بير الأشهب",
+        "en": "Bir al Ashhab",
+        "slug": "bir-al-ashhab"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104014",
+        "level": 3,
+        "name": {
+          "local": "بير الأشهب",
+          "en": "Bir al Ashhab",
+          "slug": "bir-al-ashhab"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.495",
+      "lon": "24.42"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

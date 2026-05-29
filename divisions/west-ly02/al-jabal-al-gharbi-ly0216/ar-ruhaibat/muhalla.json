@@ -1,0 +1,254 @@
+[
+  {
+    "id": "LY0216079_al-wosta",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوسطى",
+      "en": "Al wosta",
+      "slug": "al-wosta"
+    },
+    "code": {
+      "id": "LY0216079_al-wosta",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216079",
+      "level": 3,
+      "name": {
+        "local": "الرحيبات",
+        "en": "Ar Ruhaibat",
+        "slug": "ar-ruhaibat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216079",
+        "level": 3,
+        "name": {
+          "local": "الرحيبات",
+          "en": "Ar Ruhaibat",
+          "slug": "ar-ruhaibat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.845",
+      "lon": "11.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216079_ashamaliya",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشمالية",
+      "en": "Ashamaliya",
+      "slug": "ashamaliya"
+    },
+    "code": {
+      "id": "LY0216079_ashamaliya",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216079",
+      "level": 3,
+      "name": {
+        "local": "الرحيبات",
+        "en": "Ar Ruhaibat",
+        "slug": "ar-ruhaibat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216079",
+        "level": 3,
+        "name": {
+          "local": "الرحيبات",
+          "en": "Ar Ruhaibat",
+          "slug": "ar-ruhaibat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.854",
+      "lon": "11.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216079_imsin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "امسين",
+      "en": "Imsin",
+      "slug": "imsin"
+    },
+    "code": {
+      "id": "LY0216079_imsin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216079",
+      "level": 3,
+      "name": {
+        "local": "الرحيبات",
+        "en": "Ar Ruhaibat",
+        "slug": "ar-ruhaibat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216079",
+        "level": 3,
+        "name": {
+          "local": "الرحيبات",
+          "en": "Ar Ruhaibat",
+          "slug": "ar-ruhaibat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.855",
+      "lon": "11.869"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216079_zamla",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "زملة",
+      "en": "Zamla",
+      "slug": "zamla"
+    },
+    "code": {
+      "id": "LY0216079_zamla",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216079",
+      "level": 3,
+      "name": {
+        "local": "الرحيبات",
+        "en": "Ar Ruhaibat",
+        "slug": "ar-ruhaibat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216079",
+        "level": 3,
+        "name": {
+          "local": "الرحيبات",
+          "en": "Ar Ruhaibat",
+          "slug": "ar-ruhaibat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.846",
+      "lon": "11.843"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

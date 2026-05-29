@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite as below"
+type: dataset
+authors:
+  - name: "jakkrapongt"
+title: "Libya Administrative Divisions Dataset"
+version: "2026.05"
+date-released: "2026-05-29"
+url: "https://github.com/open-admin-data/libya-administrative-divisions"
+repository-code: "https://github.com/open-admin-data/libya-administrative-divisions"
+license: CC-BY-4.0
+keywords:
+  - libya
+  - administrative-divisions
+  - geography
+  - open-data
+  - dataset
+  - multilingual
+abstract: >
+  Open dataset of Libya's administrative hierarchy:
+  3 regions, 22 districts, 104 baladiyas, 1,165 muhallas.
+  Bilingual with coordinates and postal codes where available.

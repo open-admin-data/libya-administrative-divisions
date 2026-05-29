@@ -1,0 +1,56 @@
+{
+  "id": "LY0212057",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "مشاشية",
+    "en": "Mashashiya",
+    "slug": "mashashiya"
+  },
+  "code": {
+    "id": "LY0212057",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0212",
+    "level": 2,
+    "name": {
+      "local": "الجفارة",
+      "en": "Aljfara",
+      "slug": "aljfara-ly0212"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    {
+      "id": "LY0212",
+      "level": 2,
+      "name": {
+        "local": "الجفارة",
+        "en": "Aljfara",
+        "slug": "aljfara-ly0212"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "31.978",
+    "lon": "12.481"
+  },
+  "metadata": {},
+  "source": {}
+}

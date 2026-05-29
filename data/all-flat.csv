@@ -1,0 +1,130 @@
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.region,children_count.district,children_count.baladiya,children_count.muhalla,zip_codes,geo.lat,geo.lon
+LY01,1,إقليم,Region,الشرق,East,east-ly01,LY01,,,,,,7,26,287,,26.208,22.084
+LY0101,2,شعبية,District,درنه,Derna,derna-ly0101,LY0101,,LY01,الشرق,East,,,5,46,,31.869,22.562
+LY0101001,3,بلدية,Baladiya,ام الرزم,Umm ar Rizam,umm-ar-rizam,LY0101001,,LY0101,درنه,Derna,,,,8,,32.532,23.009
+LY0101002,3,بلدية,Baladiya,درنة,Derna,derna,LY0101002,,LY0101,درنه,Derna,,,,11,,32.759,22.638
+LY0101003,3,بلدية,Baladiya,القبة,Al Qubah,al-qubah,LY0101003,,LY0101,درنه,Derna,,,,10,,32.763,22.242
+LY0101004,3,بلدية,Baladiya,القيقب,Al Qayqab,al-qayqab,LY0101004,,LY0101,درنه,Derna,,,,4,,32.725,22.024
+LY0101005,3,بلدية,Baladiya,الأبرق,Labraq,labraq,LY0101005,,LY0101,درنه,Derna,,,,13,,32.787,21.998
+LY0102,2,شعبية,District,المرج,Almarj,almarj-ly0102,LY0102,,LY01,الشرق,East,,,3,46,,31.908,21.21
+LY0102006,3,بلدية,Baladiya,جردس العبيد,Jardas Al Abid,jardas-al-abid,LY0102006,,LY0102,المرج,Almarj,,,,15,,32.303,20.987
+LY0102007,3,بلدية,Baladiya,المرج,Al Marj,al-marj,LY0102007,,LY0102,المرج,Almarj,,,,17,,32.486,20.834
+LY0102103,3,بلدية,Baladiya,الساحل,Al Sahel,al-sahel,LY0102103,,LY0102,المرج,Almarj,,,,14,,32.562,21.253
+LY0103,2,شعبية,District,بنغازي,Benghazi,benghazi-ly0103,LY0103,,LY01,الشرق,East,,,5,88,,31.778,20.443
+LY0103008,3,بلدية,Baladiya,الأبيار,Al Abyar,al-abyar,LY0103008,,LY0103,بنغازي,Benghazi,,,,11,,32.19,20.595
+LY0103009,3,بلدية,Baladiya,توكرة,Tocra,tocra,LY0103009,,LY0103,بنغازي,Benghazi,,,,10,,32.532,20.572
+LY0103010,3,بلدية,Baladiya,سلوق,Slukh,slukh,LY0103010,,LY0103,بنغازي,Benghazi,,,,10,,31.667,20.25
+LY0103011,3,بلدية,Baladiya,بنغازي,Benghazi,benghazi,LY0103011,,LY0103,بنغازي,Benghazi,,,,45,,32.117,20.067
+LY0103012,3,بلدية,Baladiya,قمينس,Qaminis,qaminis,LY0103012,,LY0103,بنغازي,Benghazi,,,,12,,31.657,20.016
+LY0104,2,شعبية,District,طبرق,Tobruk,tobruk-ly0104,LY0104,,LY01,الشرق,East,,,4,30,,30.155,23.879
+LY0104013,3,بلدية,Baladiya,امساعد,Umm Saad,umm-saad,LY0104013,,LY0104,طبرق,Tobruk,,,,5,,31.614,25.049
+LY0104014,3,بلدية,Baladiya,بير الأشهب,Bir al Ashhab,bir-al-ashhab,LY0104014,,LY0104,طبرق,Tobruk,,,,10,,31.887,24.664
+LY0104015,3,بلدية,Baladiya,الجغبوب,Al Jaghbub,al-jaghbub,LY0104015,,LY0104,طبرق,Tobruk,,,,1,,29.741,24.516
+LY0104016,3,بلدية,Baladiya,طبرق,Tobruk,tobruk,LY0104016,,LY0104,طبرق,Tobruk,,,,14,,32.077,23.96
+LY0105,2,شعبية,District,اجدابيا,Ejdabia,ejdabia-ly0105,LY0105,,LY01,الشرق,East,,,5,28,,29.02,20.784
+LY0105017,3,بلدية,Baladiya,إجخرة,Jakharrad,jakharrad,LY0105017,,LY0105,اجدابيا,Ejdabia,,,,1,,29.296,21.65
+LY0105018,3,بلدية,Baladiya,جالو,Jalu,jalu,LY0105018,,LY0105,اجدابيا,Ejdabia,,,,6,,29.033,21.548
+LY0105019,3,بلدية,Baladiya,أوجلة,Awjilah,awjilah,LY0105019,,LY0105,اجدابيا,Ejdabia,,,,4,,29.14,21.297
+LY0105020,3,بلدية,Baladiya,اجدابيا,Ajdabiya,ajdabiya,LY0105020,,LY0105,اجدابيا,Ejdabia,,,,16,,30.755,20.223
+LY0105021,3,بلدية,Baladiya,مرادة,Maradah,maradah,LY0105021,,LY0105,اجدابيا,Ejdabia,,,,1,,29.221,19.204
+LY0106,2,شعبية,District,الجبل الاخضر,Al Jabal Al Akhdar,al-jabal-al-akhdar-ly0106,LY0106,,LY01,الشرق,East,,,2,32,,32.007,21.742
+LY0106022,3,بلدية,Baladiya,شحات,Shahat,shahat,LY0106022,,LY0106,الجبل الاخضر,Al Jabal Al Akhdar,,,,12,,32.808,21.87
+LY0106023,3,بلدية,Baladiya,البيضاء,Al Bayda,al-bayda,LY0106023,,LY0106,الجبل الاخضر,Al Jabal Al Akhdar,,,,20,,32.766,21.742
+LY0107,2,شعبية,District,الكفرة,Alkufra,alkufra-ly0107,LY0107,,LY01,الشرق,East,,,2,17,,23.29,22.09
+LY0107024,3,بلدية,Baladiya,الكفرة,Al Kufrah,al-kufrah,LY0107024,,LY0107,الكفرة,Alkufra,,,,10,,24.199,23.293
+LY0107025,3,بلدية,Baladiya,تازربو,Tazirbu,tazirbu,LY0107025,,LY0107,الكفرة,Alkufra,,,,7,,25.68,21.062
+LY02,1,إقليم,Region,الغرب,West,west-ly02,LY02,,,,,,9,63,741,,30.826,14.155
+LY0208,2,شعبية,District,سرت,Sirt,sirt-ly0208,LY0208,,LY02,الغرب,West,,,3,23,,29.943,16.714
+LY0208026,3,بلدية,Baladiya,خليج السدرة,As Sidr,as-sidr,LY0208026,,LY0208,سرت,Sirt,,,,9,,30.632,18.349
+LY0208027,3,بلدية,Baladiya,هراوة,Harawa,harawa,LY0208027,,LY0208,سرت,Sirt,,,,2,,31.054,17.28
+LY0208028,3,بلدية,Baladiya,سرت,Sirte,sirte,LY0208028,,LY0208,سرت,Sirt,,,,12,,31.205,16.589
+LY0209,2,شعبية,District,نالوت,Nalut,nalut-ly0209,LY0209,,LY02,الغرب,West,,,8,62,,30.598,11.024
+LY0209029,3,بلدية,Baladiya,غدامس,Gadamis,gadamis,LY0209029,,LY0209,نالوت,Nalut,,,,3,,30.126,9.49
+LY0209030,3,بلدية,Baladiya,الحرابة,Al Harabah,al-harabah,LY0209030,,LY0209,نالوت,Nalut,,,,16,,31.774,11.544
+LY0209031,3,بلدية,Baladiya,كاباو,Kabaw,kabaw,LY0209031,,LY0209,نالوت,Nalut,,,,10,,31.846,11.341
+LY0209032,3,بلدية,Baladiya,الحوامد,Al Hawamid,al-hawamid,LY0209032,,LY0209,نالوت,Nalut,,,,2,,31.975,11.162
+LY0209033,3,بلدية,Baladiya,نالوت,Nalut,nalut,LY0209033,,LY0209,نالوت,Nalut,,,,8,,31.864,10.983
+LY0209034,3,بلدية,Baladiya,وازن,Wazin,wazin,LY0209034,,LY0209,نالوت,Nalut,,,,5,,31.946,10.67
+LY0209035,3,بلدية,Baladiya,درج,Dirj,dirj,LY0209035,,LY0209,نالوت,Nalut,,,,7,,30.164,10.459
+LY0209036,3,بلدية,Baladiya,باطن الجبل,Baten Al Jabal,baten-al-jabal,LY0209036,,LY0209,نالوت,Nalut,,,,11,,32.032,11.521
+LY0210,2,شعبية,District,المرقب,Almargeb,almargeb-ly0210,LY0210,,LY02,الغرب,West,,,6,123,,32.406,13.855
+LY0210037,3,بلدية,Baladiya,الخمس,Al Khums,al-khums,LY0210037,,LY0210,المرقب,Almargeb,,,,15,,32.652,14.268
+LY0210038,3,بلدية,Baladiya,مسلاتة,Msallata,msallata,LY0210038,,LY0210,المرقب,Almargeb,,,,41,,32.58,14.042
+LY0210039,3,بلدية,Baladiya,قصر الأخيار,Qasr Al Akhyar,qasr-al-akhyar,LY0210039,,LY0210,المرقب,Almargeb,,,,13,,32.697,13.846
+LY0210040,3,بلدية,Baladiya,القره بولي,Garaboli,garaboli,LY0210040,,LY0210,المرقب,Almargeb,,,,8,,32.743,13.713
+LY0210041,3,بلدية,Baladiya,ترهونة,Tarhuna,tarhuna,LY0210041,,LY0210,المرقب,Almargeb,,,,25,,32.437,13.64
+LY0210042,3,بلدية,Baladiya,سوق الجمعة,Suq al Jumah,suq-al-jumah,LY0210042,,LY0210,المرقب,Almargeb,,,,21,,32.262,13.376
+LY0211,2,شعبية,District,طرابلس,Tripoli,tripoli-ly0211,LY0211,,LY02,الغرب,West,,,5,83,,32.773,13.414
+LY0211043,3,بلدية,Baladiya,تاجوراء,Tajoura,tajoura,LY0211043,,LY0211,طرابلس,Tripoli,,,,9,,32.883,13.353
+LY0211044,3,بلدية,Baladiya,عين زارة,Ain Zara,ain-zara,LY0211044,,LY0211,طرابلس,Tripoli,,,,21,,32.813,13.27
+LY0211045,3,بلدية,Baladiya,طرابلس,Tripoli,tripoli,LY0211045,,LY0211,طرابلس,Tripoli,,,,13,,32.897,13.178
+LY0211046,3,بلدية,Baladiya,ابوسليم,Abu Salim,abu-salim,LY0211046,,LY0211,طرابلس,Tripoli,,,,25,,32.852,13.168
+LY0211047,3,بلدية,Baladiya,حي الأندلس,Hai Alandalus,hai-alandalus,LY0211047,,LY0211,طرابلس,Tripoli,,,,15,,32.875,13.128
+LY0212,2,شعبية,District,الجفارة,Aljfara,aljfara-ly0212,LY0212,,LY02,الغرب,West,,,10,83,,32.559,13.07
+LY0212048,3,بلدية,Baladiya,سيدي السايح,Sidi al Saeh,sidi-al-saeh,LY0212048,,LY0212,الجفارة,Aljfara,,,,7,,32.561,13.254
+LY0212049,3,بلدية,Baladiya,سوق الخميس,Suq al Khamis,suq-al-khamis,LY0212049,,LY0212,الجفارة,Aljfara,,,,10,,32.528,13.22
+LY0212050,3,بلدية,Baladiya,قصر بن غشير,Qasr Bin Ghashir,qasr-bin-ghashir,LY0212050,,LY0212,الجفارة,Aljfara,,,,6,,32.682,13.183
+LY0212051,3,بلدية,Baladiya,السبيعة,Espiaa,espiaa,LY0212051,,LY0212,الجفارة,Aljfara,,,,6,,32.537,13.177
+LY0212052,3,بلدية,Baladiya,سواني بن آدم,Sawani Bin Adam,sawani-bin-adam,LY0212052,,LY0212,الجفارة,Aljfara,,,,14,,32.713,13.067
+LY0212053,3,بلدية,Baladiya,جنزور,Janzour,janzour,LY0212053,,LY0212,الجفارة,Aljfara,,,,10,,32.826,13.026
+LY0212054,3,بلدية,Baladiya,العزيزية,Al Aziziyah,al-aziziyah,LY0212054,,LY0212,الجفارة,Aljfara,,,,7,,32.533,13.018
+LY0212055,3,بلدية,Baladiya,الماية,Al Mayah,al-mayah,LY0212055,,LY0212,الجفارة,Aljfara,,,,5,,32.792,12.885
+LY0212056,3,بلدية,Baladiya,الزهراء,Az Zahrah,az-zahrah,LY0212056,,LY0212,الجفارة,Aljfara,,,,15,,32.678,12.872
+LY0212057,3,بلدية,Baladiya,مشاشية,Mashashiya,mashashiya,LY0212057,,LY0212,الجفارة,Aljfara,,,,3,,31.978,12.481
+LY0213,2,شعبية,District,الزاوية,Azzawya,azzawya-ly0213,LY0213,,LY02,الغرب,West,,,5,58,,32.497,12.532
+LY0213058,3,بلدية,Baladiya,الزاوية,Az Zawiyah,az-zawiyah,LY0213058,,LY0213,الزاوية,Azzawya,,,,24,,32.763,12.726
+LY0213059,3,بلدية,Baladiya,صرمان,Surman,surman,LY0213059,,LY0213,الزاوية,Azzawya,,,,7,,32.758,12.573
+LY0213100,3,بلدية,Baladiya,غرب الزاوية,Gharb Al Zawiya,gharb-al-zawiya,LY0213100,,LY0213,الزاوية,Azzawya,,,,11,,32.767,12.626
+LY0213102,3,بلدية,Baladiya,الزاوية جنوب,South Zawiyah,south-zawiyah,LY0213102,,LY0213,الزاوية,Azzawya,,,,8,,32.312,12.57
+LY0213104,3,بلدية,Baladiya,ظاهر الجبل,Thaher Al Jabal,thaher-al-jabal,LY0213104,,LY0213,الزاوية,Azzawya,,,,8,,32.633,12.555
+LY0214,2,شعبية,District,مصراته,Misrata,misrata-ly0214,LY0214,,LY02,الغرب,West,,,4,63,,31.461,14.563
+LY0214060,3,بلدية,Baladiya,مصراتة,Misratah,misratah,LY0214060,,LY0214,مصراته,Misrata,,,,24,,31.978,12.481
+LY0214061,3,بلدية,Baladiya,تاورغاء,Tawergha,tawergha,LY0214061,,LY0214,مصراته,Misrata,,,,1,,32.02,15.05
+LY0214062,3,بلدية,Baladiya,زليتن,Zliten,zliten,LY0214062,,LY0214,مصراته,Misrata,,,,23,,32.468,14.566
+LY0214063,3,بلدية,Baladiya,بني وليد,Bani Waled,bani-waled,LY0214063,,LY0214,مصراته,Misrata,,,,15,,31.757,13.995
+LY0215,2,شعبية,District,زوارة,Zwara,zwara-ly0215,LY0215,,LY02,الغرب,West,,,6,56,,32.717,11.992
+LY0215064,3,بلدية,Baladiya,العجيلات,Al Ajaylat,al-ajaylat,LY0215064,,LY0215,زوارة,Zwara,,,,8,,32.758,12.378
+LY0215065,3,بلدية,Baladiya,صبراتة,Sabratah,sabratah,LY0215065,,LY0215,زوارة,Zwara,,,,12,,32.792,12.486
+LY0215066,3,بلدية,Baladiya,زوارة,Zuwara,zuwara,LY0215066,,LY0215,زوارة,Zwara,,,,13,,32.933,12.081
+LY0215067,3,بلدية,Baladiya,الجميل,Aljmail,aljmail,LY0215067,,LY0215,زوارة,Zwara,,,,12,,32.853,12.06
+LY0215068,3,بلدية,Baladiya,رقدالين,Riqdalin,riqdalin,LY0215068,,LY0215,زوارة,Zwara,,,,7,,32.887,11.987
+LY0215069,3,بلدية,Baladiya,زلطن,Ziltan,ziltan,LY0215069,,LY0215,زوارة,Zwara,,,,4,,32.946,11.866
+LY0216,2,شعبية,District,الجبل الغربي,Al Jabal Al Gharbi,al-jabal-al-gharbi-ly0216,LY0216,,LY02,الغرب,West,,,16,190,,30.593,13.022
+LY0216070,3,بلدية,Baladiya,نسمة,Nasmah,nasmah,LY0216070,,LY0216,الجبل الغربي,Al Jabal Al Gharbi,,,,3,,31.392,13.328
+LY0216071,3,بلدية,Baladiya,الزنتان,Alzintan,alzintan,LY0216071,,LY0216,الجبل الغربي,Al Jabal Al Gharbi,,,,10,,31.93,12.248
+LY0216072,3,بلدية,Baladiya,الأصابعة,Al Asabiah,al-asabiah,LY0216072,,LY0216,الجبل الغربي,Al Jabal Al Gharbi,,,,23,,32.033,12.867
+LY0216073,3,بلدية,Baladiya,القلعة,Al Qal'ah,al-qalah,LY0216073,,LY0216,الجبل الغربي,Al Jabal Al Gharbi,,,,6,,32.048,12.561
+LY0216074,3,بلدية,Baladiya,يفرن,Yefren,yefren,LY0216074,,LY0216,الجبل الغربي,Al Jabal Al Gharbi,,,,17,,32.064,12.528
+LY0216075,3,بلدية,Baladiya,غريان,Garyan,garyan,LY0216075,,LY0216,الجبل الغربي,Al Jabal Al Gharbi,,,,40,,32.172,13.021
+LY0216076,3,بلدية,Baladiya,ككلة,Kikla,kikla,LY0216076,,LY0216,الجبل الغربي,Al Jabal Al Gharbi,,,,26,,32.069,12.694
+LY0216077,3,بلدية,Baladiya,الرجبان,Ar Rujban,ar-rujban,LY0216077,,LY0216,الجبل الغربي,Al Jabal Al Gharbi,,,,4,,31.94,12.091
+LY0216078,3,بلدية,Baladiya,جادو,Jadu,jadu,LY0216078,,LY0216,الجبل الغربي,Al Jabal Al Gharbi,,,,17,,31.953,12.026
+LY0216079,3,بلدية,Baladiya,الرحيبات,Ar Ruhaibat,ar-ruhaibat,LY0216079,,LY0216,الجبل الغربي,Al Jabal Al Gharbi,,,,4,,31.763,11.89
+LY0216080,3,بلدية,Baladiya,قواليش,Gwalesh,gwalesh,LY0216080,,LY0216,الجبل الغربي,Al Jabal Al Gharbi,,,,3,,31.997,12.63
+LY0216081,3,بلدية,Baladiya,الرياينة,Ar Rayayna,ar-rayayna,LY0216081,,LY0216,الجبل الغربي,Al Jabal Al Gharbi,,,,18,,31.995,12.346
+LY0216082,3,بلدية,Baladiya,الشقيقة,Al Shaqeqah,al-shaqeqah,LY0216082,,LY0216,الجبل الغربي,Al Jabal Al Gharbi,,,,5,,31.65,12.817
+LY0216083,3,بلدية,Baladiya,الشرقية,Al Sharqiyah,al-sharqiyah,LY0216083,,LY0216,الجبل الغربي,Al Jabal Al Gharbi,,,,7,,30.389,13.582
+LY0216084,3,بلدية,Baladiya,الشويريف,AlShwareef,alshwareef,LY0216084,,LY0216,الجبل الغربي,Al Jabal Al Gharbi,,,,3,,29.979,14.26
+LY0216085,3,بلدية,Baladiya,مزدة,Mizdah,mizdah,LY0216085,,LY0216,الجبل الغربي,Al Jabal Al Gharbi,,,,4,,31.447,12.981
+LY03,1,إقليم,Region,الجنوب,South,south-ly03,LY03,,,,,,6,15,137,,25.95,14.374
+LY0317,2,شعبية,District,الجفرة,Aljufra,aljufra-ly0317,LY0317,,LY03,الجنوب,South,,,1,9,,27.956,17.527
+LY0317086,3,بلدية,Baladiya,الجفرة,Al Jufrah,al-jufrah,LY0317086,,LY0317,الجفرة,Aljufra,,,,9,,29.161,16.141
+LY0318,2,شعبية,District,وادى الشاطئ,Wadi Ashshati,wadi-ashshati-ly0318,LY0318,,LY03,الجنوب,South,,,2,21,,27.596,12.765
+LY0318087,3,بلدية,Baladiya,براك الشاطئ,Brak,brak,LY0318087,,LY0318,وادى الشاطئ,Wadi Ashshati,,,,11,,27.552,14.272
+LY0318088,3,بلدية,Baladiya,إدري الشاطئ,Adiri,adiri,LY0318088,,LY0318,وادى الشاطئ,Wadi Ashshati,,,,10,,27.444,13.051
+LY0319,2,شعبية,District,سبها,Sebha,sebha-ly0319,LY0319,,LY03,الجنوب,South,,,3,27,,27.007,15.021
+LY0319089,3,بلدية,Baladiya,سبها,Sabha,sabha,LY0319089,,LY0319,سبها,Sebha,,,,17,,27.033,14.432
+LY0319090,3,بلدية,Baladiya,القرضة الشاطئ,Al Qardha AlShati,al-qardha-alshati,LY0319090,,LY0319,سبها,Sebha,,,,7,,27.029,14.433
+LY0319101,3,بلدية,Baladiya,البوانيس,Al Bwanees,al-bwanees,LY0319101,,LY0319,سبها,Sebha,,,,3,,27.267,14.904
+LY0320,2,شعبية,District,اوباري,Ubari,ubari-ly0320,LY0320,,LY03,الجنوب,South,,,4,41,,26.396,12.812
+LY0320091,3,بلدية,Baladiya,بنت بية,Bint Baya,bint-baya,LY0320091,,LY0320,اوباري,Ubari,,,,17,,26.644,13.653
+LY0320092,3,بلدية,Baladiya,البريقة,Burayk,burayk,LY0320092,,LY0320,اوباري,Ubari,,,,10,,26.557,13.113
+LY0320093,3,بلدية,Baladiya,الغريفة,Al Ghurayfah,al-ghurayfah,LY0320093,,LY0320,اوباري,Ubari,,,,10,,26.526,13.01
+LY0320094,3,بلدية,Baladiya,أوباري,Awbari,awbari,LY0320094,,LY0320,اوباري,Ubari,,,,4,,26.59,12.769
+LY0321,2,شعبية,District,غات,Ghat,ghat-ly0321,LY0321,,LY03,الجنوب,South,,,1,6,,26.037,10.416
+LY0321095,3,بلدية,Baladiya,غات,Ghat,ghat,LY0321095,,LY0321,غات,Ghat,,,,6,,24.963,10.18
+LY0322,2,شعبية,District,مرزق,Murzuq,murzuq-ly0322,LY0322,,LY03,الجنوب,South,,,4,33,,24.529,15.321
+LY0322096,3,بلدية,Baladiya,القطرون,Al Qatrun,al-qatrun,LY0322096,,LY0322,مرزق,Murzuq,,,,6,,24.889,14.531
+LY0322097,3,بلدية,Baladiya,تراغن,Taraghin,taraghin,LY0322097,,LY0322,مرزق,Murzuq,,,,12,,25.937,14.431
+LY0322098,3,بلدية,Baladiya,مرزق,Murzuq,murzuq,LY0322098,,LY0322,مرزق,Murzuq,,,,6,,25.914,13.92
+LY0322099,3,بلدية,Baladiya,وادي عتبة,Wadi Attaba,wadi-attaba,LY0322099,,LY0322,مرزق,Murzuq,,,,9,,26.094,13.557

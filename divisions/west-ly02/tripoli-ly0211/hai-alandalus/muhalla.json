@@ -1,0 +1,947 @@
+[
+  {
+    "id": "LY0211047_al-daribi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الدريبي",
+      "en": "Al daribi",
+      "slug": "al-daribi"
+    },
+    "code": {
+      "id": "LY0211047_al-daribi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211047",
+      "level": 3,
+      "name": {
+        "local": "حي الأندلس",
+        "en": "Hai Alandalus",
+        "slug": "hai-alandalus"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211047",
+        "level": 3,
+        "name": {
+          "local": "حي الأندلس",
+          "en": "Hai Alandalus",
+          "slug": "hai-alandalus"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.847",
+      "lon": "13.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211047_al-hay-assinayi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحي الصناعي",
+      "en": "Al hay assinayi",
+      "slug": "al-hay-assinayi"
+    },
+    "code": {
+      "id": "LY0211047_al-hay-assinayi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211047",
+      "level": 3,
+      "name": {
+        "local": "حي الأندلس",
+        "en": "Hai Alandalus",
+        "slug": "hai-alandalus"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211047",
+        "level": 3,
+        "name": {
+          "local": "حي الأندلس",
+          "en": "Hai Alandalus",
+          "slug": "hai-alandalus"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.858",
+      "lon": "13.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211047_al-karama",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الكرامة",
+      "en": "Al karama",
+      "slug": "al-karama"
+    },
+    "code": {
+      "id": "LY0211047_al-karama",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211047",
+      "level": 3,
+      "name": {
+        "local": "حي الأندلس",
+        "en": "Hai Alandalus",
+        "slug": "hai-alandalus"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211047",
+        "level": 3,
+        "name": {
+          "local": "حي الأندلس",
+          "en": "Hai Alandalus",
+          "slug": "hai-alandalus"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.844",
+      "lon": "13.104"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211047_al-madina-assiyahiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المدينة السياحية",
+      "en": "Al madina assiyahiyah",
+      "slug": "al-madina-assiyahiyah"
+    },
+    "code": {
+      "id": "LY0211047_al-madina-assiyahiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211047",
+      "level": 3,
+      "name": {
+        "local": "حي الأندلس",
+        "en": "Hai Alandalus",
+        "slug": "hai-alandalus"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211047",
+        "level": 3,
+        "name": {
+          "local": "حي الأندلس",
+          "en": "Hai Alandalus",
+          "slug": "hai-alandalus"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.855",
+      "lon": "13.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211047_ashari-al-gharbi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشارع الغربي",
+      "en": "Ashari al gharbi",
+      "slug": "ashari-al-gharbi"
+    },
+    "code": {
+      "id": "LY0211047_ashari-al-gharbi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211047",
+      "level": 3,
+      "name": {
+        "local": "حي الأندلس",
+        "en": "Hai Alandalus",
+        "slug": "hai-alandalus"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211047",
+        "level": 3,
+        "name": {
+          "local": "حي الأندلس",
+          "en": "Hai Alandalus",
+          "slug": "hai-alandalus"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.875",
+      "lon": "13.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211047_ashari-al-gharbi-al-janubi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشارع الغربي الجنوبي",
+      "en": "Ashari al gharbi al janubi",
+      "slug": "ashari-al-gharbi-al-janubi"
+    },
+    "code": {
+      "id": "LY0211047_ashari-al-gharbi-al-janubi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211047",
+      "level": 3,
+      "name": {
+        "local": "حي الأندلس",
+        "en": "Hai Alandalus",
+        "slug": "hai-alandalus"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211047",
+        "level": 3,
+        "name": {
+          "local": "حي الأندلس",
+          "en": "Hai Alandalus",
+          "slug": "hai-alandalus"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.861",
+      "lon": "13.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211047_ashari-al-gharbi-al-shamali",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشارع الغربي الشمالي",
+      "en": "Ashari al gharbi al shamali",
+      "slug": "ashari-al-gharbi-al-shamali"
+    },
+    "code": {
+      "id": "LY0211047_ashari-al-gharbi-al-shamali",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211047",
+      "level": 3,
+      "name": {
+        "local": "حي الأندلس",
+        "en": "Hai Alandalus",
+        "slug": "hai-alandalus"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211047",
+        "level": 3,
+        "name": {
+          "local": "حي الأندلس",
+          "en": "Hai Alandalus",
+          "slug": "hai-alandalus"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.871",
+      "lon": "13.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211047_assalam",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السلام",
+      "en": "Assalam",
+      "slug": "assalam"
+    },
+    "code": {
+      "id": "LY0211047_assalam",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211047",
+      "level": 3,
+      "name": {
+        "local": "حي الأندلس",
+        "en": "Hai Alandalus",
+        "slug": "hai-alandalus"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211047",
+        "level": 3,
+        "name": {
+          "local": "حي الأندلس",
+          "en": "Hai Alandalus",
+          "slug": "hai-alandalus"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.818",
+      "lon": "13.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211047_assaraj-asharkiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السراج الشرقية",
+      "en": "Assaraj asharkiyah",
+      "slug": "assaraj-asharkiyah"
+    },
+    "code": {
+      "id": "LY0211047_assaraj-asharkiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211047",
+      "level": 3,
+      "name": {
+        "local": "حي الأندلس",
+        "en": "Hai Alandalus",
+        "slug": "hai-alandalus"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211047",
+        "level": 3,
+        "name": {
+          "local": "حي الأندلس",
+          "en": "Hai Alandalus",
+          "slug": "hai-alandalus"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.832",
+      "lon": "13.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211047_attadamun",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "التضامن",
+      "en": "Attadamun",
+      "slug": "attadamun"
+    },
+    "code": {
+      "id": "LY0211047_attadamun",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211047",
+      "level": 3,
+      "name": {
+        "local": "حي الأندلس",
+        "en": "Hai Alandalus",
+        "slug": "hai-alandalus"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211047",
+        "level": 3,
+        "name": {
+          "local": "حي الأندلس",
+          "en": "Hai Alandalus",
+          "slug": "hai-alandalus"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.861",
+      "lon": "13.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211047_funduk-attughar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "فندق التوغار",
+      "en": "Funduk attughar",
+      "slug": "funduk-attughar"
+    },
+    "code": {
+      "id": "LY0211047_funduk-attughar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211047",
+      "level": 3,
+      "name": {
+        "local": "حي الأندلس",
+        "en": "Hai Alandalus",
+        "slug": "hai-alandalus"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211047",
+        "level": 3,
+        "name": {
+          "local": "حي الأندلس",
+          "en": "Hai Alandalus",
+          "slug": "hai-alandalus"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.793",
+      "lon": "13.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211047_ghut-ashaal",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "غوط الشعال",
+      "en": "Ghut ashaal",
+      "slug": "ghut-ashaal"
+    },
+    "code": {
+      "id": "LY0211047_ghut-ashaal",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211047",
+      "level": 3,
+      "name": {
+        "local": "حي الأندلس",
+        "en": "Hai Alandalus",
+        "slug": "hai-alandalus"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211047",
+        "level": 3,
+        "name": {
+          "local": "حي الأندلس",
+          "en": "Hai Alandalus",
+          "slug": "hai-alandalus"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.851",
+      "lon": "13.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211047_hay-al-andalus",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "حي الاندلس",
+      "en": "Hay al andalus",
+      "slug": "hay-al-andalus"
+    },
+    "code": {
+      "id": "LY0211047_hay-al-andalus",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211047",
+      "level": 3,
+      "name": {
+        "local": "حي الأندلس",
+        "en": "Hai Alandalus",
+        "slug": "hai-alandalus"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211047",
+        "level": 3,
+        "name": {
+          "local": "حي الأندلس",
+          "en": "Hai Alandalus",
+          "slug": "hai-alandalus"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.872",
+      "lon": "13.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211047_karkarish",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قرقارش",
+      "en": "Karkarish",
+      "slug": "karkarish"
+    },
+    "code": {
+      "id": "LY0211047_karkarish",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211047",
+      "level": 3,
+      "name": {
+        "local": "حي الأندلس",
+        "en": "Hai Alandalus",
+        "slug": "hai-alandalus"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211047",
+        "level": 3,
+        "name": {
+          "local": "حي الأندلس",
+          "en": "Hai Alandalus",
+          "slug": "hai-alandalus"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.87",
+      "lon": "13.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211047_kortuba",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قرطبة",
+      "en": "Kortuba",
+      "slug": "kortuba"
+    },
+    "code": {
+      "id": "LY0211047_kortuba",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211047",
+      "level": 3,
+      "name": {
+        "local": "حي الأندلس",
+        "en": "Hai Alandalus",
+        "slug": "hai-alandalus"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211047",
+        "level": 3,
+        "name": {
+          "local": "حي الأندلس",
+          "en": "Hai Alandalus",
+          "slug": "hai-alandalus"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.865",
+      "lon": "13.13"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

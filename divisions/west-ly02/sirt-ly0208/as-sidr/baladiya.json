@@ -1,0 +1,56 @@
+{
+  "id": "LY0208026",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "خليج السدرة",
+    "en": "As Sidr",
+    "slug": "as-sidr"
+  },
+  "code": {
+    "id": "LY0208026",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0208",
+    "level": 2,
+    "name": {
+      "local": "سرت",
+      "en": "Sirt",
+      "slug": "sirt-ly0208"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    {
+      "id": "LY0208",
+      "level": 2,
+      "name": {
+        "local": "سرت",
+        "en": "Sirt",
+        "slug": "sirt-ly0208"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "30.632",
+    "lon": "18.349"
+  },
+  "metadata": {},
+  "source": {}
+}

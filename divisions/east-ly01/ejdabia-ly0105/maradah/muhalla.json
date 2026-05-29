@@ -1,0 +1,65 @@
+[
+  {
+    "id": "LY0105021_maradah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مرادة",
+      "en": "Maradah",
+      "slug": "maradah"
+    },
+    "code": {
+      "id": "LY0105021_maradah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105021",
+      "level": 3,
+      "name": {
+        "local": "مرادة",
+        "en": "Maradah",
+        "slug": "maradah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105021",
+        "level": 3,
+        "name": {
+          "local": "مرادة",
+          "en": "Maradah",
+          "slug": "maradah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.221",
+      "lon": "19.204"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

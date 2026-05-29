@@ -1,0 +1,1451 @@
+[
+  {
+    "id": "LY0214062_abu-jridah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابوجريدة",
+      "en": "Abu jridah",
+      "slug": "abu-jridah"
+    },
+    "code": {
+      "id": "LY0214062_abu-jridah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.426",
+      "lon": "14.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_abu-rkaya",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابو رقية",
+      "en": "Abu rkaya",
+      "slug": "abu-rkaya"
+    },
+    "code": {
+      "id": "LY0214062_abu-rkaya",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.468",
+      "lon": "14.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_al-baza",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البازة",
+      "en": "Al baza",
+      "slug": "al-baza"
+    },
+    "code": {
+      "id": "LY0214062_al-baza",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.478",
+      "lon": "14.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_al-dafiniyah-zlitan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الدافنية / زليتن",
+      "en": "Al dafiniyah / zlitan",
+      "slug": "al-dafiniyah-zlitan"
+    },
+    "code": {
+      "id": "LY0214062_al-dafiniyah-zlitan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.468",
+      "lon": "14.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_al-dhahira",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الظهير ة",
+      "en": "Al dhahira",
+      "slug": "al-dhahira"
+    },
+    "code": {
+      "id": "LY0214062_al-dhahira",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.468",
+      "lon": "14.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_al-ghwilat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغويلات",
+      "en": "Al ghwilat",
+      "slug": "al-ghwilat"
+    },
+    "code": {
+      "id": "LY0214062_al-ghwilat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.458",
+      "lon": "14.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_al-jihad",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجهاد",
+      "en": "Al jihad",
+      "slug": "al-jihad"
+    },
+    "code": {
+      "id": "LY0214062_al-jihad",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.456",
+      "lon": "14.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_al-kaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القاعة",
+      "en": "Al kaa",
+      "slug": "al-kaa"
+    },
+    "code": {
+      "id": "LY0214062_al-kaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.468",
+      "lon": "14.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_al-kassbah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القصبة",
+      "en": "Al Kassbah",
+      "slug": "al-kassbah"
+    },
+    "code": {
+      "id": "LY0214062_al-kassbah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.468",
+      "lon": "14.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_al-kuzahiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القزاحية",
+      "en": "Al kuzahiyah",
+      "slug": "al-kuzahiyah"
+    },
+    "code": {
+      "id": "LY0214062_al-kuzahiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.468",
+      "lon": "14.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_al-muntarihah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المنطرحة",
+      "en": "Al muntarihah",
+      "slug": "al-muntarihah"
+    },
+    "code": {
+      "id": "LY0214062_al-muntarihah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.476",
+      "lon": "32.399"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_al-shikh",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشيخ",
+      "en": "Al shikh",
+      "slug": "al-shikh"
+    },
+    "code": {
+      "id": "LY0214062_al-shikh",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.466",
+      "lon": "14.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_alminherja",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المنحرجة",
+      "en": "AlMinherja",
+      "slug": "alminherja"
+    },
+    "code": {
+      "id": "LY0214062_alminherja",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.468",
+      "lon": "14.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_essipaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السبعة",
+      "en": "Essipaa",
+      "slug": "essipaa"
+    },
+    "code": {
+      "id": "LY0214062_essipaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.441",
+      "lon": "14.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_idwaw",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ادواو",
+      "en": "Idwaw",
+      "slug": "idwaw"
+    },
+    "code": {
+      "id": "LY0214062_idwaw",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.468",
+      "lon": "14.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_izdu-ashamaliyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ازدو الشمالية",
+      "en": "Izdu ashamaliyah",
+      "slug": "izdu-ashamaliyah"
+    },
+    "code": {
+      "id": "LY0214062_izdu-ashamaliyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.468",
+      "lon": "14.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_izdu-ashamaliyah-south",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ازدو الجنوبية",
+      "en": "izdu ashamaliyah (south)",
+      "slug": "izdu-ashamaliyah-south"
+    },
+    "code": {
+      "id": "LY0214062_izdu-ashamaliyah-south",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.468",
+      "lon": "14.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_kaam-zlitan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "كعام / زليتن",
+      "en": "Kaam /zlitan",
+      "slug": "kaam-zlitan"
+    },
+    "code": {
+      "id": "LY0214062_kaam-zlitan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.521",
+      "lon": "14.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_kadush",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "كادوش",
+      "en": "Kadush",
+      "slug": "kadush"
+    },
+    "code": {
+      "id": "LY0214062_kadush",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.448",
+      "lon": "14.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_majir",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ماجر",
+      "en": "Majir",
+      "slug": "majir"
+    },
+    "code": {
+      "id": "LY0214062_majir",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.359",
+      "lon": "14.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_mughr-ghrin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مغر غرين",
+      "en": "Mughr ghrin",
+      "slug": "mughr-ghrin"
+    },
+    "code": {
+      "id": "LY0214062_mughr-ghrin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.468",
+      "lon": "14.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_suq-al-jumah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سوق الجمعة",
+      "en": "Suq al Jumah",
+      "slug": "suq-al-jumah"
+    },
+    "code": {
+      "id": "LY0214062_suq-al-jumah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.467",
+      "lon": "14.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062_",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ازدو الجنوبية",
+      "en": "ازدو الجنوبية",
+      "slug": ""
+    },
+    "code": {
+      "id": "LY0214062_",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214062",
+      "level": 3,
+      "name": {
+        "local": "زليتن",
+        "en": "Zliten",
+        "slug": "zliten"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214062",
+        "level": 3,
+        "name": {
+          "local": "زليتن",
+          "en": "Zliten",
+          "slug": "zliten"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.463",
+      "lon": "14.581"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

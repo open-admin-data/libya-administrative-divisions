@@ -1,0 +1,226 @@
+[
+  {
+    "id": "LY0104015",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "الجغبوب",
+      "en": "Al Jaghbub",
+      "slug": "al-jaghbub"
+    },
+    "code": {
+      "id": "LY0104015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104",
+      "level": 2,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk-ly0104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.741",
+      "lon": "24.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104014",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "بير الأشهب",
+      "en": "Bir al Ashhab",
+      "slug": "bir-al-ashhab"
+    },
+    "code": {
+      "id": "LY0104014",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104",
+      "level": 2,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk-ly0104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.887",
+      "lon": "24.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104016",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "طبرق",
+      "en": "Tobruk",
+      "slug": "tobruk"
+    },
+    "code": {
+      "id": "LY0104016",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104",
+      "level": 2,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk-ly0104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.077",
+      "lon": "23.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104013",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "امساعد",
+      "en": "Umm Saad",
+      "slug": "umm-saad"
+    },
+    "code": {
+      "id": "LY0104013",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104",
+      "level": 2,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk-ly0104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.614",
+      "lon": "25.049"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

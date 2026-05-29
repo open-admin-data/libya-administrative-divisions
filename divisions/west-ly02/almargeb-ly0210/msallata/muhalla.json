@@ -1,0 +1,2585 @@
+[
+  {
+    "id": "LY0210038_achraf-oudana",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الأشراف ودانة",
+      "en": "Achraf Oudana",
+      "slug": "achraf-oudana"
+    },
+    "code": {
+      "id": "LY0210038_achraf-oudana",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.569",
+      "lon": "14.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_al-bawaish",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البواعيش",
+      "en": "Al bawaish",
+      "slug": "al-bawaish"
+    },
+    "code": {
+      "id": "LY0210038_al-bawaish",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.58",
+      "lon": "14.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_al-chaabanah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشباعنة",
+      "en": "Al chaabanah",
+      "slug": "al-chaabanah"
+    },
+    "code": {
+      "id": "LY0210038_al-chaabanah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.552",
+      "lon": "13.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_al-chaafin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشعافين",
+      "en": "Al chaafin",
+      "slug": "al-chaafin"
+    },
+    "code": {
+      "id": "LY0210038_al-chaafin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.57",
+      "lon": "13.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_al-dukali",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الدوكالي",
+      "en": "Al dukali",
+      "slug": "al-dukali"
+    },
+    "code": {
+      "id": "LY0210038_al-dukali",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.59",
+      "lon": "14.034"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_al-fassi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الفاسي",
+      "en": "Al fassi",
+      "slug": "al-fassi"
+    },
+    "code": {
+      "id": "LY0210038_al-fassi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.58",
+      "lon": "14.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_al-ghararat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغرارات",
+      "en": "Al ghararat",
+      "slug": "al-ghararat"
+    },
+    "code": {
+      "id": "LY0210038_al-ghararat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.627",
+      "lon": "14.029"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_al-jabarinah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجبارنة",
+      "en": "Al jabarinah",
+      "slug": "al-jabarinah"
+    },
+    "code": {
+      "id": "LY0210038_al-jabarinah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.581",
+      "lon": "14.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_al-kalil",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القليل",
+      "en": "Al kalil",
+      "slug": "al-kalil"
+    },
+    "code": {
+      "id": "LY0210038_al-kalil",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.583",
+      "lon": "13.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_al-ktara",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القطارة",
+      "en": "Al ktara",
+      "slug": "al-ktara"
+    },
+    "code": {
+      "id": "LY0210038_al-ktara",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.58",
+      "lon": "14.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_al-kuargliah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الكوارغلية",
+      "en": "Al kuargliah",
+      "slug": "al-kuargliah"
+    },
+    "code": {
+      "id": "LY0210038_al-kuargliah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.591",
+      "lon": "14.045"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_al-maatin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المعطن",
+      "en": "Al maatin",
+      "slug": "al-maatin"
+    },
+    "code": {
+      "id": "LY0210038_al-maatin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.58",
+      "lon": "14.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_al-massid",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المسيد",
+      "en": "Al massid",
+      "slug": "al-massid"
+    },
+    "code": {
+      "id": "LY0210038_al-massid",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.58",
+      "lon": "14.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_aoulad-arhoumah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أولاد إرحومة",
+      "en": "Aoulad Arhoumah",
+      "slug": "aoulad-arhoumah"
+    },
+    "code": {
+      "id": "LY0210038_aoulad-arhoumah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.58",
+      "lon": "14.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_awlad-imhamad",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أولاد امحمد",
+      "en": "Awlad imhamad",
+      "slug": "awlad-imhamad"
+    },
+    "code": {
+      "id": "LY0210038_awlad-imhamad",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.58",
+      "lon": "14.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_bani-laith",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بني ليث",
+      "en": "Bani Laith",
+      "slug": "bani-laith"
+    },
+    "code": {
+      "id": "LY0210038_bani-laith",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.569",
+      "lon": "14.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_bani-muslim",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بني مسلم",
+      "en": "Bani Muslim",
+      "slug": "bani-muslim"
+    },
+    "code": {
+      "id": "LY0210038_bani-muslim",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.601",
+      "lon": "14.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_barakat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البركات",
+      "en": "Barakat",
+      "slug": "barakat"
+    },
+    "code": {
+      "id": "LY0210038_barakat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.497",
+      "lon": "14.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_bin-nasir",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بن ناصر",
+      "en": "Bin nasir",
+      "slug": "bin-nasir"
+    },
+    "code": {
+      "id": "LY0210038_bin-nasir",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.58",
+      "lon": "14.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_charaf",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشرف",
+      "en": "Charaf",
+      "slug": "charaf"
+    },
+    "code": {
+      "id": "LY0210038_charaf",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.587",
+      "lon": "13.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_cm-dees-el-jabal",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سم الديس الجبل",
+      "en": "CM Dees El jabal",
+      "slug": "cm-dees-el-jabal"
+    },
+    "code": {
+      "id": "LY0210038_cm-dees-el-jabal",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.58",
+      "lon": "13.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_el-fawatir",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الفواتير",
+      "en": "El fawatir",
+      "slug": "el-fawatir"
+    },
+    "code": {
+      "id": "LY0210038_el-fawatir",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.551",
+      "lon": "13.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_el-jmoua",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجموع",
+      "en": "EL jmoua",
+      "slug": "el-jmoua"
+    },
+    "code": {
+      "id": "LY0210038_el-jmoua",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.58",
+      "lon": "14.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_el-ouedi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوادي",
+      "en": "El Ouedi",
+      "slug": "el-ouedi"
+    },
+    "code": {
+      "id": "LY0210038_el-ouedi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.569",
+      "lon": "14.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_essouq",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السوق",
+      "en": "Essouq",
+      "slug": "essouq"
+    },
+    "code": {
+      "id": "LY0210038_essouq",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.583",
+      "lon": "14.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_kalaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القلعة",
+      "en": "Kalaa",
+      "slug": "kalaa"
+    },
+    "code": {
+      "id": "LY0210038_kalaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.576",
+      "lon": "14.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_kassr-al-jadid",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قصر الجديد",
+      "en": "Kassr al jadid",
+      "slug": "kassr-al-jadid"
+    },
+    "code": {
+      "id": "LY0210038_kassr-al-jadid",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.58",
+      "lon": "14.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_kassr-sim-addis",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قصر سم الديس",
+      "en": "Kassr sim addis",
+      "slug": "kassr-sim-addis"
+    },
+    "code": {
+      "id": "LY0210038_kassr-sim-addis",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.587",
+      "lon": "13.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_kchch",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الخشش",
+      "en": "Kchch",
+      "slug": "kchch"
+    },
+    "code": {
+      "id": "LY0210038_kchch",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.58",
+      "lon": "14.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_khazan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الخزان",
+      "en": "Khazan",
+      "slug": "khazan"
+    },
+    "code": {
+      "id": "LY0210038_khazan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.58",
+      "lon": "14.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_loatah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "لواته",
+      "en": "Loatah",
+      "slug": "loatah"
+    },
+    "code": {
+      "id": "LY0210038_loatah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.557",
+      "lon": "14.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_murad",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مراد",
+      "en": "Murad",
+      "slug": "murad"
+    },
+    "code": {
+      "id": "LY0210038_murad",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.607",
+      "lon": "14.038"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_ouled-hamid",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أولاد حامد",
+      "en": "Ouled Hamid",
+      "slug": "ouled-hamid"
+    },
+    "code": {
+      "id": "LY0210038_ouled-hamid",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.58",
+      "lon": "14.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_sim-addis",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سم الديس",
+      "en": "Sim Addis",
+      "slug": "sim-addis"
+    },
+    "code": {
+      "id": "LY0210038_sim-addis",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.58",
+      "lon": "14.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_sindarah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيندارة",
+      "en": "Sindarah",
+      "slug": "sindarah"
+    },
+    "code": {
+      "id": "LY0210038_sindarah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.608",
+      "lon": "14.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_sudania",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السوادنية",
+      "en": "Sudania",
+      "slug": "sudania"
+    },
+    "code": {
+      "id": "LY0210038_sudania",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.577",
+      "lon": "14.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_taiash",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الطياش",
+      "en": "Taiash",
+      "slug": "taiash"
+    },
+    "code": {
+      "id": "LY0210038_taiash",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.58",
+      "lon": "14.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_wadi-uiini",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "وادي أوعينى",
+      "en": "Wadi uiini",
+      "slug": "wadi-uiini"
+    },
+    "code": {
+      "id": "LY0210038_wadi-uiini",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.58",
+      "lon": "14.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_zaafran",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "زعفران",
+      "en": "Zaafran",
+      "slug": "zaafran"
+    },
+    "code": {
+      "id": "LY0210038_zaafran",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.59",
+      "lon": "14.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_zawiyat-assamah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "زاوية السماح",
+      "en": "Zawiyat assamah",
+      "slug": "zawiyat-assamah"
+    },
+    "code": {
+      "id": "LY0210038_zawiyat-assamah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.573",
+      "lon": "13.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210038_zawiyat-sidi-attiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "زاوية سيدي عطية",
+      "en": "Zawiyat sidi attiyah",
+      "slug": "zawiyat-sidi-attiyah"
+    },
+    "code": {
+      "id": "LY0210038_zawiyat-sidi-attiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210038",
+      "level": 3,
+      "name": {
+        "local": "مسلاتة",
+        "en": "Msallata",
+        "slug": "msallata"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210038",
+        "level": 3,
+        "name": {
+          "local": "مسلاتة",
+          "en": "Msallata",
+          "slug": "msallata"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.589",
+      "lon": "14"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

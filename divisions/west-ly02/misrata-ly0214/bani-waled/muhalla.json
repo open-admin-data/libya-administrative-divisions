@@ -1,0 +1,947 @@
+[
+  {
+    "id": "LY0214063_abu-amud",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابو عمود",
+      "en": "Abu amud",
+      "slug": "abu-amud"
+    },
+    "code": {
+      "id": "LY0214063_abu-amud",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214063",
+      "level": 3,
+      "name": {
+        "local": "بني وليد",
+        "en": "Bani Waled",
+        "slug": "bani-waled"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214063",
+        "level": 3,
+        "name": {
+          "local": "بني وليد",
+          "en": "Bani Waled",
+          "slug": "bani-waled"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.757",
+      "lon": "13.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214063_abu-najra",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابونجرة",
+      "en": "Abu najra",
+      "slug": "abu-najra"
+    },
+    "code": {
+      "id": "LY0214063_abu-najra",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214063",
+      "level": 3,
+      "name": {
+        "local": "بني وليد",
+        "en": "Bani Waled",
+        "slug": "bani-waled"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214063",
+        "level": 3,
+        "name": {
+          "local": "بني وليد",
+          "en": "Bani Waled",
+          "slug": "bani-waled"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.757",
+      "lon": "13.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214063_abu-rass",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابوراس",
+      "en": "Abu rass",
+      "slug": "abu-rass"
+    },
+    "code": {
+      "id": "LY0214063_abu-rass",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214063",
+      "level": 3,
+      "name": {
+        "local": "بني وليد",
+        "en": "Bani Waled",
+        "slug": "bani-waled"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214063",
+        "level": 3,
+        "name": {
+          "local": "بني وليد",
+          "en": "Bani Waled",
+          "slug": "bani-waled"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.757",
+      "lon": "13.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214063_abu-rawi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابوراوي",
+      "en": "Abu rawi",
+      "slug": "abu-rawi"
+    },
+    "code": {
+      "id": "LY0214063_abu-rawi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214063",
+      "level": 3,
+      "name": {
+        "local": "بني وليد",
+        "en": "Bani Waled",
+        "slug": "bani-waled"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214063",
+        "level": 3,
+        "name": {
+          "local": "بني وليد",
+          "en": "Bani Waled",
+          "slug": "bani-waled"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.757",
+      "lon": "13.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214063_al-baladiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البلدية",
+      "en": "Al baladiyah",
+      "slug": "al-baladiyah"
+    },
+    "code": {
+      "id": "LY0214063_al-baladiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214063",
+      "level": 3,
+      "name": {
+        "local": "بني وليد",
+        "en": "Bani Waled",
+        "slug": "bani-waled"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214063",
+        "level": 3,
+        "name": {
+          "local": "بني وليد",
+          "en": "Bani Waled",
+          "slug": "bani-waled"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.757",
+      "lon": "13.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214063_al-dhuhra",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الظهرة",
+      "en": "Al dhuhra",
+      "slug": "al-dhuhra"
+    },
+    "code": {
+      "id": "LY0214063_al-dhuhra",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214063",
+      "level": 3,
+      "name": {
+        "local": "بني وليد",
+        "en": "Bani Waled",
+        "slug": "bani-waled"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214063",
+        "level": 3,
+        "name": {
+          "local": "بني وليد",
+          "en": "Bani Waled",
+          "slug": "bani-waled"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.446",
+      "lon": "13.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214063_al-khurmani",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الخرماني",
+      "en": "Al khurmani",
+      "slug": "al-khurmani"
+    },
+    "code": {
+      "id": "LY0214063_al-khurmani",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214063",
+      "level": 3,
+      "name": {
+        "local": "بني وليد",
+        "en": "Bani Waled",
+        "slug": "bani-waled"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214063",
+        "level": 3,
+        "name": {
+          "local": "بني وليد",
+          "en": "Bani Waled",
+          "slug": "bani-waled"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.465",
+      "lon": "13.593"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214063_al-marbuaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المربوعة",
+      "en": "Al marbuaa",
+      "slug": "al-marbuaa"
+    },
+    "code": {
+      "id": "LY0214063_al-marbuaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214063",
+      "level": 3,
+      "name": {
+        "local": "بني وليد",
+        "en": "Bani Waled",
+        "slug": "bani-waled"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214063",
+        "level": 3,
+        "name": {
+          "local": "بني وليد",
+          "en": "Bani Waled",
+          "slug": "bani-waled"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.757",
+      "lon": "13.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214063_al-thanya-al-baydha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الثنية البيضاء",
+      "en": "Al thanya al baydha",
+      "slug": "al-thanya-al-baydha"
+    },
+    "code": {
+      "id": "LY0214063_al-thanya-al-baydha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214063",
+      "level": 3,
+      "name": {
+        "local": "بني وليد",
+        "en": "Bani Waled",
+        "slug": "bani-waled"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214063",
+        "level": 3,
+        "name": {
+          "local": "بني وليد",
+          "en": "Bani Waled",
+          "slug": "bani-waled"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.757",
+      "lon": "13.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214063_al-wihda",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوحدة",
+      "en": "Al wihda",
+      "slug": "al-wihda"
+    },
+    "code": {
+      "id": "LY0214063_al-wihda",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214063",
+      "level": 3,
+      "name": {
+        "local": "بني وليد",
+        "en": "Bani Waled",
+        "slug": "bani-waled"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214063",
+        "level": 3,
+        "name": {
+          "local": "بني وليد",
+          "en": "Bani Waled",
+          "slug": "bani-waled"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.757",
+      "lon": "13.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214063_assind",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السند",
+      "en": "Assind",
+      "slug": "assind"
+    },
+    "code": {
+      "id": "LY0214063_assind",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214063",
+      "level": 3,
+      "name": {
+        "local": "بني وليد",
+        "en": "Bani Waled",
+        "slug": "bani-waled"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214063",
+        "level": 3,
+        "name": {
+          "local": "بني وليد",
+          "en": "Bani Waled",
+          "slug": "bani-waled"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.757",
+      "lon": "13.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214063_ishmikh",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اشميخ",
+      "en": "Ishmikh",
+      "slug": "ishmikh"
+    },
+    "code": {
+      "id": "LY0214063_ishmikh",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214063",
+      "level": 3,
+      "name": {
+        "local": "بني وليد",
+        "en": "Bani Waled",
+        "slug": "bani-waled"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214063",
+        "level": 3,
+        "name": {
+          "local": "بني وليد",
+          "en": "Bani Waled",
+          "slug": "bani-waled"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.232",
+      "lon": "13.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214063_mimun",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ميمون",
+      "en": "Mimun",
+      "slug": "mimun"
+    },
+    "code": {
+      "id": "LY0214063_mimun",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214063",
+      "level": 3,
+      "name": {
+        "local": "بني وليد",
+        "en": "Bani Waled",
+        "slug": "bani-waled"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214063",
+        "level": 3,
+        "name": {
+          "local": "بني وليد",
+          "en": "Bani Waled",
+          "slug": "bani-waled"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.757",
+      "lon": "13.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214063_suf-al-jin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سوف الجين",
+      "en": "Suf al jin",
+      "slug": "suf-al-jin"
+    },
+    "code": {
+      "id": "LY0214063_suf-al-jin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214063",
+      "level": 3,
+      "name": {
+        "local": "بني وليد",
+        "en": "Bani Waled",
+        "slug": "bani-waled"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214063",
+        "level": 3,
+        "name": {
+          "local": "بني وليد",
+          "en": "Bani Waled",
+          "slug": "bani-waled"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.608",
+      "lon": "14.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214063_tinay-al-wadi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تيناي الوادي",
+      "en": "Tinay Al wadi",
+      "slug": "tinay-al-wadi"
+    },
+    "code": {
+      "id": "LY0214063_tinay-al-wadi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214063",
+      "level": 3,
+      "name": {
+        "local": "بني وليد",
+        "en": "Bani Waled",
+        "slug": "bani-waled"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214063",
+        "level": 3,
+        "name": {
+          "local": "بني وليد",
+          "en": "Bani Waled",
+          "slug": "bani-waled"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.233",
+      "lon": "13.449"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,8 @@
+id,name.local,name.en,name.slug,code.id,children_count.baladiya,children_count.muhalla,geo.lat,geo.lon
+LY0106,الجبل الاخضر,Al Jabal Al Akhdar,al-jabal-al-akhdar-ly0106,LY0106,2,32,32.007,21.742
+LY0107,الكفرة,Alkufra,alkufra-ly0107,LY0107,2,17,23.29,22.09
+LY0102,المرج,Almarj,almarj-ly0102,LY0102,3,46,31.908,21.21
+LY0103,بنغازي,Benghazi,benghazi-ly0103,LY0103,5,88,31.778,20.443
+LY0101,درنه,Derna,derna-ly0101,LY0101,5,46,31.869,22.562
+LY0105,اجدابيا,Ejdabia,ejdabia-ly0105,LY0105,5,28,29.02,20.784
+LY0104,طبرق,Tobruk,tobruk-ly0104,LY0104,4,30,30.155,23.879

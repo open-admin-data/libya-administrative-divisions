@@ -1,0 +1,56 @@
+{
+  "id": "LY0213059",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "صرمان",
+    "en": "Surman",
+    "slug": "surman"
+  },
+  "code": {
+    "id": "LY0213059",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0213",
+    "level": 2,
+    "name": {
+      "local": "الزاوية",
+      "en": "Azzawya",
+      "slug": "azzawya-ly0213"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    {
+      "id": "LY0213",
+      "level": 2,
+      "name": {
+        "local": "الزاوية",
+        "en": "Azzawya",
+        "slug": "azzawya-ly0213"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "32.758",
+    "lon": "12.573"
+  },
+  "metadata": {},
+  "source": {}
+}

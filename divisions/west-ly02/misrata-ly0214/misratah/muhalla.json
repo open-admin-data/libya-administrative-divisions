@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "LY0214060_abu-rawiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابو روية",
+      "en": "Abu rawiyah",
+      "slug": "abu-rawiyah"
+    },
+    "code": {
+      "id": "LY0214060_abu-rawiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.399",
+      "lon": "14.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_abu-shaira",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابو شعيرة",
+      "en": "Abu shaira",
+      "slug": "abu-shaira"
+    },
+    "code": {
+      "id": "LY0214060_abu-shaira",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.978",
+      "lon": "12.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_al-dafiniyah-misratah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الدافنية / مصراتة",
+      "en": "Al dafiniyah /misratah",
+      "slug": "al-dafiniyah-misratah"
+    },
+    "code": {
+      "id": "LY0214060_al-dafiniyah-misratah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.393",
+      "lon": "14.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_al-ghiran",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغيران",
+      "en": "Al ghiran",
+      "slug": "al-ghiran"
+    },
+    "code": {
+      "id": "LY0214060_al-ghiran",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.35",
+      "lon": "15.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_al-jazira",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجزيرة",
+      "en": "Al jazira",
+      "slug": "al-jazira"
+    },
+    "code": {
+      "id": "LY0214060_al-jazira",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.403",
+      "lon": "15.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_al-kararim",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الكراريم",
+      "en": "AL kararim",
+      "slug": "al-kararim"
+    },
+    "code": {
+      "id": "LY0214060_al-kararim",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.978",
+      "lon": "12.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_al-kharruba",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الخروبة",
+      "en": "Al kharruba",
+      "slug": "al-kharruba"
+    },
+    "code": {
+      "id": "LY0214060_al-kharruba",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.978",
+      "lon": "12.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_al-kushi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القوشي",
+      "en": "Al kushi",
+      "slug": "al-kushi"
+    },
+    "code": {
+      "id": "LY0214060_al-kushi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.978",
+      "lon": "12.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_al-mahjub",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المحجوب",
+      "en": "Al mahjub",
+      "slug": "al-mahjub"
+    },
+    "code": {
+      "id": "LY0214060_al-mahjub",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.389",
+      "lon": "14.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_al-marsa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المرسي",
+      "en": "Al marsa",
+      "slug": "al-marsa"
+    },
+    "code": {
+      "id": "LY0214060_al-marsa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.386",
+      "lon": "15.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_al-ramila",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الرميلة",
+      "en": "Al ramila",
+      "slug": "al-ramila"
+    },
+    "code": {
+      "id": "LY0214060_al-ramila",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.385",
+      "lon": "15.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_arrwisat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الرويسات",
+      "en": "Arrwisat",
+      "slug": "arrwisat"
+    },
+    "code": {
+      "id": "LY0214060_arrwisat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.368",
+      "lon": "15.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_azzaruk",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزروق",
+      "en": "Azzaruk",
+      "slug": "azzaruk"
+    },
+    "code": {
+      "id": "LY0214060_azzaruk",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.377",
+      "lon": "15.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_ghazuwan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "غزوان",
+      "en": "Ghazuwan",
+      "slug": "ghazuwan"
+    },
+    "code": {
+      "id": "LY0214060_ghazuwan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.978",
+      "lon": "12.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_karzazah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "كرزازة",
+      "en": "Karzazah",
+      "slug": "karzazah"
+    },
+    "code": {
+      "id": "LY0214060_karzazah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.324",
+      "lon": "15.104"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_kassr-ahmad",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قصر احمد",
+      "en": "Kassr ahmad",
+      "slug": "kassr-ahmad"
+    },
+    "code": {
+      "id": "LY0214060_kassr-ahmad",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.372",
+      "lon": "15.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_makass",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مقاس",
+      "en": "makass",
+      "slug": "makass"
+    },
+    "code": {
+      "id": "LY0214060_makass",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.978",
+      "lon": "12.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_rass-al-magil",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "راس الماجل",
+      "en": "Rass al magil",
+      "slug": "rass-al-magil"
+    },
+    "code": {
+      "id": "LY0214060_rass-al-magil",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.978",
+      "lon": "12.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_rass-ammar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "راس عمار",
+      "en": "Rass Ammar",
+      "slug": "rass-ammar"
+    },
+    "code": {
+      "id": "LY0214060_rass-ammar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.378",
+      "lon": "15.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_rass-attuta",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "راس التوتة",
+      "en": "Rass attuta",
+      "slug": "rass-attuta"
+    },
+    "code": {
+      "id": "LY0214060_rass-attuta",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.386",
+      "lon": "15.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_rass-fridhigh",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "راس فريدغ",
+      "en": "Rass fridhigh",
+      "slug": "rass-fridhigh"
+    },
+    "code": {
+      "id": "LY0214060_rass-fridhigh",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.371",
+      "lon": "15.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_sidi-imbarak",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي امبارك",
+      "en": "Sidi Imbarak",
+      "slug": "sidi-imbarak"
+    },
+    "code": {
+      "id": "LY0214060_sidi-imbarak",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.376",
+      "lon": "14.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_taminah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "طمينة",
+      "en": "Taminah",
+      "slug": "taminah"
+    },
+    "code": {
+      "id": "LY0214060_taminah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.254",
+      "lon": "15.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060_wadi-al-azrak",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "وادي الازرق",
+      "en": "Wadi al Azrak",
+      "slug": "wadi-al-azrak"
+    },
+    "code": {
+      "id": "LY0214060_wadi-al-azrak",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214060",
+      "level": 3,
+      "name": {
+        "local": "مصراتة",
+        "en": "Misratah",
+        "slug": "misratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214060",
+        "level": 3,
+        "name": {
+          "local": "مصراتة",
+          "en": "Misratah",
+          "slug": "misratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.978",
+      "lon": "12.481"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,947 @@
+[
+  {
+    "id": "LY0212056_al-hatha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحاثة",
+      "en": "Al hatha",
+      "slug": "al-hatha"
+    },
+    "code": {
+      "id": "LY0212056_al-hatha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212056",
+      "level": 3,
+      "name": {
+        "local": "الزهراء",
+        "en": "Az Zahrah",
+        "slug": "az-zahrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212056",
+        "level": 3,
+        "name": {
+          "local": "الزهراء",
+          "en": "Az Zahrah",
+          "slug": "az-zahrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.382",
+      "lon": "12.493"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212056_al-hatha-al-janubiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحاثة الجنوبية",
+      "en": "Al hatha al janubiyah",
+      "slug": "al-hatha-al-janubiyah"
+    },
+    "code": {
+      "id": "LY0212056_al-hatha-al-janubiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212056",
+      "level": 3,
+      "name": {
+        "local": "الزهراء",
+        "en": "Az Zahrah",
+        "slug": "az-zahrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212056",
+        "level": 3,
+        "name": {
+          "local": "الزهراء",
+          "en": "Az Zahrah",
+          "slug": "az-zahrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.363",
+      "lon": "12.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212056_al-jalida",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجليدة",
+      "en": "Al jalida",
+      "slug": "al-jalida"
+    },
+    "code": {
+      "id": "LY0212056_al-jalida",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212056",
+      "level": 3,
+      "name": {
+        "local": "الزهراء",
+        "en": "Az Zahrah",
+        "slug": "az-zahrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212056",
+        "level": 3,
+        "name": {
+          "local": "الزهراء",
+          "en": "Az Zahrah",
+          "slug": "az-zahrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.351",
+      "lon": "12.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212056_al-zahra-al-gharbiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزهراء الغربية",
+      "en": "Al zahra al gharbiyah",
+      "slug": "al-zahra-al-gharbiyah"
+    },
+    "code": {
+      "id": "LY0212056_al-zahra-al-gharbiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212056",
+      "level": 3,
+      "name": {
+        "local": "الزهراء",
+        "en": "Az Zahrah",
+        "slug": "az-zahrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212056",
+        "level": 3,
+        "name": {
+          "local": "الزهراء",
+          "en": "Az Zahrah",
+          "slug": "az-zahrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.405",
+      "lon": "12.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212056_al-zahra-al-wosta",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزهراء الوسطى",
+      "en": "Al zahra al wosta",
+      "slug": "al-zahra-al-wosta"
+    },
+    "code": {
+      "id": "LY0212056_al-zahra-al-wosta",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212056",
+      "level": 3,
+      "name": {
+        "local": "الزهراء",
+        "en": "Az Zahrah",
+        "slug": "az-zahrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212056",
+        "level": 3,
+        "name": {
+          "local": "الزهراء",
+          "en": "Az Zahrah",
+          "slug": "az-zahrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.397",
+      "lon": "12.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212056_annasiriyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الناصرية",
+      "en": "Annasiriyah",
+      "slug": "annasiriyah"
+    },
+    "code": {
+      "id": "LY0212056_annasiriyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212056",
+      "level": 3,
+      "name": {
+        "local": "الزهراء",
+        "en": "Az Zahrah",
+        "slug": "az-zahrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212056",
+        "level": 3,
+        "name": {
+          "local": "الزهراء",
+          "en": "Az Zahrah",
+          "slug": "az-zahrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.633",
+      "lon": "12.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212056_annasiriyah-al-markaz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الناصرية المركز",
+      "en": "Annasiriyah al markaz",
+      "slug": "annasiriyah-al-markaz"
+    },
+    "code": {
+      "id": "LY0212056_annasiriyah-al-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212056",
+      "level": 3,
+      "name": {
+        "local": "الزهراء",
+        "en": "Az Zahrah",
+        "slug": "az-zahrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212056",
+        "level": 3,
+        "name": {
+          "local": "الزهراء",
+          "en": "Az Zahrah",
+          "slug": "az-zahrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.383",
+      "lon": "12.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212056_azaahra-algharbiya",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزهراء الجنوبية",
+      "en": "Azaahra algharbiya",
+      "slug": "azaahra-algharbiya"
+    },
+    "code": {
+      "id": "LY0212056_azaahra-algharbiya",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212056",
+      "level": 3,
+      "name": {
+        "local": "الزهراء",
+        "en": "Az Zahrah",
+        "slug": "az-zahrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212056",
+        "level": 3,
+        "name": {
+          "local": "الزهراء",
+          "en": "Az Zahrah",
+          "slug": "az-zahrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.394",
+      "lon": "12.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212056_azzahra",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزهراء",
+      "en": "Azzahra",
+      "slug": "azzahra"
+    },
+    "code": {
+      "id": "LY0212056_azzahra",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212056",
+      "level": 3,
+      "name": {
+        "local": "الزهراء",
+        "en": "Az Zahrah",
+        "slug": "az-zahrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212056",
+        "level": 3,
+        "name": {
+          "local": "الزهراء",
+          "en": "Az Zahrah",
+          "slug": "az-zahrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.674",
+      "lon": "12.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212056_azzahra-asharkiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزهراء الشرقية",
+      "en": "Azzahra asharkiyah",
+      "slug": "azzahra-asharkiyah"
+    },
+    "code": {
+      "id": "LY0212056_azzahra-asharkiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212056",
+      "level": 3,
+      "name": {
+        "local": "الزهراء",
+        "en": "Az Zahrah",
+        "slug": "az-zahrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212056",
+        "level": 3,
+        "name": {
+          "local": "الزهراء",
+          "en": "Az Zahrah",
+          "slug": "az-zahrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.424",
+      "lon": "12.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212056_azzayat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزيات",
+      "en": "Azzayat",
+      "slug": "azzayat"
+    },
+    "code": {
+      "id": "LY0212056_azzayat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212056",
+      "level": 3,
+      "name": {
+        "local": "الزهراء",
+        "en": "Az Zahrah",
+        "slug": "az-zahrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212056",
+        "level": 3,
+        "name": {
+          "local": "الزهراء",
+          "en": "Az Zahrah",
+          "slug": "az-zahrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.362",
+      "lon": "12.532"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212056_bir-abu-najim",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بئر ابو نجيم",
+      "en": "Bir Abu Najim",
+      "slug": "bir-abu-najim"
+    },
+    "code": {
+      "id": "LY0212056_bir-abu-najim",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212056",
+      "level": 3,
+      "name": {
+        "local": "الزهراء",
+        "en": "Az Zahrah",
+        "slug": "az-zahrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212056",
+        "level": 3,
+        "name": {
+          "local": "الزهراء",
+          "en": "Az Zahrah",
+          "slug": "az-zahrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.355",
+      "lon": "12.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212056_bir-al-haj",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بئر الحاج",
+      "en": "Bir al haj",
+      "slug": "bir-al-haj"
+    },
+    "code": {
+      "id": "LY0212056_bir-al-haj",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212056",
+      "level": 3,
+      "name": {
+        "local": "الزهراء",
+        "en": "Az Zahrah",
+        "slug": "az-zahrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212056",
+        "level": 3,
+        "name": {
+          "local": "الزهراء",
+          "en": "Az Zahrah",
+          "slug": "az-zahrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.355",
+      "lon": "12.504"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212056_bir-bin-salim",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بئر بن سالم",
+      "en": "Bir bin salim",
+      "slug": "bir-bin-salim"
+    },
+    "code": {
+      "id": "LY0212056_bir-bin-salim",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212056",
+      "level": 3,
+      "name": {
+        "local": "الزهراء",
+        "en": "Az Zahrah",
+        "slug": "az-zahrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212056",
+        "level": 3,
+        "name": {
+          "local": "الزهراء",
+          "en": "Az Zahrah",
+          "slug": "az-zahrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.365",
+      "lon": "12.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212056_jamal-abd-nasir",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جمال عبد الناصر",
+      "en": "Jamal Abd  Nasir",
+      "slug": "jamal-abd-nasir"
+    },
+    "code": {
+      "id": "LY0212056_jamal-abd-nasir",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212056",
+      "level": 3,
+      "name": {
+        "local": "الزهراء",
+        "en": "Az Zahrah",
+        "slug": "az-zahrah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212056",
+        "level": 3,
+        "name": {
+          "local": "الزهراء",
+          "en": "Az Zahrah",
+          "slug": "az-zahrah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.376",
+      "lon": "12.546"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

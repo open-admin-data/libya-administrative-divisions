@@ -1,0 +1,317 @@
+[
+  {
+    "id": "LY0212055_al-maamura",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المعمورة",
+      "en": "Al maamura",
+      "slug": "al-maamura"
+    },
+    "code": {
+      "id": "LY0212055_al-maamura",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212055",
+      "level": 3,
+      "name": {
+        "local": "الماية",
+        "en": "Al Mayah",
+        "slug": "al-mayah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212055",
+        "level": 3,
+        "name": {
+          "local": "الماية",
+          "en": "Al Mayah",
+          "slug": "al-mayah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.792",
+      "lon": "12.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212055_al-maya",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الماية",
+      "en": "Al maya",
+      "slug": "al-maya"
+    },
+    "code": {
+      "id": "LY0212055_al-maya",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212055",
+      "level": 3,
+      "name": {
+        "local": "الماية",
+        "en": "Al Mayah",
+        "slug": "al-mayah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212055",
+        "level": 3,
+        "name": {
+          "local": "الماية",
+          "en": "Al Mayah",
+          "slug": "al-mayah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.792",
+      "lon": "12.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212055_al-tina",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الطينة",
+      "en": "Al tina",
+      "slug": "al-tina"
+    },
+    "code": {
+      "id": "LY0212055_al-tina",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212055",
+      "level": 3,
+      "name": {
+        "local": "الماية",
+        "en": "Al Mayah",
+        "slug": "al-mayah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212055",
+        "level": 3,
+        "name": {
+          "local": "الماية",
+          "en": "Al Mayah",
+          "slug": "al-mayah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.759",
+      "lon": "12.898"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212055_al-twibiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الطويبية",
+      "en": "Al twibiyah",
+      "slug": "al-twibiyah"
+    },
+    "code": {
+      "id": "LY0212055_al-twibiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212055",
+      "level": 3,
+      "name": {
+        "local": "الماية",
+        "en": "Al Mayah",
+        "slug": "al-mayah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212055",
+        "level": 3,
+        "name": {
+          "local": "الماية",
+          "en": "Al Mayah",
+          "slug": "al-mayah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.78",
+      "lon": "12.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212055_karkuza",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قرقوزة",
+      "en": "Karkuza",
+      "slug": "karkuza"
+    },
+    "code": {
+      "id": "LY0212055_karkuza",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212055",
+      "level": 3,
+      "name": {
+        "local": "الماية",
+        "en": "Al Mayah",
+        "slug": "al-mayah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212055",
+        "level": 3,
+        "name": {
+          "local": "الماية",
+          "en": "Al Mayah",
+          "slug": "al-mayah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.792",
+      "lon": "12.885"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

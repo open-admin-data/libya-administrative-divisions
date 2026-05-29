@@ -1,0 +1,2837 @@
+[
+  {
+    "id": "LY0103011_agrbel",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اغربيل",
+      "en": "Agrbel",
+      "slug": "agrbel"
+    },
+    "code": {
+      "id": "LY0103011_agrbel",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.117",
+      "lon": "20.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_akharbish",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اخربيش",
+      "en": "Akharbish",
+      "slug": "akharbish"
+    },
+    "code": {
+      "id": "LY0103011_akharbish",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.914",
+      "lon": "20.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_al-foyehat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الفويهات",
+      "en": "Al Foyehat",
+      "slug": "al-foyehat"
+    },
+    "code": {
+      "id": "LY0103011_al-foyehat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.077",
+      "lon": "20.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_al-fuwayhat-al-gharbiya",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الفويهات الغربية",
+      "en": "al fuwayhat al gharbiya",
+      "slug": "al-fuwayhat-al-gharbiya"
+    },
+    "code": {
+      "id": "LY0103011_al-fuwayhat-al-gharbiya",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.117",
+      "lon": "20.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_al-guouarcha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القوا رشة",
+      "en": "Al Guouarcha",
+      "slug": "al-guouarcha"
+    },
+    "code": {
+      "id": "LY0103011_al-guouarcha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.019",
+      "lon": "20.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_al-hadaek",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحدائق",
+      "en": "AL Hadaek",
+      "slug": "al-hadaek"
+    },
+    "code": {
+      "id": "LY0103011_al-hadaek",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.09",
+      "lon": "20.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_al-jazeera",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجزيرة",
+      "en": "Al Jazeera",
+      "slug": "al-jazeera"
+    },
+    "code": {
+      "id": "LY0103011_al-jazeera",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.089",
+      "lon": "20.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_al-salmani-al-gharbi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السلماني الغربي",
+      "en": "al salmani al gharbi",
+      "slug": "al-salmani-al-gharbi"
+    },
+    "code": {
+      "id": "LY0103011_al-salmani-al-gharbi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.117",
+      "lon": "20.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_aladrawi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الدراوي",
+      "en": "Aladrawi",
+      "slug": "aladrawi"
+    },
+    "code": {
+      "id": "LY0103011_aladrawi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.117",
+      "lon": "20.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_alfkat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الفعكات",
+      "en": "Alfkat",
+      "slug": "alfkat"
+    },
+    "code": {
+      "id": "LY0103011_alfkat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.117",
+      "lon": "20.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_alkwyfiah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الكويفيا",
+      "en": "Alkwyfiah",
+      "slug": "alkwyfiah"
+    },
+    "code": {
+      "id": "LY0103011_alkwyfiah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.202",
+      "lon": "20.171"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_alnoakiah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "النواقية",
+      "en": "Alnoakiah",
+      "slug": "alnoakiah"
+    },
+    "code": {
+      "id": "LY0103011_alnoakiah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.93",
+      "lon": "20.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_baraka",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البركة",
+      "en": "Baraka",
+      "slug": "baraka"
+    },
+    "code": {
+      "id": "LY0103011_baraka",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.072",
+      "lon": "20.113"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_belkhir",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بالخير",
+      "en": "Belkhir",
+      "slug": "belkhir"
+    },
+    "code": {
+      "id": "LY0103011_belkhir",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.117",
+      "lon": "20.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_benghazi-al-jadida",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بنغازي الجديدة",
+      "en": "Benghazi Al Jadida",
+      "slug": "benghazi-al-jadida"
+    },
+    "code": {
+      "id": "LY0103011_benghazi-al-jadida",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.081",
+      "lon": "20.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_benina",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بنينة",
+      "en": "Benina",
+      "slug": "benina"
+    },
+    "code": {
+      "id": "LY0103011_benina",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.087",
+      "lon": "20.254"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_bin-isa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بن عيسى",
+      "en": "Bin Isa",
+      "slug": "bin-isa"
+    },
+    "code": {
+      "id": "LY0103011_bin-isa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.117",
+      "lon": "20.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_bu-atnai",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بو عطني",
+      "en": "Bu Atnai",
+      "slug": "bu-atnai"
+    },
+    "code": {
+      "id": "LY0103011_bu-atnai",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.103",
+      "lon": "20.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_bu-dzirah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بو دزيرة",
+      "en": "Bu Dzirah",
+      "slug": "bu-dzirah"
+    },
+    "code": {
+      "id": "LY0103011_bu-dzirah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.172",
+      "lon": "20.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_bu-fekhra",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بو فاخرة",
+      "en": "Bu Fekhra",
+      "slug": "bu-fekhra"
+    },
+    "code": {
+      "id": "LY0103011_bu-fekhra",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.117",
+      "lon": "20.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_chebbi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشابي",
+      "en": "Chebbi",
+      "slug": "chebbi"
+    },
+    "code": {
+      "id": "LY0103011_chebbi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.117",
+      "lon": "20.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_daoud-el-bahria",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "داود البحرية",
+      "en": "Daoud El bahria",
+      "slug": "daoud-el-bahria"
+    },
+    "code": {
+      "id": "LY0103011_daoud-el-bahria",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.117",
+      "lon": "20.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_daoud-gharbi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "داودالغربي",
+      "en": "Daoud Gharbi",
+      "slug": "daoud-gharbi"
+    },
+    "code": {
+      "id": "LY0103011_daoud-gharbi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.089",
+      "lon": "20.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_daoud-kebli",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "داود القبلي",
+      "en": "Daoud Kebli",
+      "slug": "daoud-kebli"
+    },
+    "code": {
+      "id": "LY0103011_daoud-kebli",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.117",
+      "lon": "20.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_dar-al-arabiyat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "دار العربيات",
+      "en": "Dar Al Arabiyat",
+      "slug": "dar-al-arabiyat"
+    },
+    "code": {
+      "id": "LY0103011_dar-al-arabiyat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.117",
+      "lon": "20.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_deriana",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "دريانة",
+      "en": "Deriana",
+      "slug": "deriana"
+    },
+    "code": {
+      "id": "LY0103011_deriana",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.347",
+      "lon": "20.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_el-mukhtar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المختار",
+      "en": "El mukhtar",
+      "slug": "el-mukhtar"
+    },
+    "code": {
+      "id": "LY0103011_el-mukhtar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.12",
+      "lon": "20.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_el-salmani",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السلماني",
+      "en": "El Salmani",
+      "slug": "el-salmani"
+    },
+    "code": {
+      "id": "LY0103011_el-salmani",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.126",
+      "lon": "20.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_erajma",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الرجمة",
+      "en": "Erajma",
+      "slug": "erajma"
+    },
+    "code": {
+      "id": "LY0103011_erajma",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.117",
+      "lon": "20.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_eterba",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "التربة",
+      "en": "Eterba",
+      "slug": "eterba"
+    },
+    "code": {
+      "id": "LY0103011_eterba",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.117",
+      "lon": "20.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_garyounes",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قاريونس",
+      "en": "Garyounes",
+      "slug": "garyounes"
+    },
+    "code": {
+      "id": "LY0103011_garyounes",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.047",
+      "lon": "20.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_khalid-bin-waleed",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "خالد بن وليد",
+      "en": "Khalid bin Waleed",
+      "slug": "khalid-bin-waleed"
+    },
+    "code": {
+      "id": "LY0103011_khalid-bin-waleed",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.095",
+      "lon": "20.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_louhichi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوحيشي",
+      "en": "Louhichi",
+      "slug": "louhichi"
+    },
+    "code": {
+      "id": "LY0103011_louhichi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.133",
+      "lon": "20.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_qnfodah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قنفودة",
+      "en": "Qnfodah",
+      "slug": "qnfodah"
+    },
+    "code": {
+      "id": "LY0103011_qnfodah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.029",
+      "lon": "20.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_quiche",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الكيش",
+      "en": "Quiche",
+      "slug": "quiche"
+    },
+    "code": {
+      "id": "LY0103011_quiche",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.117",
+      "lon": "20.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_ras-aobeidah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "راس اعبيدة",
+      "en": "Ras Aobeidah",
+      "slug": "ras-aobeidah"
+    },
+    "code": {
+      "id": "LY0103011_ras-aobeidah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.11",
+      "lon": "20.073"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_sabri-echarqui",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الصابري الشرقي",
+      "en": "Sabri Echarqui",
+      "slug": "sabri-echarqui"
+    },
+    "code": {
+      "id": "LY0103011_sabri-echarqui",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.142",
+      "lon": "20.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_sharif",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشريف",
+      "en": "Sharif",
+      "slug": "sharif"
+    },
+    "code": {
+      "id": "LY0103011_sharif",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.125",
+      "lon": "20.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_sidi-eswiker",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي أسويكر",
+      "en": "Sidi Eswiker",
+      "slug": "sidi-eswiker"
+    },
+    "code": {
+      "id": "LY0103011_sidi-eswiker",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.117",
+      "lon": "20.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_sidi-hussein",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي حسين",
+      "en": "Sidi Hussein",
+      "slug": "sidi-hussein"
+    },
+    "code": {
+      "id": "LY0103011_sidi-hussein",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.11",
+      "lon": "20.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_sidi-khalifa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي خليفة",
+      "en": "Sidi Khalifa",
+      "slug": "sidi-khalifa"
+    },
+    "code": {
+      "id": "LY0103011_sidi-khalifa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.26",
+      "lon": "20.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_sidi-salem",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي سالم",
+      "en": "Sidi Salem",
+      "slug": "sidi-salem"
+    },
+    "code": {
+      "id": "LY0103011_sidi-salem",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.117",
+      "lon": "20.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_thawra-echaabia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الثورة الشعبية",
+      "en": "Thawra Echaabia",
+      "slug": "thawra-echaabia"
+    },
+    "code": {
+      "id": "LY0103011_thawra-echaabia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.117",
+      "lon": "20.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_tikah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تيكة",
+      "en": "Tikah",
+      "slug": "tikah"
+    },
+    "code": {
+      "id": "LY0103011_tikah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.931",
+      "lon": "20.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103011_western-el-gharbi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الصابري الغربي",
+      "en": "Western El gharbi",
+      "slug": "western-el-gharbi"
+    },
+    "code": {
+      "id": "LY0103011_western-el-gharbi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103011",
+      "level": 3,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103011",
+        "level": 3,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.137",
+      "lon": "20.079"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

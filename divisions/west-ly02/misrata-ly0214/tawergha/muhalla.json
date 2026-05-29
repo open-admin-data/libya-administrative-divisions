@@ -1,0 +1,65 @@
+[
+  {
+    "id": "LY0214061_tawergha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تاورغاء",
+      "en": "Tawergha",
+      "slug": "tawergha"
+    },
+    "code": {
+      "id": "LY0214061_tawergha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214061",
+      "level": 3,
+      "name": {
+        "local": "تاورغاء",
+        "en": "Tawergha",
+        "slug": "tawergha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      },
+      {
+        "id": "LY0214061",
+        "level": 3,
+        "name": {
+          "local": "تاورغاء",
+          "en": "Tawergha",
+          "slug": "tawergha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.971",
+      "lon": "15.053"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,821 @@
+[
+  {
+    "id": "LY0210039_al-aalus",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العلوص",
+      "en": "Al aalus",
+      "slug": "al-aalus"
+    },
+    "code": {
+      "id": "LY0210039_al-aalus",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210039",
+      "level": 3,
+      "name": {
+        "local": "قصر الأخيار",
+        "en": "Qasr Al Akhyar",
+        "slug": "qasr-al-akhyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210039",
+        "level": 3,
+        "name": {
+          "local": "قصر الأخيار",
+          "en": "Qasr Al Akhyar",
+          "slug": "qasr-al-akhyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.707",
+      "lon": "13.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210039_al-akhyar-al-gharbiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الاخيار الغربية",
+      "en": "Al akhyar al gharbiyah",
+      "slug": "al-akhyar-al-gharbiyah"
+    },
+    "code": {
+      "id": "LY0210039_al-akhyar-al-gharbiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210039",
+      "level": 3,
+      "name": {
+        "local": "قصر الأخيار",
+        "en": "Qasr Al Akhyar",
+        "slug": "qasr-al-akhyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210039",
+        "level": 3,
+        "name": {
+          "local": "قصر الأخيار",
+          "en": "Qasr Al Akhyar",
+          "slug": "qasr-al-akhyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.697",
+      "lon": "13.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210039_al-khadraa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الخضراء",
+      "en": "Al khadraa",
+      "slug": "al-khadraa"
+    },
+    "code": {
+      "id": "LY0210039_al-khadraa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210039",
+      "level": 3,
+      "name": {
+        "local": "قصر الأخيار",
+        "en": "Qasr Al Akhyar",
+        "slug": "qasr-al-akhyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210039",
+        "level": 3,
+        "name": {
+          "local": "قصر الأخيار",
+          "en": "Qasr Al Akhyar",
+          "slug": "qasr-al-akhyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.444",
+      "lon": "13.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210039_aljabal",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجبل",
+      "en": "Aljabal",
+      "slug": "aljabal"
+    },
+    "code": {
+      "id": "LY0210039_aljabal",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210039",
+      "level": 3,
+      "name": {
+        "local": "قصر الأخيار",
+        "en": "Qasr Al Akhyar",
+        "slug": "qasr-al-akhyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210039",
+        "level": 3,
+        "name": {
+          "local": "قصر الأخيار",
+          "en": "Qasr Al Akhyar",
+          "slug": "qasr-al-akhyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.697",
+      "lon": "13.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210039_aljazira",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجزيرة",
+      "en": "Aljazira",
+      "slug": "aljazira"
+    },
+    "code": {
+      "id": "LY0210039_aljazira",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210039",
+      "level": 3,
+      "name": {
+        "local": "قصر الأخيار",
+        "en": "Qasr Al Akhyar",
+        "slug": "qasr-al-akhyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210039",
+        "level": 3,
+        "name": {
+          "local": "قصر الأخيار",
+          "en": "Qasr Al Akhyar",
+          "slug": "qasr-al-akhyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.697",
+      "lon": "13.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210039_alshat-algharbiya",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشط الغربية",
+      "en": "Alshat Algharbiya",
+      "slug": "alshat-algharbiya"
+    },
+    "code": {
+      "id": "LY0210039_alshat-algharbiya",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210039",
+      "level": 3,
+      "name": {
+        "local": "قصر الأخيار",
+        "en": "Qasr Al Akhyar",
+        "slug": "qasr-al-akhyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210039",
+        "level": 3,
+        "name": {
+          "local": "قصر الأخيار",
+          "en": "Qasr Al Akhyar",
+          "slug": "qasr-al-akhyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.697",
+      "lon": "13.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210039_alshat-alsharqiya",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشط الشرقية",
+      "en": "Alshat Alsharqiya",
+      "slug": "alshat-alsharqiya"
+    },
+    "code": {
+      "id": "LY0210039_alshat-alsharqiya",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210039",
+      "level": 3,
+      "name": {
+        "local": "قصر الأخيار",
+        "en": "Qasr Al Akhyar",
+        "slug": "qasr-al-akhyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210039",
+        "level": 3,
+        "name": {
+          "local": "قصر الأخيار",
+          "en": "Qasr Al Akhyar",
+          "slug": "qasr-al-akhyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.697",
+      "lon": "13.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210039_althamanin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الثمانين",
+      "en": "Althamanin",
+      "slug": "althamanin"
+    },
+    "code": {
+      "id": "LY0210039_althamanin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210039",
+      "level": 3,
+      "name": {
+        "local": "قصر الأخيار",
+        "en": "Qasr Al Akhyar",
+        "slug": "qasr-al-akhyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210039",
+        "level": 3,
+        "name": {
+          "local": "قصر الأخيار",
+          "en": "Qasr Al Akhyar",
+          "slug": "qasr-al-akhyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.73",
+      "lon": "13.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210039_ashatt",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشط",
+      "en": "Ashatt",
+      "slug": "ashatt"
+    },
+    "code": {
+      "id": "LY0210039_ashatt",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210039",
+      "level": 3,
+      "name": {
+        "local": "قصر الأخيار",
+        "en": "Qasr Al Akhyar",
+        "slug": "qasr-al-akhyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210039",
+        "level": 3,
+        "name": {
+          "local": "قصر الأخيار",
+          "en": "Qasr Al Akhyar",
+          "slug": "qasr-al-akhyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.758",
+      "lon": "13.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210039_kassr-al-akhyar-al-janubiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قصر الاخيار الجنوبية",
+      "en": "Kassr al akhyar al janubiyah",
+      "slug": "kassr-al-akhyar-al-janubiyah"
+    },
+    "code": {
+      "id": "LY0210039_kassr-al-akhyar-al-janubiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210039",
+      "level": 3,
+      "name": {
+        "local": "قصر الأخيار",
+        "en": "Qasr Al Akhyar",
+        "slug": "qasr-al-akhyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210039",
+        "level": 3,
+        "name": {
+          "local": "قصر الأخيار",
+          "en": "Qasr Al Akhyar",
+          "slug": "qasr-al-akhyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.697",
+      "lon": "13.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210039_kassr-al-akhyar-al-markaz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قصر الاخيار المركز",
+      "en": "Kassr al akhyar al markaz",
+      "slug": "kassr-al-akhyar-al-markaz"
+    },
+    "code": {
+      "id": "LY0210039_kassr-al-akhyar-al-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210039",
+      "level": 3,
+      "name": {
+        "local": "قصر الأخيار",
+        "en": "Qasr Al Akhyar",
+        "slug": "qasr-al-akhyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210039",
+        "level": 3,
+        "name": {
+          "local": "قصر الأخيار",
+          "en": "Qasr Al Akhyar",
+          "slug": "qasr-al-akhyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.729",
+      "lon": "13.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210039_kmatah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قماطة",
+      "en": "Kmatah",
+      "slug": "kmatah"
+    },
+    "code": {
+      "id": "LY0210039_kmatah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210039",
+      "level": 3,
+      "name": {
+        "local": "قصر الأخيار",
+        "en": "Qasr Al Akhyar",
+        "slug": "qasr-al-akhyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210039",
+        "level": 3,
+        "name": {
+          "local": "قصر الأخيار",
+          "en": "Qasr Al Akhyar",
+          "slug": "qasr-al-akhyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.694",
+      "lon": "14.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210039_sidi-amir",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي عمير",
+      "en": "Sidi amir",
+      "slug": "sidi-amir"
+    },
+    "code": {
+      "id": "LY0210039_sidi-amir",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210039",
+      "level": 3,
+      "name": {
+        "local": "قصر الأخيار",
+        "en": "Qasr Al Akhyar",
+        "slug": "qasr-al-akhyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210039",
+        "level": 3,
+        "name": {
+          "local": "قصر الأخيار",
+          "en": "Qasr Al Akhyar",
+          "slug": "qasr-al-akhyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.697",
+      "lon": "13.846"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "LY0319101_el-zighen",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزيغن",
+      "en": "El-zighen",
+      "slug": "el-zighen"
+    },
+    "code": {
+      "id": "LY0319101_el-zighen",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319101",
+      "level": 3,
+      "name": {
+        "local": "البوانيس",
+        "en": "Al Bwanees",
+        "slug": "al-bwanees"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319101",
+        "level": 3,
+        "name": {
+          "local": "البوانيس",
+          "en": "Al Bwanees",
+          "slug": "al-bwanees"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.369",
+      "lon": "14.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319101_samnou",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سمنو",
+      "en": "Samnou",
+      "slug": "samnou"
+    },
+    "code": {
+      "id": "LY0319101_samnou",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319101",
+      "level": 3,
+      "name": {
+        "local": "البوانيس",
+        "en": "Al Bwanees",
+        "slug": "al-bwanees"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319101",
+        "level": 3,
+        "name": {
+          "local": "البوانيس",
+          "en": "Al Bwanees",
+          "slug": "al-bwanees"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.246",
+      "lon": "14.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319101_tamnhnt",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تمنهنت",
+      "en": "Tamnhnt",
+      "slug": "tamnhnt"
+    },
+    "code": {
+      "id": "LY0319101_tamnhnt",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319101",
+      "level": 3,
+      "name": {
+        "local": "البوانيس",
+        "en": "Al Bwanees",
+        "slug": "al-bwanees"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319101",
+        "level": 3,
+        "name": {
+          "local": "البوانيس",
+          "en": "Al Bwanees",
+          "slug": "al-bwanees"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.201",
+      "lon": "14.623"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

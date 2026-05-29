@@ -1,0 +1,569 @@
+[
+  {
+    "id": "LY0208026_abu-seada",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابوسعدة",
+      "en": "Abu Seada",
+      "slug": "abu-seada"
+    },
+    "code": {
+      "id": "LY0208026_abu-seada",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208026",
+      "level": 3,
+      "name": {
+        "local": "خليج السدرة",
+        "en": "As Sidr",
+        "slug": "as-sidr"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208026",
+        "level": 3,
+        "name": {
+          "local": "خليج السدرة",
+          "en": "As Sidr",
+          "slug": "as-sidr"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.632",
+      "lon": "18.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208026_ben-jawad",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بن جواد",
+      "en": "Ben Jawad",
+      "slug": "ben-jawad"
+    },
+    "code": {
+      "id": "LY0208026_ben-jawad",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208026",
+      "level": 3,
+      "name": {
+        "local": "خليج السدرة",
+        "en": "As Sidr",
+        "slug": "as-sidr"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208026",
+        "level": 3,
+        "name": {
+          "local": "خليج السدرة",
+          "en": "As Sidr",
+          "slug": "as-sidr"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.803",
+      "lon": "18.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208026_el-jorm",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجرم",
+      "en": "El Jorm",
+      "slug": "el-jorm"
+    },
+    "code": {
+      "id": "LY0208026_el-jorm",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208026",
+      "level": 3,
+      "name": {
+        "local": "خليج السدرة",
+        "en": "As Sidr",
+        "slug": "as-sidr"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208026",
+        "level": 3,
+        "name": {
+          "local": "خليج السدرة",
+          "en": "As Sidr",
+          "slug": "as-sidr"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.632",
+      "lon": "18.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208026_el-ouest",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوسـط",
+      "en": "El ouest",
+      "slug": "el-ouest"
+    },
+    "code": {
+      "id": "LY0208026_el-ouest",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208026",
+      "level": 3,
+      "name": {
+        "local": "خليج السدرة",
+        "en": "As Sidr",
+        "slug": "as-sidr"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208026",
+        "level": 3,
+        "name": {
+          "local": "خليج السدرة",
+          "en": "As Sidr",
+          "slug": "as-sidr"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.967",
+      "lon": "17.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208026_nofaliya",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "النــــوفليـة",
+      "en": "Nofaliya",
+      "slug": "nofaliya"
+    },
+    "code": {
+      "id": "LY0208026_nofaliya",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208026",
+      "level": 3,
+      "name": {
+        "local": "خليج السدرة",
+        "en": "As Sidr",
+        "slug": "as-sidr"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208026",
+        "level": 3,
+        "name": {
+          "local": "خليج السدرة",
+          "en": "As Sidr",
+          "slug": "as-sidr"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.779",
+      "lon": "17.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208026_ouedi-el-ahmar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوادي الاحمر",
+      "en": "Ouedi El Ahmar",
+      "slug": "ouedi-el-ahmar"
+    },
+    "code": {
+      "id": "LY0208026_ouedi-el-ahmar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208026",
+      "level": 3,
+      "name": {
+        "local": "خليج السدرة",
+        "en": "As Sidr",
+        "slug": "as-sidr"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208026",
+        "level": 3,
+        "name": {
+          "local": "خليج السدرة",
+          "en": "As Sidr",
+          "slug": "as-sidr"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.012",
+      "lon": "17.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208026_ras-lanuf",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "راس لانوف",
+      "en": "Ras Lanuf",
+      "slug": "ras-lanuf"
+    },
+    "code": {
+      "id": "LY0208026_ras-lanuf",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208026",
+      "level": 3,
+      "name": {
+        "local": "خليج السدرة",
+        "en": "As Sidr",
+        "slug": "as-sidr"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208026",
+        "level": 3,
+        "name": {
+          "local": "خليج السدرة",
+          "en": "As Sidr",
+          "slug": "as-sidr"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.584",
+      "lon": "18.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208026_sidra",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السدرة",
+      "en": "Sidra",
+      "slug": "sidra"
+    },
+    "code": {
+      "id": "LY0208026_sidra",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208026",
+      "level": 3,
+      "name": {
+        "local": "خليج السدرة",
+        "en": "As Sidr",
+        "slug": "as-sidr"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208026",
+        "level": 3,
+        "name": {
+          "local": "خليج السدرة",
+          "en": "As Sidr",
+          "slug": "as-sidr"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.632",
+      "lon": "18.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208026_um-kendil",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ام القنديـل",
+      "en": "Um Kendil",
+      "slug": "um-kendil"
+    },
+    "code": {
+      "id": "LY0208026_um-kendil",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208026",
+      "level": 3,
+      "name": {
+        "local": "خليج السدرة",
+        "en": "As Sidr",
+        "slug": "as-sidr"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208026",
+        "level": 3,
+        "name": {
+          "local": "خليج السدرة",
+          "en": "As Sidr",
+          "slug": "as-sidr"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.878",
+      "lon": "17.791"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

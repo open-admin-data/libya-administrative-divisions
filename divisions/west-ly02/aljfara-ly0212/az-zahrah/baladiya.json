@@ -1,0 +1,56 @@
+{
+  "id": "LY0212056",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "الزهراء",
+    "en": "Az Zahrah",
+    "slug": "az-zahrah"
+  },
+  "code": {
+    "id": "LY0212056",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0212",
+    "level": 2,
+    "name": {
+      "local": "الجفارة",
+      "en": "Aljfara",
+      "slug": "aljfara-ly0212"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    {
+      "id": "LY0212",
+      "level": 2,
+      "name": {
+        "local": "الجفارة",
+        "en": "Aljfara",
+        "slug": "aljfara-ly0212"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "32.678",
+    "lon": "12.872"
+  },
+  "metadata": {},
+  "source": {}
+}

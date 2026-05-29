@@ -1,0 +1,48 @@
+{
+  "id": "LY0105",
+  "level": 2,
+  "level_name": {
+    "local": "شعبية",
+    "en": "District"
+  },
+  "name": {
+    "local": "اجدابيا",
+    "en": "Ejdabia",
+    "slug": "ejdabia-ly0105"
+  },
+  "code": {
+    "id": "LY0105",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY01",
+    "level": 1,
+    "name": {
+      "local": "الشرق",
+      "en": "East",
+      "slug": "east-ly01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    }
+  ],
+  "children_count": {
+    "baladiya": 5,
+    "muhalla": 28
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "29.02",
+    "lon": "20.784"
+  },
+  "metadata": {},
+  "source": {}
+}

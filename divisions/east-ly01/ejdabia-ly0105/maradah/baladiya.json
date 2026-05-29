@@ -1,0 +1,56 @@
+{
+  "id": "LY0105021",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "مرادة",
+    "en": "Maradah",
+    "slug": "maradah"
+  },
+  "code": {
+    "id": "LY0105021",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0105",
+    "level": 2,
+    "name": {
+      "local": "اجدابيا",
+      "en": "Ejdabia",
+      "slug": "ejdabia-ly0105"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    {
+      "id": "LY0105",
+      "level": 2,
+      "name": {
+        "local": "اجدابيا",
+        "en": "Ejdabia",
+        "slug": "ejdabia-ly0105"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "29.221",
+    "lon": "19.204"
+  },
+  "metadata": {},
+  "source": {}
+}

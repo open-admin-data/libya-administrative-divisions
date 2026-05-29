@@ -1,0 +1,48 @@
+{
+  "id": "LY0208",
+  "level": 2,
+  "level_name": {
+    "local": "شعبية",
+    "en": "District"
+  },
+  "name": {
+    "local": "سرت",
+    "en": "Sirt",
+    "slug": "sirt-ly0208"
+  },
+  "code": {
+    "id": "LY0208",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY02",
+    "level": 1,
+    "name": {
+      "local": "الغرب",
+      "en": "West",
+      "slug": "west-ly02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    }
+  ],
+  "children_count": {
+    "baladiya": 3,
+    "muhalla": 23
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "29.943",
+    "lon": "16.714"
+  },
+  "metadata": {},
+  "source": {}
+}

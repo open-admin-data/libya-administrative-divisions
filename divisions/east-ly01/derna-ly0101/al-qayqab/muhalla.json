@@ -1,0 +1,254 @@
+[
+  {
+    "id": "LY0101004_boudraa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بو ذراع",
+      "en": "Boudraa",
+      "slug": "boudraa"
+    },
+    "code": {
+      "id": "LY0101004_boudraa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101004",
+      "level": 3,
+      "name": {
+        "local": "القيقب",
+        "en": "Al Qayqab",
+        "slug": "al-qayqab"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101004",
+        "level": 3,
+        "name": {
+          "local": "القيقب",
+          "en": "Al Qayqab",
+          "slug": "al-qayqab"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.725",
+      "lon": "22.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101004_el-kikeb-chamali",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القيقب الشمالي",
+      "en": "El Kikeb Chamali",
+      "slug": "el-kikeb-chamali"
+    },
+    "code": {
+      "id": "LY0101004_el-kikeb-chamali",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101004",
+      "level": 3,
+      "name": {
+        "local": "القيقب",
+        "en": "Al Qayqab",
+        "slug": "al-qayqab"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101004",
+        "level": 3,
+        "name": {
+          "local": "القيقب",
+          "en": "Al Qayqab",
+          "slug": "al-qayqab"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.725",
+      "lon": "22.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101004_el-kikeb-el-janoubi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القيقب الجنوبي",
+      "en": "EL Kikeb El Janoubi",
+      "slug": "el-kikeb-el-janoubi"
+    },
+    "code": {
+      "id": "LY0101004_el-kikeb-el-janoubi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101004",
+      "level": 3,
+      "name": {
+        "local": "القيقب",
+        "en": "Al Qayqab",
+        "slug": "al-qayqab"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101004",
+        "level": 3,
+        "name": {
+          "local": "القيقب",
+          "en": "Al Qayqab",
+          "slug": "al-qayqab"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.633",
+      "lon": "22.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101004_khawlan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "خولان",
+      "en": "Khawlan",
+      "slug": "khawlan"
+    },
+    "code": {
+      "id": "LY0101004_khawlan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101004",
+      "level": 3,
+      "name": {
+        "local": "القيقب",
+        "en": "Al Qayqab",
+        "slug": "al-qayqab"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101004",
+        "level": 3,
+        "name": {
+          "local": "القيقب",
+          "en": "Al Qayqab",
+          "slug": "al-qayqab"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.753",
+      "lon": "22.264"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "LY0209029_aafogas",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "افوغاس",
+      "en": "Aafogas",
+      "slug": "aafogas"
+    },
+    "code": {
+      "id": "LY0209029_aafogas",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209029",
+      "level": 3,
+      "name": {
+        "local": "غدامس",
+        "en": "Gadamis",
+        "slug": "gadamis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209029",
+        "level": 3,
+        "name": {
+          "local": "غدامس",
+          "en": "Gadamis",
+          "slug": "gadamis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.126",
+      "lon": "9.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209029_waleed",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "وليد",
+      "en": "Waleed",
+      "slug": "waleed"
+    },
+    "code": {
+      "id": "LY0209029_waleed",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209029",
+      "level": 3,
+      "name": {
+        "local": "غدامس",
+        "en": "Gadamis",
+        "slug": "gadamis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209029",
+        "level": 3,
+        "name": {
+          "local": "غدامس",
+          "en": "Gadamis",
+          "slug": "gadamis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.126",
+      "lon": "9.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209029_wasit",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "وازيت",
+      "en": "wasit",
+      "slug": "wasit"
+    },
+    "code": {
+      "id": "LY0209029_wasit",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209029",
+      "level": 3,
+      "name": {
+        "local": "غدامس",
+        "en": "Gadamis",
+        "slug": "gadamis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209029",
+        "level": 3,
+        "name": {
+          "local": "غدامس",
+          "en": "Gadamis",
+          "slug": "gadamis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.126",
+      "lon": "9.49"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

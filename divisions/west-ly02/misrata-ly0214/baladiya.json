@@ -1,0 +1,226 @@
+[
+  {
+    "id": "LY0214063",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "بني وليد",
+      "en": "Bani Waled",
+      "slug": "bani-waled"
+    },
+    "code": {
+      "id": "LY0214063",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214",
+      "level": 2,
+      "name": {
+        "local": "مصراته",
+        "en": "Misrata",
+        "slug": "misrata-ly0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.757",
+      "lon": "13.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214060",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "مصراتة",
+      "en": "Misratah",
+      "slug": "misratah"
+    },
+    "code": {
+      "id": "LY0214060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214",
+      "level": 2,
+      "name": {
+        "local": "مصراته",
+        "en": "Misrata",
+        "slug": "misrata-ly0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 24
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.978",
+      "lon": "12.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214061",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "تاورغاء",
+      "en": "Tawergha",
+      "slug": "tawergha"
+    },
+    "code": {
+      "id": "LY0214061",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214",
+      "level": 2,
+      "name": {
+        "local": "مصراته",
+        "en": "Misrata",
+        "slug": "misrata-ly0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.02",
+      "lon": "15.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214062",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "زليتن",
+      "en": "Zliten",
+      "slug": "zliten"
+    },
+    "code": {
+      "id": "LY0214062",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0214",
+      "level": 2,
+      "name": {
+        "local": "مصراته",
+        "en": "Misrata",
+        "slug": "misrata-ly0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0214",
+        "level": 2,
+        "name": {
+          "local": "مصراته",
+          "en": "Misrata",
+          "slug": "misrata-ly0214"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 23
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.468",
+      "lon": "14.566"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

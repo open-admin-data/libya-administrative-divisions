@@ -1,0 +1,56 @@
+{
+  "id": "LY0212051",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "السبيعة",
+    "en": "Espiaa",
+    "slug": "espiaa"
+  },
+  "code": {
+    "id": "LY0212051",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0212",
+    "level": 2,
+    "name": {
+      "local": "الجفارة",
+      "en": "Aljfara",
+      "slug": "aljfara-ly0212"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    {
+      "id": "LY0212",
+      "level": 2,
+      "name": {
+        "local": "الجفارة",
+        "en": "Aljfara",
+        "slug": "aljfara-ly0212"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "32.537",
+    "lon": "13.177"
+  },
+  "metadata": {},
+  "source": {}
+}

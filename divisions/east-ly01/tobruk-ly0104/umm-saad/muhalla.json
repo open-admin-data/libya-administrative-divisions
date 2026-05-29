@@ -1,0 +1,317 @@
+[
+  {
+    "id": "LY0104013_elbordi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البردي",
+      "en": "Elbordi",
+      "slug": "elbordi"
+    },
+    "code": {
+      "id": "LY0104013_elbordi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104013",
+      "level": 3,
+      "name": {
+        "local": "امساعد",
+        "en": "Umm Saad",
+        "slug": "umm-saad"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104013",
+        "level": 3,
+        "name": {
+          "local": "امساعد",
+          "en": "Umm Saad",
+          "slug": "umm-saad"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.767",
+      "lon": "25.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104013_khchibat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الخشيبات",
+      "en": "Khchibat",
+      "slug": "khchibat"
+    },
+    "code": {
+      "id": "LY0104013_khchibat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104013",
+      "level": 3,
+      "name": {
+        "local": "امساعد",
+        "en": "Umm Saad",
+        "slug": "umm-saad"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104013",
+        "level": 3,
+        "name": {
+          "local": "امساعد",
+          "en": "Umm Saad",
+          "slug": "umm-saad"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.373",
+      "lon": "24.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104013_shames",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شماس",
+      "en": "Shames",
+      "slug": "shames"
+    },
+    "code": {
+      "id": "LY0104013_shames",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104013",
+      "level": 3,
+      "name": {
+        "local": "امساعد",
+        "en": "Umm Saad",
+        "slug": "umm-saad"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104013",
+        "level": 3,
+        "name": {
+          "local": "امساعد",
+          "en": "Umm Saad",
+          "slug": "umm-saad"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.432",
+      "lon": "25.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104013_umm-saad",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "امساعد",
+      "en": "Umm Saad",
+      "slug": "umm-saad"
+    },
+    "code": {
+      "id": "LY0104013_umm-saad",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104013",
+      "level": 3,
+      "name": {
+        "local": "امساعد",
+        "en": "Umm Saad",
+        "slug": "umm-saad"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104013",
+        "level": 3,
+        "name": {
+          "local": "امساعد",
+          "en": "Umm Saad",
+          "slug": "umm-saad"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.975",
+      "lon": "24.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104013_umm-saad-elmdina",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "امساعد المدينة",
+      "en": "Umm Saad Elmdina",
+      "slug": "umm-saad-elmdina"
+    },
+    "code": {
+      "id": "LY0104013_umm-saad-elmdina",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104013",
+      "level": 3,
+      "name": {
+        "local": "امساعد",
+        "en": "Umm Saad",
+        "slug": "umm-saad"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104013",
+        "level": 3,
+        "name": {
+          "local": "امساعد",
+          "en": "Umm Saad",
+          "slug": "umm-saad"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.614",
+      "lon": "25.049"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

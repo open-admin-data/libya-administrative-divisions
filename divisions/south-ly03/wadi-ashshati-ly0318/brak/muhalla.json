@@ -1,0 +1,695 @@
+[
+  {
+    "id": "LY0318087_agar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اقار",
+      "en": "Agar",
+      "slug": "agar"
+    },
+    "code": {
+      "id": "LY0318087_agar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318087",
+      "level": 3,
+      "name": {
+        "local": "براك الشاطئ",
+        "en": "Brak",
+        "slug": "brak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318087",
+        "level": 3,
+        "name": {
+          "local": "براك الشاطئ",
+          "en": "Brak",
+          "slug": "brak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.539",
+      "lon": "14.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318087_al-zawiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزوية",
+      "en": "Al Zawiyah",
+      "slug": "al-zawiyah"
+    },
+    "code": {
+      "id": "LY0318087_al-zawiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318087",
+      "level": 3,
+      "name": {
+        "local": "براك الشاطئ",
+        "en": "Brak",
+        "slug": "brak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318087",
+        "level": 3,
+        "name": {
+          "local": "براك الشاطئ",
+          "en": "Brak",
+          "slug": "brak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.579",
+      "lon": "14.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318087_ashkdah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اشكدة",
+      "en": "Ashkdah",
+      "slug": "ashkdah"
+    },
+    "code": {
+      "id": "LY0318087_ashkdah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318087",
+      "level": 3,
+      "name": {
+        "local": "براك الشاطئ",
+        "en": "Brak",
+        "slug": "brak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318087",
+        "level": 3,
+        "name": {
+          "local": "براك الشاطئ",
+          "en": "Brak",
+          "slug": "brak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.56",
+      "lon": "14.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318087_azzawiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزاوية",
+      "en": "azzawiyah",
+      "slug": "azzawiyah"
+    },
+    "code": {
+      "id": "LY0318087_azzawiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318087",
+      "level": 3,
+      "name": {
+        "local": "براك الشاطئ",
+        "en": "Brak",
+        "slug": "brak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318087",
+        "level": 3,
+        "name": {
+          "local": "براك الشاطئ",
+          "en": "Brak",
+          "slug": "brak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.552",
+      "lon": "14.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318087_barak",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "براك",
+      "en": "Barak",
+      "slug": "barak"
+    },
+    "code": {
+      "id": "LY0318087_barak",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318087",
+      "level": 3,
+      "name": {
+        "local": "براك الشاطئ",
+        "en": "Brak",
+        "slug": "brak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318087",
+        "level": 3,
+        "name": {
+          "local": "براك الشاطئ",
+          "en": "Brak",
+          "slug": "brak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.937",
+      "lon": "14.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318087_el-afia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العافية",
+      "en": "El Afia",
+      "slug": "el-afia"
+    },
+    "code": {
+      "id": "LY0318087_el-afia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318087",
+      "level": 3,
+      "name": {
+        "local": "براك الشاطئ",
+        "en": "Brak",
+        "slug": "brak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318087",
+        "level": 3,
+        "name": {
+          "local": "براك الشاطئ",
+          "en": "Brak",
+          "slug": "brak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.537",
+      "lon": "14.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318087_el-mousli",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المصلي",
+      "en": "El Mousli",
+      "slug": "el-mousli"
+    },
+    "code": {
+      "id": "LY0318087_el-mousli",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318087",
+      "level": 3,
+      "name": {
+        "local": "براك الشاطئ",
+        "en": "Brak",
+        "slug": "brak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318087",
+        "level": 3,
+        "name": {
+          "local": "براك الشاطئ",
+          "en": "Brak",
+          "slug": "brak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.552",
+      "lon": "14.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318087_el-quasr",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القصر",
+      "en": "El Quasr",
+      "slug": "el-quasr"
+    },
+    "code": {
+      "id": "LY0318087_el-quasr",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318087",
+      "level": 3,
+      "name": {
+        "local": "براك الشاطئ",
+        "en": "Brak",
+        "slug": "brak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318087",
+        "level": 3,
+        "name": {
+          "local": "براك الشاطئ",
+          "en": "Brak",
+          "slug": "brak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.552",
+      "lon": "14.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318087_qira",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قيرة",
+      "en": "Qira",
+      "slug": "qira"
+    },
+    "code": {
+      "id": "LY0318087_qira",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318087",
+      "level": 3,
+      "name": {
+        "local": "براك الشاطئ",
+        "en": "Brak",
+        "slug": "brak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318087",
+        "level": 3,
+        "name": {
+          "local": "براك الشاطئ",
+          "en": "Brak",
+          "slug": "brak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.583",
+      "lon": "14.347"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318087_zaloiz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "زلواز",
+      "en": "Zaloiz",
+      "slug": "zaloiz"
+    },
+    "code": {
+      "id": "LY0318087_zaloiz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318087",
+      "level": 3,
+      "name": {
+        "local": "براك الشاطئ",
+        "en": "Brak",
+        "slug": "brak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318087",
+        "level": 3,
+        "name": {
+          "local": "براك الشاطئ",
+          "en": "Brak",
+          "slug": "brak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.572",
+      "lon": "14.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318087_",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزاوية",
+      "en": "الزاوية",
+      "slug": ""
+    },
+    "code": {
+      "id": "LY0318087_",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0318087",
+      "level": 3,
+      "name": {
+        "local": "براك الشاطئ",
+        "en": "Brak",
+        "slug": "brak"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0318",
+        "level": 2,
+        "name": {
+          "local": "وادى الشاطئ",
+          "en": "Wadi Ashshati",
+          "slug": "wadi-ashshati-ly0318"
+        }
+      },
+      {
+        "id": "LY0318087",
+        "level": 3,
+        "name": {
+          "local": "براك الشاطئ",
+          "en": "Brak",
+          "slug": "brak"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.574",
+      "lon": "14.227"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

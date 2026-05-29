@@ -1,0 +1,821 @@
+[
+  {
+    "id": "LY0215066_abu-kammash",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابوكماش",
+      "en": "Abu kammash",
+      "slug": "abu-kammash"
+    },
+    "code": {
+      "id": "LY0215066_abu-kammash",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215066",
+      "level": 3,
+      "name": {
+        "local": "زوارة",
+        "en": "Zuwara",
+        "slug": "zuwara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215066",
+        "level": 3,
+        "name": {
+          "local": "زوارة",
+          "en": "Zuwara",
+          "slug": "zuwara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "33.074",
+      "lon": "11.736"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215066_al-gharbiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغربية",
+      "en": "Al gharbiyah",
+      "slug": "al-gharbiyah"
+    },
+    "code": {
+      "id": "LY0215066_al-gharbiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215066",
+      "level": 3,
+      "name": {
+        "local": "زوارة",
+        "en": "Zuwara",
+        "slug": "zuwara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215066",
+        "level": 3,
+        "name": {
+          "local": "زوارة",
+          "en": "Zuwara",
+          "slug": "zuwara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.933",
+      "lon": "12.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215066_al-janubiyah-al-zintan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجنوبية",
+      "en": "Al janubiyah / Al zintan",
+      "slug": "al-janubiyah-al-zintan"
+    },
+    "code": {
+      "id": "LY0215066_al-janubiyah-al-zintan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215066",
+      "level": 3,
+      "name": {
+        "local": "زوارة",
+        "en": "Zuwara",
+        "slug": "zuwara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215066",
+        "level": 3,
+        "name": {
+          "local": "زوارة",
+          "en": "Zuwara",
+          "slug": "zuwara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.919",
+      "lon": "12.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215066_al-madina-al-kadima",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المدينة القديمة",
+      "en": "Al madina al kadima",
+      "slug": "al-madina-al-kadima"
+    },
+    "code": {
+      "id": "LY0215066_al-madina-al-kadima",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215066",
+      "level": 3,
+      "name": {
+        "local": "زوارة",
+        "en": "Zuwara",
+        "slug": "zuwara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215066",
+        "level": 3,
+        "name": {
+          "local": "زوارة",
+          "en": "Zuwara",
+          "slug": "zuwara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.925",
+      "lon": "12.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215066_al-mankub",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المنقوب",
+      "en": "Al mankub",
+      "slug": "al-mankub"
+    },
+    "code": {
+      "id": "LY0215066_al-mankub",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215066",
+      "level": 3,
+      "name": {
+        "local": "زوارة",
+        "en": "Zuwara",
+        "slug": "zuwara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215066",
+        "level": 3,
+        "name": {
+          "local": "زوارة",
+          "en": "Zuwara",
+          "slug": "zuwara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.889",
+      "lon": "12.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215066_al-sharkiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشرقية",
+      "en": "Al sharkiyah",
+      "slug": "al-sharkiyah"
+    },
+    "code": {
+      "id": "LY0215066_al-sharkiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215066",
+      "level": 3,
+      "name": {
+        "local": "زوارة",
+        "en": "Zuwara",
+        "slug": "zuwara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215066",
+        "level": 3,
+        "name": {
+          "local": "زوارة",
+          "en": "Zuwara",
+          "slug": "zuwara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.933",
+      "lon": "12.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215066_ashamaliyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشمالية",
+      "en": "Ashamaliyah",
+      "slug": "ashamaliyah"
+    },
+    "code": {
+      "id": "LY0215066_ashamaliyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215066",
+      "level": 3,
+      "name": {
+        "local": "زوارة",
+        "en": "Zuwara",
+        "slug": "zuwara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215066",
+        "level": 3,
+        "name": {
+          "local": "زوارة",
+          "en": "Zuwara",
+          "slug": "zuwara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.933",
+      "lon": "12.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215066_farwah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "فروة",
+      "en": "Farwah",
+      "slug": "farwah"
+    },
+    "code": {
+      "id": "LY0215066_farwah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215066",
+      "level": 3,
+      "name": {
+        "local": "زوارة",
+        "en": "Zuwara",
+        "slug": "zuwara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215066",
+        "level": 3,
+        "name": {
+          "local": "زوارة",
+          "en": "Zuwara",
+          "slug": "zuwara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "33.107",
+      "lon": "11.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215066_mlittah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مليتة",
+      "en": "mlittah",
+      "slug": "mlittah"
+    },
+    "code": {
+      "id": "LY0215066_mlittah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215066",
+      "level": 3,
+      "name": {
+        "local": "زوارة",
+        "en": "Zuwara",
+        "slug": "zuwara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215066",
+        "level": 3,
+        "name": {
+          "local": "زوارة",
+          "en": "Zuwara",
+          "slug": "zuwara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.87",
+      "lon": "12.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215066_rass-ijdir",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "راس اجدير",
+      "en": "Rass ijdir",
+      "slug": "rass-ijdir"
+    },
+    "code": {
+      "id": "LY0215066_rass-ijdir",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215066",
+      "level": 3,
+      "name": {
+        "local": "زوارة",
+        "en": "Zuwara",
+        "slug": "zuwara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215066",
+        "level": 3,
+        "name": {
+          "local": "زوارة",
+          "en": "Zuwara",
+          "slug": "zuwara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "33.149",
+      "lon": "11.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215066_tawila-ghazalah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "طويلة غزالة",
+      "en": "Tawila ghazalah",
+      "slug": "tawila-ghazalah"
+    },
+    "code": {
+      "id": "LY0215066_tawila-ghazalah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215066",
+      "level": 3,
+      "name": {
+        "local": "زوارة",
+        "en": "Zuwara",
+        "slug": "zuwara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215066",
+        "level": 3,
+        "name": {
+          "local": "زوارة",
+          "en": "Zuwara",
+          "slug": "zuwara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.823",
+      "lon": "12.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215066_tibuda",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تيبودا",
+      "en": "Tibuda",
+      "slug": "tibuda"
+    },
+    "code": {
+      "id": "LY0215066_tibuda",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215066",
+      "level": 3,
+      "name": {
+        "local": "زوارة",
+        "en": "Zuwara",
+        "slug": "zuwara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215066",
+        "level": 3,
+        "name": {
+          "local": "زوارة",
+          "en": "Zuwara",
+          "slug": "zuwara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.97",
+      "lon": "12.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215066_zuwara-al-bahriyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "زوارة البحرية",
+      "en": "Zuwara al bahriyah",
+      "slug": "zuwara-al-bahriyah"
+    },
+    "code": {
+      "id": "LY0215066_zuwara-al-bahriyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215066",
+      "level": 3,
+      "name": {
+        "local": "زوارة",
+        "en": "Zuwara",
+        "slug": "zuwara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215066",
+        "level": 3,
+        "name": {
+          "local": "زوارة",
+          "en": "Zuwara",
+          "slug": "zuwara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.925",
+      "lon": "12.121"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

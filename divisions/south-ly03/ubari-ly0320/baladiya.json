@@ -1,0 +1,226 @@
+[
+  {
+    "id": "LY0320093",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "الغريفة",
+      "en": "Al Ghurayfah",
+      "slug": "al-ghurayfah"
+    },
+    "code": {
+      "id": "LY0320093",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320",
+      "level": 2,
+      "name": {
+        "local": "اوباري",
+        "en": "Ubari",
+        "slug": "ubari-ly0320"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.526",
+      "lon": "13.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320094",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "أوباري",
+      "en": "Awbari",
+      "slug": "awbari"
+    },
+    "code": {
+      "id": "LY0320094",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320",
+      "level": 2,
+      "name": {
+        "local": "اوباري",
+        "en": "Ubari",
+        "slug": "ubari-ly0320"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.59",
+      "lon": "12.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320091",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "بنت بية",
+      "en": "Bint Baya",
+      "slug": "bint-baya"
+    },
+    "code": {
+      "id": "LY0320091",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320",
+      "level": 2,
+      "name": {
+        "local": "اوباري",
+        "en": "Ubari",
+        "slug": "ubari-ly0320"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.644",
+      "lon": "13.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320092",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "البريقة",
+      "en": "Burayk",
+      "slug": "burayk"
+    },
+    "code": {
+      "id": "LY0320092",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0320",
+      "level": 2,
+      "name": {
+        "local": "اوباري",
+        "en": "Ubari",
+        "slug": "ubari-ly0320"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0320",
+        "level": 2,
+        "name": {
+          "local": "اوباري",
+          "en": "Ubari",
+          "slug": "ubari-ly0320"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.557",
+      "lon": "13.113"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

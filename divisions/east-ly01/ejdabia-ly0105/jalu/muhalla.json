@@ -1,0 +1,380 @@
+[
+  {
+    "id": "LY0105018_allbah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اللبــــة",
+      "en": "Allbah",
+      "slug": "allbah"
+    },
+    "code": {
+      "id": "LY0105018_allbah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105018",
+      "level": 3,
+      "name": {
+        "local": "جالو",
+        "en": "Jalu",
+        "slug": "jalu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105018",
+        "level": 3,
+        "name": {
+          "local": "جالو",
+          "en": "Jalu",
+          "slug": "jalu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.032",
+      "lon": "21.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105018_echaraf",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشــرف",
+      "en": "Echaraf",
+      "slug": "echaraf"
+    },
+    "code": {
+      "id": "LY0105018_echaraf",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105018",
+      "level": 3,
+      "name": {
+        "local": "جالو",
+        "en": "Jalu",
+        "slug": "jalu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105018",
+        "level": 3,
+        "name": {
+          "local": "جالو",
+          "en": "Jalu",
+          "slug": "jalu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.049",
+      "lon": "21.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105018_el-bled",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البــلاد",
+      "en": "El Bled",
+      "slug": "el-bled"
+    },
+    "code": {
+      "id": "LY0105018_el-bled",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105018",
+      "level": 3,
+      "name": {
+        "local": "جالو",
+        "en": "Jalu",
+        "slug": "jalu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105018",
+        "level": 3,
+        "name": {
+          "local": "جالو",
+          "en": "Jalu",
+          "slug": "jalu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.033",
+      "lon": "21.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105018_el-erg",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العرق",
+      "en": "EL Erg",
+      "slug": "el-erg"
+    },
+    "code": {
+      "id": "LY0105018_el-erg",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105018",
+      "level": 3,
+      "name": {
+        "local": "جالو",
+        "en": "Jalu",
+        "slug": "jalu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105018",
+        "level": 3,
+        "name": {
+          "local": "جالو",
+          "en": "Jalu",
+          "slug": "jalu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.033",
+      "lon": "21.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105018_el-gharbi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغــــربي",
+      "en": "El Gharbi",
+      "slug": "el-gharbi"
+    },
+    "code": {
+      "id": "LY0105018_el-gharbi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105018",
+      "level": 3,
+      "name": {
+        "local": "جالو",
+        "en": "Jalu",
+        "slug": "jalu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105018",
+        "level": 3,
+        "name": {
+          "local": "جالو",
+          "en": "Jalu",
+          "slug": "jalu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.033",
+      "lon": "21.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105018_rached",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "راشـــد",
+      "en": "Rached",
+      "slug": "rached"
+    },
+    "code": {
+      "id": "LY0105018_rached",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105018",
+      "level": 3,
+      "name": {
+        "local": "جالو",
+        "en": "Jalu",
+        "slug": "jalu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105018",
+        "level": 3,
+        "name": {
+          "local": "جالو",
+          "en": "Jalu",
+          "slug": "jalu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.015",
+      "lon": "21.516"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

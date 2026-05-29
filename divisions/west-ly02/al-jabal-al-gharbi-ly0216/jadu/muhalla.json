@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "LY0216078_ashamaliyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشمالية",
+      "en": "Ashamaliyah",
+      "slug": "ashamaliyah"
+    },
+    "code": {
+      "id": "LY0216078_ashamaliyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216078",
+      "level": 3,
+      "name": {
+        "local": "جادو",
+        "en": "Jadu",
+        "slug": "jadu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216078",
+        "level": 3,
+        "name": {
+          "local": "جادو",
+          "en": "Jadu",
+          "slug": "jadu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.953",
+      "lon": "12.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216078_jadu-al-wasat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوسط \\جادو",
+      "en": "Jadu / Al wasat",
+      "slug": "jadu-al-wasat"
+    },
+    "code": {
+      "id": "LY0216078_jadu-al-wasat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216078",
+      "level": 3,
+      "name": {
+        "local": "جادو",
+        "en": "Jadu",
+        "slug": "jadu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216078",
+        "level": 3,
+        "name": {
+          "local": "جادو",
+          "en": "Jadu",
+          "slug": "jadu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.953",
+      "lon": "12.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216078_jadu-al-kassbah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القصبة \\جادو",
+      "en": "Jadu /Al kassbah",
+      "slug": "jadu-al-kassbah"
+    },
+    "code": {
+      "id": "LY0216078_jadu-al-kassbah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216078",
+      "level": 3,
+      "name": {
+        "local": "جادو",
+        "en": "Jadu",
+        "slug": "jadu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216078",
+        "level": 3,
+        "name": {
+          "local": "جادو",
+          "en": "Jadu",
+          "slug": "jadu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.953",
+      "lon": "12.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216078_jadu-al-gharbiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغربية \\جادو",
+      "en": "Jadu/ Al gharbiyah",
+      "slug": "jadu-al-gharbiyah"
+    },
+    "code": {
+      "id": "LY0216078_jadu-al-gharbiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216078",
+      "level": 3,
+      "name": {
+        "local": "جادو",
+        "en": "Jadu",
+        "slug": "jadu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216078",
+        "level": 3,
+        "name": {
+          "local": "جادو",
+          "en": "Jadu",
+          "slug": "jadu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.953",
+      "lon": "12.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216078_jamari",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جماري",
+      "en": "Jamari",
+      "slug": "jamari"
+    },
+    "code": {
+      "id": "LY0216078_jamari",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216078",
+      "level": 3,
+      "name": {
+        "local": "جادو",
+        "en": "Jadu",
+        "slug": "jadu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216078",
+        "level": 3,
+        "name": {
+          "local": "جادو",
+          "en": "Jadu",
+          "slug": "jadu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.937",
+      "lon": "11.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216078_jinawn",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جناون",
+      "en": "Jinawn",
+      "slug": "jinawn"
+    },
+    "code": {
+      "id": "LY0216078_jinawn",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216078",
+      "level": 3,
+      "name": {
+        "local": "جادو",
+        "en": "Jadu",
+        "slug": "jadu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216078",
+        "level": 3,
+        "name": {
+          "local": "جادو",
+          "en": "Jadu",
+          "slug": "jadu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.964",
+      "lon": "12.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216078_mazghoura",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مزغورة",
+      "en": "Mazghoura",
+      "slug": "mazghoura"
+    },
+    "code": {
+      "id": "LY0216078_mazghoura",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216078",
+      "level": 3,
+      "name": {
+        "local": "جادو",
+        "en": "Jadu",
+        "slug": "jadu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216078",
+        "level": 3,
+        "name": {
+          "local": "جادو",
+          "en": "Jadu",
+          "slug": "jadu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.966",
+      "lon": "11.969"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216078_mzu",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مزو",
+      "en": "mzu",
+      "slug": "mzu"
+    },
+    "code": {
+      "id": "LY0216078_mzu",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216078",
+      "level": 3,
+      "name": {
+        "local": "جادو",
+        "en": "Jadu",
+        "slug": "jadu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216078",
+        "level": 3,
+        "name": {
+          "local": "جادو",
+          "en": "Jadu",
+          "slug": "jadu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.932",
+      "lon": "12.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216078_ql-markaz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المركز",
+      "en": "Ql markaz",
+      "slug": "ql-markaz"
+    },
+    "code": {
+      "id": "LY0216078_ql-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216078",
+      "level": 3,
+      "name": {
+        "local": "جادو",
+        "en": "Jadu",
+        "slug": "jadu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216078",
+        "level": 3,
+        "name": {
+          "local": "جادو",
+          "en": "Jadu",
+          "slug": "jadu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.953",
+      "lon": "12.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216078_rakrak",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "رقرق",
+      "en": "Rakrak",
+      "slug": "rakrak"
+    },
+    "code": {
+      "id": "LY0216078_rakrak",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216078",
+      "level": 3,
+      "name": {
+        "local": "جادو",
+        "en": "Jadu",
+        "slug": "jadu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216078",
+        "level": 3,
+        "name": {
+          "local": "جادو",
+          "en": "Jadu",
+          "slug": "jadu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.922",
+      "lon": "11.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216078_shakshuk",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شكشوك",
+      "en": "Shakshuk",
+      "slug": "shakshuk"
+    },
+    "code": {
+      "id": "LY0216078_shakshuk",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216078",
+      "level": 3,
+      "name": {
+        "local": "جادو",
+        "en": "Jadu",
+        "slug": "jadu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216078",
+        "level": 3,
+        "name": {
+          "local": "جادو",
+          "en": "Jadu",
+          "slug": "jadu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.02",
+      "lon": "11.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216078_tarmissah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ترميصة",
+      "en": "Tarmissah",
+      "slug": "tarmissah"
+    },
+    "code": {
+      "id": "LY0216078_tarmissah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216078",
+      "level": 3,
+      "name": {
+        "local": "جادو",
+        "en": "Jadu",
+        "slug": "jadu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216078",
+        "level": 3,
+        "name": {
+          "local": "جادو",
+          "en": "Jadu",
+          "slug": "jadu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.992",
+      "lon": "12.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216078_tindbass",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تندباس",
+      "en": "Tindbass",
+      "slug": "tindbass"
+    },
+    "code": {
+      "id": "LY0216078_tindbass",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216078",
+      "level": 3,
+      "name": {
+        "local": "جادو",
+        "en": "Jadu",
+        "slug": "jadu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216078",
+        "level": 3,
+        "name": {
+          "local": "جادو",
+          "en": "Jadu",
+          "slug": "jadu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.949",
+      "lon": "11.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216078_tmozdah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تمزدة",
+      "en": "Tmozdah",
+      "slug": "tmozdah"
+    },
+    "code": {
+      "id": "LY0216078_tmozdah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216078",
+      "level": 3,
+      "name": {
+        "local": "جادو",
+        "en": "Jadu",
+        "slug": "jadu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216078",
+        "level": 3,
+        "name": {
+          "local": "جادو",
+          "en": "Jadu",
+          "slug": "jadu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.919",
+      "lon": "11.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216078_ushbari",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اوشباري",
+      "en": "ushbari",
+      "slug": "ushbari"
+    },
+    "code": {
+      "id": "LY0216078_ushbari",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216078",
+      "level": 3,
+      "name": {
+        "local": "جادو",
+        "en": "Jadu",
+        "slug": "jadu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216078",
+        "level": 3,
+        "name": {
+          "local": "جادو",
+          "en": "Jadu",
+          "slug": "jadu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.963",
+      "lon": "12.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216078_wfatt",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "وفات",
+      "en": "Wfatt",
+      "slug": "wfatt"
+    },
+    "code": {
+      "id": "LY0216078_wfatt",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216078",
+      "level": 3,
+      "name": {
+        "local": "جادو",
+        "en": "Jadu",
+        "slug": "jadu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216078",
+        "level": 3,
+        "name": {
+          "local": "جادو",
+          "en": "Jadu",
+          "slug": "jadu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.937",
+      "lon": "11.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216078_youjlin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "يوجلين",
+      "en": "Youjlin",
+      "slug": "youjlin"
+    },
+    "code": {
+      "id": "LY0216078_youjlin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216078",
+      "level": 3,
+      "name": {
+        "local": "جادو",
+        "en": "Jadu",
+        "slug": "jadu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216078",
+        "level": 3,
+        "name": {
+          "local": "جادو",
+          "en": "Jadu",
+          "slug": "jadu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.953",
+      "lon": "12.026"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

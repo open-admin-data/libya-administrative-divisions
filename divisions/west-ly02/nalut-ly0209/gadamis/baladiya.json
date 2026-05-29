@@ -1,0 +1,56 @@
+{
+  "id": "LY0209029",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "غدامس",
+    "en": "Gadamis",
+    "slug": "gadamis"
+  },
+  "code": {
+    "id": "LY0209029",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0209",
+    "level": 2,
+    "name": {
+      "local": "نالوت",
+      "en": "Nalut",
+      "slug": "nalut-ly0209"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    {
+      "id": "LY0209",
+      "level": 2,
+      "name": {
+        "local": "نالوت",
+        "en": "Nalut",
+        "slug": "nalut-ly0209"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "30.126",
+    "lon": "9.49"
+  },
+  "metadata": {},
+  "source": {}
+}

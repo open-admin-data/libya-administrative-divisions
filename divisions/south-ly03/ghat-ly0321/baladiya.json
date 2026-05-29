@@ -1,0 +1,58 @@
+[
+  {
+    "id": "LY0321095",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "غات",
+      "en": "Ghat",
+      "slug": "ghat"
+    },
+    "code": {
+      "id": "LY0321095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0321",
+      "level": 2,
+      "name": {
+        "local": "غات",
+        "en": "Ghat",
+        "slug": "ghat-ly0321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0321",
+        "level": 2,
+        "name": {
+          "local": "غات",
+          "en": "Ghat",
+          "slug": "ghat-ly0321"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.963",
+      "lon": "10.18"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

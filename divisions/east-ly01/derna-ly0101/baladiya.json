@@ -1,0 +1,282 @@
+[
+  {
+    "id": "LY0101004",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "القيقب",
+      "en": "Al Qayqab",
+      "slug": "al-qayqab"
+    },
+    "code": {
+      "id": "LY0101004",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101",
+      "level": 2,
+      "name": {
+        "local": "درنه",
+        "en": "Derna",
+        "slug": "derna-ly0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.725",
+      "lon": "22.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101003",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "القبة",
+      "en": "Al Qubah",
+      "slug": "al-qubah"
+    },
+    "code": {
+      "id": "LY0101003",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101",
+      "level": 2,
+      "name": {
+        "local": "درنه",
+        "en": "Derna",
+        "slug": "derna-ly0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.763",
+      "lon": "22.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101002",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "درنة",
+      "en": "Derna",
+      "slug": "derna"
+    },
+    "code": {
+      "id": "LY0101002",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101",
+      "level": 2,
+      "name": {
+        "local": "درنه",
+        "en": "Derna",
+        "slug": "derna-ly0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.759",
+      "lon": "22.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101005",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "الأبرق",
+      "en": "Labraq",
+      "slug": "labraq"
+    },
+    "code": {
+      "id": "LY0101005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101",
+      "level": 2,
+      "name": {
+        "local": "درنه",
+        "en": "Derna",
+        "slug": "derna-ly0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.787",
+      "lon": "21.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101001",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "ام الرزم",
+      "en": "Umm ar Rizam",
+      "slug": "umm-ar-rizam"
+    },
+    "code": {
+      "id": "LY0101001",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101",
+      "level": 2,
+      "name": {
+        "local": "درنه",
+        "en": "Derna",
+        "slug": "derna-ly0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.532",
+      "lon": "23.009"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

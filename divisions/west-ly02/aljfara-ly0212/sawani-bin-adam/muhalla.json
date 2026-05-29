@@ -1,0 +1,884 @@
+[
+  {
+    "id": "LY0212052_al-amaim",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العمائم",
+      "en": "al amaim",
+      "slug": "al-amaim"
+    },
+    "code": {
+      "id": "LY0212052_al-amaim",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212052",
+      "level": 3,
+      "name": {
+        "local": "سواني بن آدم",
+        "en": "Sawani Bin Adam",
+        "slug": "sawani-bin-adam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212052",
+        "level": 3,
+        "name": {
+          "local": "سواني بن آدم",
+          "en": "Sawani Bin Adam",
+          "slug": "sawani-bin-adam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.393",
+      "lon": "13.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212052_al-asfah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الأصفاح",
+      "en": "Al asfah",
+      "slug": "al-asfah"
+    },
+    "code": {
+      "id": "LY0212052_al-asfah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212052",
+      "level": 3,
+      "name": {
+        "local": "سواني بن آدم",
+        "en": "Sawani Bin Adam",
+        "slug": "sawani-bin-adam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212052",
+        "level": 3,
+        "name": {
+          "local": "سواني بن آدم",
+          "en": "Sawani Bin Adam",
+          "slug": "sawani-bin-adam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.726",
+      "lon": "13.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212052_al-karima-al-gharibah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الكريمية الغربية",
+      "en": "Al karima al gharibah",
+      "slug": "al-karima-al-gharibah"
+    },
+    "code": {
+      "id": "LY0212052_al-karima-al-gharibah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212052",
+      "level": 3,
+      "name": {
+        "local": "سواني بن آدم",
+        "en": "Sawani Bin Adam",
+        "slug": "sawani-bin-adam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212052",
+        "level": 3,
+        "name": {
+          "local": "سواني بن آدم",
+          "en": "Sawani Bin Adam",
+          "slug": "sawani-bin-adam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.452",
+      "lon": "13.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212052_al-mayamin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المياين",
+      "en": "Al mayamin",
+      "slug": "al-mayamin"
+    },
+    "code": {
+      "id": "LY0212052_al-mayamin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212052",
+      "level": 3,
+      "name": {
+        "local": "سواني بن آدم",
+        "en": "Sawani Bin Adam",
+        "slug": "sawani-bin-adam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212052",
+        "level": 3,
+        "name": {
+          "local": "سواني بن آدم",
+          "en": "Sawani Bin Adam",
+          "slug": "sawani-bin-adam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.693",
+      "lon": "13.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212052_al-najila",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "النجيلة",
+      "en": "Al najila",
+      "slug": "al-najila"
+    },
+    "code": {
+      "id": "LY0212052_al-najila",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212052",
+      "level": 3,
+      "name": {
+        "local": "سواني بن آدم",
+        "en": "Sawani Bin Adam",
+        "slug": "sawani-bin-adam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212052",
+        "level": 3,
+        "name": {
+          "local": "سواني بن آدم",
+          "en": "Sawani Bin Adam",
+          "slug": "sawani-bin-adam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.735",
+      "lon": "13.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212052_assahla",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السهله",
+      "en": "Assahla",
+      "slug": "assahla"
+    },
+    "code": {
+      "id": "LY0212052_assahla",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212052",
+      "level": 3,
+      "name": {
+        "local": "سواني بن آدم",
+        "en": "Sawani Bin Adam",
+        "slug": "sawani-bin-adam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212052",
+        "level": 3,
+        "name": {
+          "local": "سواني بن آدم",
+          "en": "Sawani Bin Adam",
+          "slug": "sawani-bin-adam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.742",
+      "lon": "12.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212052_assawani-al-markaz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السواني المركز",
+      "en": "assawani al markaz",
+      "slug": "assawani-al-markaz"
+    },
+    "code": {
+      "id": "LY0212052_assawani-al-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212052",
+      "level": 3,
+      "name": {
+        "local": "سواني بن آدم",
+        "en": "Sawani Bin Adam",
+        "slug": "sawani-bin-adam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212052",
+        "level": 3,
+        "name": {
+          "local": "سواني بن آدم",
+          "en": "Sawani Bin Adam",
+          "slug": "sawani-bin-adam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.712",
+      "lon": "13.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212052_assawani-asharkiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السواني الشرقية",
+      "en": "Assawani asharkiyah",
+      "slug": "assawani-asharkiyah"
+    },
+    "code": {
+      "id": "LY0212052_assawani-asharkiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212052",
+      "level": 3,
+      "name": {
+        "local": "سواني بن آدم",
+        "en": "Sawani Bin Adam",
+        "slug": "sawani-bin-adam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212052",
+        "level": 3,
+        "name": {
+          "local": "سواني بن آدم",
+          "en": "Sawani Bin Adam",
+          "slug": "sawani-bin-adam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.414",
+      "lon": "13.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212052_awlad-salih",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أولاد صالح",
+      "en": "Awlad salih",
+      "slug": "awlad-salih"
+    },
+    "code": {
+      "id": "LY0212052_awlad-salih",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212052",
+      "level": 3,
+      "name": {
+        "local": "سواني بن آدم",
+        "en": "Sawani Bin Adam",
+        "slug": "sawani-bin-adam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212052",
+        "level": 3,
+        "name": {
+          "local": "سواني بن آدم",
+          "en": "Sawani Bin Adam",
+          "slug": "sawani-bin-adam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.744",
+      "lon": "13.032"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212052_ghut-abu-sak",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "غوط أبو ساق",
+      "en": "Ghut Abu sak",
+      "slug": "ghut-abu-sak"
+    },
+    "code": {
+      "id": "LY0212052_ghut-abu-sak",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212052",
+      "level": 3,
+      "name": {
+        "local": "سواني بن آدم",
+        "en": "Sawani Bin Adam",
+        "slug": "sawani-bin-adam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212052",
+        "level": 3,
+        "name": {
+          "local": "سواني بن آدم",
+          "en": "Sawani Bin Adam",
+          "slug": "sawani-bin-adam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.677",
+      "lon": "13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212052_in-jlah-al-wasat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "انجيله الوسط",
+      "en": "In jlah al wasat",
+      "slug": "in-jlah-al-wasat"
+    },
+    "code": {
+      "id": "LY0212052_in-jlah-al-wasat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212052",
+      "level": 3,
+      "name": {
+        "local": "سواني بن آدم",
+        "en": "Sawani Bin Adam",
+        "slug": "sawani-bin-adam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212052",
+        "level": 3,
+        "name": {
+          "local": "سواني بن آدم",
+          "en": "Sawani Bin Adam",
+          "slug": "sawani-bin-adam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.452",
+      "lon": "13.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212052_injilah-al-gharbiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "انجيله الغربية",
+      "en": "Injilah al gharbiyah",
+      "slug": "injilah-al-gharbiyah"
+    },
+    "code": {
+      "id": "LY0212052_injilah-al-gharbiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212052",
+      "level": 3,
+      "name": {
+        "local": "سواني بن آدم",
+        "en": "Sawani Bin Adam",
+        "slug": "sawani-bin-adam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212052",
+        "level": 3,
+        "name": {
+          "local": "سواني بن آدم",
+          "en": "Sawani Bin Adam",
+          "slug": "sawani-bin-adam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.771",
+      "lon": "13.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212052_jami-al-tughar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جامع التوغار",
+      "en": "Jami al tughar",
+      "slug": "jami-al-tughar"
+    },
+    "code": {
+      "id": "LY0212052_jami-al-tughar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212052",
+      "level": 3,
+      "name": {
+        "local": "سواني بن آدم",
+        "en": "Sawani Bin Adam",
+        "slug": "sawani-bin-adam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212052",
+        "level": 3,
+        "name": {
+          "local": "سواني بن آدم",
+          "en": "Sawani Bin Adam",
+          "slug": "sawani-bin-adam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.662",
+      "lon": "13.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212052_zaitun-al-maida",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "زيتون المائدة",
+      "en": "Zaitun al maida",
+      "slug": "zaitun-al-maida"
+    },
+    "code": {
+      "id": "LY0212052_zaitun-al-maida",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212052",
+      "level": 3,
+      "name": {
+        "local": "سواني بن آدم",
+        "en": "Sawani Bin Adam",
+        "slug": "sawani-bin-adam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212052",
+        "level": 3,
+        "name": {
+          "local": "سواني بن آدم",
+          "en": "Sawani Bin Adam",
+          "slug": "sawani-bin-adam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.451",
+      "lon": "13.064"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

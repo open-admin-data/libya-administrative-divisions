@@ -1,0 +1,632 @@
+[
+  {
+    "id": "LY0103010_bir-el-arjem",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بير الارجام",
+      "en": "Bir El Arjem",
+      "slug": "bir-el-arjem"
+    },
+    "code": {
+      "id": "LY0103010_bir-el-arjem",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103010",
+      "level": 3,
+      "name": {
+        "local": "سلوق",
+        "en": "Slukh",
+        "slug": "slukh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103010",
+        "level": 3,
+        "name": {
+          "local": "سلوق",
+          "en": "Slukh",
+          "slug": "slukh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.667",
+      "lon": "20.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103010_el-iyada",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العيادة",
+      "en": "EL Iyada",
+      "slug": "el-iyada"
+    },
+    "code": {
+      "id": "LY0103010_el-iyada",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103010",
+      "level": 3,
+      "name": {
+        "local": "سلوق",
+        "en": "Slukh",
+        "slug": "slukh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103010",
+        "level": 3,
+        "name": {
+          "local": "سلوق",
+          "en": "Slukh",
+          "slug": "slukh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.401",
+      "lon": "20.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103010_el-khadhra-charquia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الخضراء الشرقية",
+      "en": "El Khadhra Charquia",
+      "slug": "el-khadhra-charquia"
+    },
+    "code": {
+      "id": "LY0103010_el-khadhra-charquia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103010",
+      "level": 3,
+      "name": {
+        "local": "سلوق",
+        "en": "Slukh",
+        "slug": "slukh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103010",
+        "level": 3,
+        "name": {
+          "local": "سلوق",
+          "en": "Slukh",
+          "slug": "slukh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.667",
+      "lon": "20.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103010_el-khadhra-el-gharbia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الخضراء الغربية",
+      "en": "El Khadhra El Gharbia",
+      "slug": "el-khadhra-el-gharbia"
+    },
+    "code": {
+      "id": "LY0103010_el-khadhra-el-gharbia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103010",
+      "level": 3,
+      "name": {
+        "local": "سلوق",
+        "en": "Slukh",
+        "slug": "slukh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103010",
+        "level": 3,
+        "name": {
+          "local": "سلوق",
+          "en": "Slukh",
+          "slug": "slukh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.667",
+      "lon": "20.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103010_essid",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الصيد",
+      "en": "Essid",
+      "slug": "essid"
+    },
+    "code": {
+      "id": "LY0103010_essid",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103010",
+      "level": 3,
+      "name": {
+        "local": "سلوق",
+        "en": "Slukh",
+        "slug": "slukh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103010",
+        "level": 3,
+        "name": {
+          "local": "سلوق",
+          "en": "Slukh",
+          "slug": "slukh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.767",
+      "lon": "20.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103010_massus",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مسوس",
+      "en": "Massus",
+      "slug": "massus"
+    },
+    "code": {
+      "id": "LY0103010_massus",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103010",
+      "level": 3,
+      "name": {
+        "local": "سلوق",
+        "en": "Slukh",
+        "slug": "slukh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103010",
+        "level": 3,
+        "name": {
+          "local": "سلوق",
+          "en": "Slukh",
+          "slug": "slukh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.667",
+      "lon": "20.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103010_omar-mukhtar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عمر المختار",
+      "en": "Omar Mukhtar",
+      "slug": "omar-mukhtar"
+    },
+    "code": {
+      "id": "LY0103010_omar-mukhtar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103010",
+      "level": 3,
+      "name": {
+        "local": "سلوق",
+        "en": "Slukh",
+        "slug": "slukh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103010",
+        "level": 3,
+        "name": {
+          "local": "سلوق",
+          "en": "Slukh",
+          "slug": "slukh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.662",
+      "lon": "20.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103010_suluq-gharbia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سلوق\\الغربية",
+      "en": "Suluq  Gharbia",
+      "slug": "suluq-gharbia"
+    },
+    "code": {
+      "id": "LY0103010_suluq-gharbia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103010",
+      "level": 3,
+      "name": {
+        "local": "سلوق",
+        "en": "Slukh",
+        "slug": "slukh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103010",
+        "level": 3,
+        "name": {
+          "local": "سلوق",
+          "en": "Slukh",
+          "slug": "slukh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.667",
+      "lon": "20.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103010_suluq-charquia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سلوق الشرقية",
+      "en": "Suluq Charquia",
+      "slug": "suluq-charquia"
+    },
+    "code": {
+      "id": "LY0103010_suluq-charquia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103010",
+      "level": 3,
+      "name": {
+        "local": "سلوق",
+        "en": "Slukh",
+        "slug": "slukh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103010",
+        "level": 3,
+        "name": {
+          "local": "سلوق",
+          "en": "Slukh",
+          "slug": "slukh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.667",
+      "lon": "20.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103010_tailmon",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الطيلمون",
+      "en": "Tailmon",
+      "slug": "tailmon"
+    },
+    "code": {
+      "id": "LY0103010_tailmon",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103010",
+      "level": 3,
+      "name": {
+        "local": "سلوق",
+        "en": "Slukh",
+        "slug": "slukh"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103010",
+        "level": 3,
+        "name": {
+          "local": "سلوق",
+          "en": "Slukh",
+          "slug": "slukh"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.589",
+      "lon": "20.175"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,1577 @@
+[
+  {
+    "id": "LY0210041_abyar-maji",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أبيار مجي",
+      "en": "Abyar maji",
+      "slug": "abyar-maji"
+    },
+    "code": {
+      "id": "LY0210041_abyar-maji",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.437",
+      "lon": "13.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_adaunn",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الداوون",
+      "en": "Adaunn",
+      "slug": "adaunn"
+    },
+    "code": {
+      "id": "LY0210041_adaunn",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.433",
+      "lon": "13.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_al-akwam",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الاكوام",
+      "en": "Al akwam",
+      "slug": "al-akwam"
+    },
+    "code": {
+      "id": "LY0210041_al-akwam",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.437",
+      "lon": "13.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_al-firjan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الفرجان",
+      "en": "Al firjan",
+      "slug": "al-firjan"
+    },
+    "code": {
+      "id": "LY0210041_al-firjan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.437",
+      "lon": "13.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_al-janubiyah-sidi-assid",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجنوبية سيدي الصيد",
+      "en": "Al janubiyah /sidi Assid",
+      "slug": "al-janubiyah-sidi-assid"
+    },
+    "code": {
+      "id": "LY0210041_al-janubiyah-sidi-assid",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.437",
+      "lon": "13.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_al-kasiaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القصيعة",
+      "en": "Al kasiaa",
+      "slug": "al-kasiaa"
+    },
+    "code": {
+      "id": "LY0210041_al-kasiaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.483",
+      "lon": "13.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_al-khadraa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الخضراء",
+      "en": "Al khadraa",
+      "slug": "al-khadraa"
+    },
+    "code": {
+      "id": "LY0210041_al-khadraa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.444",
+      "lon": "13.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_ashakika",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشقيقة",
+      "en": "Ashakika",
+      "slug": "ashakika"
+    },
+    "code": {
+      "id": "LY0210041_ashakika",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.436",
+      "lon": "13.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_ashamaliyah-sidi-assid",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشمالية سيدي الصيد",
+      "en": "Ashamaliyah / sidi assid",
+      "slug": "ashamaliyah-sidi-assid"
+    },
+    "code": {
+      "id": "LY0210041_ashamaliyah-sidi-assid",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.437",
+      "lon": "13.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_asharshara",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشرشارة",
+      "en": "Asharshara",
+      "slug": "asharshara"
+    },
+    "code": {
+      "id": "LY0210041_asharshara",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.467",
+      "lon": "13.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_ashwirif",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشويرف",
+      "en": "Ashwirif",
+      "slug": "ashwirif"
+    },
+    "code": {
+      "id": "LY0210041_ashwirif",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.583",
+      "lon": "13.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_assakiyah-wal-wadi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الساقية و الوادي",
+      "en": "Assakiyah wal wadi",
+      "slug": "assakiyah-wal-wadi"
+    },
+    "code": {
+      "id": "LY0210041_assakiyah-wal-wadi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.437",
+      "lon": "13.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_awlad-ali",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولادعلي",
+      "en": "Awlad ali",
+      "slug": "awlad-ali"
+    },
+    "code": {
+      "id": "LY0210041_awlad-ali",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.437",
+      "lon": "13.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_bir-maatuk",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بئر معتوق",
+      "en": "Bir maatuk",
+      "slug": "bir-maatuk"
+    },
+    "code": {
+      "id": "LY0210041_bir-maatuk",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.437",
+      "lon": "13.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_dugha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "دوغة",
+      "en": "Dugha",
+      "slug": "dugha"
+    },
+    "code": {
+      "id": "LY0210041_dugha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.437",
+      "lon": "13.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_fum-malgha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "فم ملغة",
+      "en": "Fum malgha",
+      "slug": "fum-malgha"
+    },
+    "code": {
+      "id": "LY0210041_fum-malgha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.444",
+      "lon": "13.368"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_jabal-maaruf",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جبل معروف",
+      "en": "Jabal maaruf",
+      "slug": "jabal-maaruf"
+    },
+    "code": {
+      "id": "LY0210041_jabal-maaruf",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.437",
+      "lon": "13.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_sidi-ahmid",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي احميد",
+      "en": "Sidi Ahmid",
+      "slug": "sidi-ahmid"
+    },
+    "code": {
+      "id": "LY0210041_sidi-ahmid",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.437",
+      "lon": "13.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_sidi-assid",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي الصيد",
+      "en": "Sidi Assid",
+      "slug": "sidi-assid"
+    },
+    "code": {
+      "id": "LY0210041_sidi-assid",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.335",
+      "lon": "13.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_sidi-maamar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي معمر",
+      "en": "Sidi maamar",
+      "slug": "sidi-maamar"
+    },
+    "code": {
+      "id": "LY0210041_sidi-maamar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.496",
+      "lon": "13.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_suk-al-ahad",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سوق الاحد",
+      "en": "Suk al ahad",
+      "slug": "suk-al-ahad"
+    },
+    "code": {
+      "id": "LY0210041_suk-al-ahad",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.552",
+      "lon": "13.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_suk-al-jumuaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سوق الجمعة",
+      "en": "Suk al jumuaa",
+      "slug": "suk-al-jumuaa"
+    },
+    "code": {
+      "id": "LY0210041_suk-al-jumuaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.617",
+      "lon": "13.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_targhlat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ترغلات",
+      "en": "Targhlat",
+      "slug": "targhlat"
+    },
+    "code": {
+      "id": "LY0210041_targhlat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.437",
+      "lon": "13.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_tarhuna-al-madina",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ترهونة المدينة",
+      "en": "Tarhuna al madina",
+      "slug": "tarhuna-al-madina"
+    },
+    "code": {
+      "id": "LY0210041_tarhuna-al-madina",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.437",
+      "lon": "13.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210041_tirghit",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ترغت",
+      "en": "Tirghit",
+      "slug": "tirghit"
+    },
+    "code": {
+      "id": "LY0210041_tirghit",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210041",
+      "level": 3,
+      "name": {
+        "local": "ترهونة",
+        "en": "Tarhuna",
+        "slug": "tarhuna"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210041",
+        "level": 3,
+        "name": {
+          "local": "ترهونة",
+          "en": "Tarhuna",
+          "slug": "tarhuna"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.437",
+      "lon": "13.64"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

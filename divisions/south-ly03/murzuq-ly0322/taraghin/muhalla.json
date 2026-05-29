@@ -1,0 +1,758 @@
+[
+  {
+    "id": "LY0322097_bendalif",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بندليف",
+      "en": "Bendalif",
+      "slug": "bendalif"
+    },
+    "code": {
+      "id": "LY0322097_bendalif",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322097",
+      "level": 3,
+      "name": {
+        "local": "تراغن",
+        "en": "Taraghin",
+        "slug": "taraghin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322097",
+        "level": 3,
+        "name": {
+          "local": "تراغن",
+          "en": "Taraghin",
+          "slug": "taraghin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.869",
+      "lon": "14.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322097_dissa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الديسة",
+      "en": "Dissa",
+      "slug": "dissa"
+    },
+    "code": {
+      "id": "LY0322097_dissa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322097",
+      "level": 3,
+      "name": {
+        "local": "تراغن",
+        "en": "Taraghin",
+        "slug": "taraghin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322097",
+        "level": 3,
+        "name": {
+          "local": "تراغن",
+          "en": "Taraghin",
+          "slug": "taraghin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.937",
+      "lon": "14.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322097_el-bidhan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البيضان",
+      "en": "EL bidhan",
+      "slug": "el-bidhan"
+    },
+    "code": {
+      "id": "LY0322097_el-bidhan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322097",
+      "level": 3,
+      "name": {
+        "local": "تراغن",
+        "en": "Taraghin",
+        "slug": "taraghin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322097",
+        "level": 3,
+        "name": {
+          "local": "تراغن",
+          "en": "Taraghin",
+          "slug": "taraghin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.937",
+      "lon": "14.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322097_el-charquia-traghan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشرقية \\تراغن",
+      "en": "El Charquia \\ Traghan",
+      "slug": "el-charquia-traghan"
+    },
+    "code": {
+      "id": "LY0322097_el-charquia-traghan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322097",
+      "level": 3,
+      "name": {
+        "local": "تراغن",
+        "en": "Taraghin",
+        "slug": "taraghin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322097",
+        "level": 3,
+        "name": {
+          "local": "تراغن",
+          "en": "Taraghin",
+          "slug": "taraghin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.937",
+      "lon": "14.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322097_el-gharbia-traghan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغربية \\ تراغن",
+      "en": "El gharbia \\ Traghan",
+      "slug": "el-gharbia-traghan"
+    },
+    "code": {
+      "id": "LY0322097_el-gharbia-traghan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322097",
+      "level": 3,
+      "name": {
+        "local": "تراغن",
+        "en": "Taraghin",
+        "slug": "taraghin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322097",
+        "level": 3,
+        "name": {
+          "local": "تراغن",
+          "en": "Taraghin",
+          "slug": "taraghin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.937",
+      "lon": "14.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322097_el-janoubia-traghan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجنوبية\\ تراغن",
+      "en": "El Janoubia \\ Traghan",
+      "slug": "el-janoubia-traghan"
+    },
+    "code": {
+      "id": "LY0322097_el-janoubia-traghan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322097",
+      "level": 3,
+      "name": {
+        "local": "تراغن",
+        "en": "Taraghin",
+        "slug": "taraghin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322097",
+        "level": 3,
+        "name": {
+          "local": "تراغن",
+          "en": "Taraghin",
+          "slug": "taraghin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.937",
+      "lon": "14.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322097_el-wasat-traghan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوسط \\ تراغن",
+      "en": "El wasat\\ Traghan",
+      "slug": "el-wasat-traghan"
+    },
+    "code": {
+      "id": "LY0322097_el-wasat-traghan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322097",
+      "level": 3,
+      "name": {
+        "local": "تراغن",
+        "en": "Taraghin",
+        "slug": "taraghin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322097",
+        "level": 3,
+        "name": {
+          "local": "تراغن",
+          "en": "Taraghin",
+          "slug": "taraghin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.937",
+      "lon": "14.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322097_fenkol",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "فنقل",
+      "en": "Fenkol",
+      "slug": "fenkol"
+    },
+    "code": {
+      "id": "LY0322097_fenkol",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322097",
+      "level": 3,
+      "name": {
+        "local": "تراغن",
+        "en": "Taraghin",
+        "slug": "taraghin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322097",
+        "level": 3,
+        "name": {
+          "local": "تراغن",
+          "en": "Taraghin",
+          "slug": "taraghin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.925",
+      "lon": "14.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322097_kulaib",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "االقليب",
+      "en": "KULAIB",
+      "slug": "kulaib"
+    },
+    "code": {
+      "id": "LY0322097_kulaib",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322097",
+      "level": 3,
+      "name": {
+        "local": "تراغن",
+        "en": "Taraghin",
+        "slug": "taraghin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322097",
+        "level": 3,
+        "name": {
+          "local": "تراغن",
+          "en": "Taraghin",
+          "slug": "taraghin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.937",
+      "lon": "14.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322097_maafan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "معفن",
+      "en": "Maafan",
+      "slug": "maafan"
+    },
+    "code": {
+      "id": "LY0322097_maafan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322097",
+      "level": 3,
+      "name": {
+        "local": "تراغن",
+        "en": "Taraghin",
+        "slug": "taraghin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322097",
+        "level": 3,
+        "name": {
+          "local": "تراغن",
+          "en": "Taraghin",
+          "slug": "taraghin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.937",
+      "lon": "14.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322097_mkhatn",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مخاتن",
+      "en": "Mkhatn",
+      "slug": "mkhatn"
+    },
+    "code": {
+      "id": "LY0322097_mkhatn",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322097",
+      "level": 3,
+      "name": {
+        "local": "تراغن",
+        "en": "Taraghin",
+        "slug": "taraghin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322097",
+        "level": 3,
+        "name": {
+          "local": "تراغن",
+          "en": "Taraghin",
+          "slug": "taraghin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.937",
+      "lon": "14.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322097_traghan-el-madina",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تراغن المدينة",
+      "en": "Traghan el Madina",
+      "slug": "traghan-el-madina"
+    },
+    "code": {
+      "id": "LY0322097_traghan-el-madina",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322097",
+      "level": 3,
+      "name": {
+        "local": "تراغن",
+        "en": "Taraghin",
+        "slug": "taraghin"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322097",
+        "level": 3,
+        "name": {
+          "local": "تراغن",
+          "en": "Taraghin",
+          "slug": "taraghin"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.937",
+      "lon": "14.431"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

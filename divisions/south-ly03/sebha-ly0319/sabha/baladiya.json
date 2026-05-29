@@ -1,0 +1,56 @@
+{
+  "id": "LY0319089",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "سبها",
+    "en": "Sabha",
+    "slug": "sabha"
+  },
+  "code": {
+    "id": "LY0319089",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0319",
+    "level": 2,
+    "name": {
+      "local": "سبها",
+      "en": "Sebha",
+      "slug": "sebha-ly0319"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY03",
+      "level": 1,
+      "name": {
+        "local": "الجنوب",
+        "en": "South",
+        "slug": "south-ly03"
+      }
+    },
+    {
+      "id": "LY0319",
+      "level": 2,
+      "name": {
+        "local": "سبها",
+        "en": "Sebha",
+        "slug": "sebha-ly0319"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "27.033",
+    "lon": "14.432"
+  },
+  "metadata": {},
+  "source": {}
+}

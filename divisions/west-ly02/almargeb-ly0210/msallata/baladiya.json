@@ -1,0 +1,56 @@
+{
+  "id": "LY0210038",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "مسلاتة",
+    "en": "Msallata",
+    "slug": "msallata"
+  },
+  "code": {
+    "id": "LY0210038",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0210",
+    "level": 2,
+    "name": {
+      "local": "المرقب",
+      "en": "Almargeb",
+      "slug": "almargeb-ly0210"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    {
+      "id": "LY0210",
+      "level": 2,
+      "name": {
+        "local": "المرقب",
+        "en": "Almargeb",
+        "slug": "almargeb-ly0210"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 41
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "32.58",
+    "lon": "14.042"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,48 @@
+{
+  "id": "LY0319",
+  "level": 2,
+  "level_name": {
+    "local": "شعبية",
+    "en": "District"
+  },
+  "name": {
+    "local": "سبها",
+    "en": "Sebha",
+    "slug": "sebha-ly0319"
+  },
+  "code": {
+    "id": "LY0319",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY03",
+    "level": 1,
+    "name": {
+      "local": "الجنوب",
+      "en": "South",
+      "slug": "south-ly03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY03",
+      "level": 1,
+      "name": {
+        "local": "الجنوب",
+        "en": "South",
+        "slug": "south-ly03"
+      }
+    }
+  ],
+  "children_count": {
+    "baladiya": 3,
+    "muhalla": 27
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "27.007",
+    "lon": "15.021"
+  },
+  "metadata": {},
+  "source": {}
+}

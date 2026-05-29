@@ -1,0 +1,632 @@
+[
+  {
+    "id": "LY0212053_al-hashan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحشان",
+      "en": "Al hashan",
+      "slug": "al-hashan"
+    },
+    "code": {
+      "id": "LY0212053_al-hashan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212053",
+      "level": 3,
+      "name": {
+        "local": "جنزور",
+        "en": "Janzour",
+        "slug": "janzour"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212053",
+        "level": 3,
+        "name": {
+          "local": "جنزور",
+          "en": "Janzour",
+          "slug": "janzour"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.762",
+      "lon": "12.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212053_assaraj",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السراج",
+      "en": "Assaraj",
+      "slug": "assaraj"
+    },
+    "code": {
+      "id": "LY0212053_assaraj",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212053",
+      "level": 3,
+      "name": {
+        "local": "جنزور",
+        "en": "Janzour",
+        "slug": "janzour"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212053",
+        "level": 3,
+        "name": {
+          "local": "جنزور",
+          "en": "Janzour",
+          "slug": "janzour"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.492",
+      "lon": "13.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212053_injilah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "انجيله",
+      "en": "Injilah",
+      "slug": "injilah"
+    },
+    "code": {
+      "id": "LY0212053_injilah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212053",
+      "level": 3,
+      "name": {
+        "local": "جنزور",
+        "en": "Janzour",
+        "slug": "janzour"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212053",
+        "level": 3,
+        "name": {
+          "local": "جنزور",
+          "en": "Janzour",
+          "slug": "janzour"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.737",
+      "lon": "13.013"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212053_jinzur-al-gharbiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "محلة جنزور الغربيه",
+      "en": "Jinzur al gharbiyah",
+      "slug": "jinzur-al-gharbiyah"
+    },
+    "code": {
+      "id": "LY0212053_jinzur-al-gharbiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212053",
+      "level": 3,
+      "name": {
+        "local": "جنزور",
+        "en": "Janzour",
+        "slug": "janzour"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212053",
+        "level": 3,
+        "name": {
+          "local": "جنزور",
+          "en": "Janzour",
+          "slug": "janzour"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.817",
+      "lon": "13.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212053_jinzur-al-markaz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جنزور  المركز",
+      "en": "Jinzur al markaz",
+      "slug": "jinzur-al-markaz"
+    },
+    "code": {
+      "id": "LY0212053_jinzur-al-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212053",
+      "level": 3,
+      "name": {
+        "local": "جنزور",
+        "en": "Janzour",
+        "slug": "janzour"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212053",
+        "level": 3,
+        "name": {
+          "local": "جنزور",
+          "en": "Janzour",
+          "slug": "janzour"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.662",
+      "lon": "13.013"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212053_jinzur-al-sharkiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جنزور الشرقيه",
+      "en": "Jinzur al sharkiyah",
+      "slug": "jinzur-al-sharkiyah"
+    },
+    "code": {
+      "id": "LY0212053_jinzur-al-sharkiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212053",
+      "level": 3,
+      "name": {
+        "local": "جنزور",
+        "en": "Janzour",
+        "slug": "janzour"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212053",
+        "level": 3,
+        "name": {
+          "local": "جنزور",
+          "en": "Janzour",
+          "slug": "janzour"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.826",
+      "lon": "13.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212053_jinzur-al-wasat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جنزور الوسط",
+      "en": "Jinzur al wasat",
+      "slug": "jinzur-al-wasat"
+    },
+    "code": {
+      "id": "LY0212053_jinzur-al-wasat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212053",
+      "level": 3,
+      "name": {
+        "local": "جنزور",
+        "en": "Janzour",
+        "slug": "janzour"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212053",
+        "level": 3,
+        "name": {
+          "local": "جنزور",
+          "en": "Janzour",
+          "slug": "janzour"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.823",
+      "lon": "13.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212053_sayad",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "صياد",
+      "en": "Sayad",
+      "slug": "sayad"
+    },
+    "code": {
+      "id": "LY0212053_sayad",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212053",
+      "level": 3,
+      "name": {
+        "local": "جنزور",
+        "en": "Janzour",
+        "slug": "janzour"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212053",
+        "level": 3,
+        "name": {
+          "local": "جنزور",
+          "en": "Janzour",
+          "slug": "janzour"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.481",
+      "lon": "12.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212053_shuhadaa-abd-jlil",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "محلة شهداء عبدالجليل",
+      "en": "Shuhadaa Abd jlil",
+      "slug": "shuhadaa-abd-jlil"
+    },
+    "code": {
+      "id": "LY0212053_shuhadaa-abd-jlil",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212053",
+      "level": 3,
+      "name": {
+        "local": "جنزور",
+        "en": "Janzour",
+        "slug": "janzour"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212053",
+        "level": 3,
+        "name": {
+          "local": "جنزور",
+          "en": "Janzour",
+          "slug": "janzour"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.84",
+      "lon": "13.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212053_sidi-abd-latif",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي عبد اللطيف",
+      "en": "Sidi Abd latif",
+      "slug": "sidi-abd-latif"
+    },
+    "code": {
+      "id": "LY0212053_sidi-abd-latif",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212053",
+      "level": 3,
+      "name": {
+        "local": "جنزور",
+        "en": "Janzour",
+        "slug": "janzour"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212053",
+        "level": 3,
+        "name": {
+          "local": "جنزور",
+          "en": "Janzour",
+          "slug": "janzour"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.826",
+      "lon": "13.026"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

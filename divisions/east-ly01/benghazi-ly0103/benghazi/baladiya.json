@@ -1,0 +1,56 @@
+{
+  "id": "LY0103011",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "بنغازي",
+    "en": "Benghazi",
+    "slug": "benghazi"
+  },
+  "code": {
+    "id": "LY0103011",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0103",
+    "level": 2,
+    "name": {
+      "local": "بنغازي",
+      "en": "Benghazi",
+      "slug": "benghazi-ly0103"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    {
+      "id": "LY0103",
+      "level": 2,
+      "name": {
+        "local": "بنغازي",
+        "en": "Benghazi",
+        "slug": "benghazi-ly0103"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 45
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "32.117",
+    "lon": "20.067"
+  },
+  "metadata": {},
+  "source": {}
+}

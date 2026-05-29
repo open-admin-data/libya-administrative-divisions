@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "LY0106023_al-fajr-al-jadid",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الفجر الجديد",
+      "en": "al fajr al jadid",
+      "slug": "al-fajr-al-jadid"
+    },
+    "code": {
+      "id": "LY0106023_al-fajr-al-jadid",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.766",
+      "lon": "21.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106023_al-ghrika",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغريقة",
+      "en": "Al ghrika",
+      "slug": "al-ghrika"
+    },
+    "code": {
+      "id": "LY0106023_al-ghrika",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.721",
+      "lon": "21.792"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106023_al-khuimat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الخويمات",
+      "en": "Al Khuimat",
+      "slug": "al-khuimat"
+    },
+    "code": {
+      "id": "LY0106023_al-khuimat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.004",
+      "lon": "21.526"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106023_alanian",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "النيان",
+      "en": "Alanian",
+      "slug": "alanian"
+    },
+    "code": {
+      "id": "LY0106023_alanian",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.766",
+      "lon": "21.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106023_el-baydhaa-el-charquia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البيضاء الشرقية",
+      "en": "El Baydhaa El charquia",
+      "slug": "el-baydhaa-el-charquia"
+    },
+    "code": {
+      "id": "LY0106023_el-baydhaa-el-charquia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.766",
+      "lon": "21.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106023_el-baydhaa-el-gharbiya",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البيضاء الغربية",
+      "en": "El Baydhaa El Gharbiya",
+      "slug": "el-baydhaa-el-gharbiya"
+    },
+    "code": {
+      "id": "LY0106023_el-baydhaa-el-gharbiya",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.766",
+      "lon": "21.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106023_el-baydhaa-el-jadida",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البيضاء الجديدة",
+      "en": "El Baydhaa El jadida",
+      "slug": "el-baydhaa-el-jadida"
+    },
+    "code": {
+      "id": "LY0106023_el-baydhaa-el-jadida",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.778",
+      "lon": "21.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106023_el-wassita",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوسيطة",
+      "en": "El Wassita",
+      "slug": "el-wassita"
+    },
+    "code": {
+      "id": "LY0106023_el-wassita",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.766",
+      "lon": "21.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106023_el-zawiyah-el-kadima",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزاوية القديمة",
+      "en": "El Zawiyah El Kadima",
+      "slug": "el-zawiyah-el-kadima"
+    },
+    "code": {
+      "id": "LY0106023_el-zawiyah-el-kadima",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.762",
+      "lon": "21.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106023_essouk-gdim",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السوق القديم",
+      "en": "Essouk gdim",
+      "slug": "essouk-gdim"
+    },
+    "code": {
+      "id": "LY0106023_essouk-gdim",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.755",
+      "lon": "21.736"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106023_jrds-jirari",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جردس الجراري",
+      "en": "Jrds Jirari",
+      "slug": "jrds-jirari"
+    },
+    "code": {
+      "id": "LY0106023_jrds-jirari",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.528",
+      "lon": "21.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106023_marwa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مـــرواة",
+      "en": "Marwa",
+      "slug": "marwa"
+    },
+    "code": {
+      "id": "LY0106023_marwa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.486",
+      "lon": "21.407"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106023_massa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مســــــه",
+      "en": "Massa",
+      "slug": "massa"
+    },
+    "code": {
+      "id": "LY0106023_massa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.766",
+      "lon": "21.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106023_massa-el-chamalia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مسة الشمالية",
+      "en": "Massa El chamalia",
+      "slug": "massa-el-chamalia"
+    },
+    "code": {
+      "id": "LY0106023_massa-el-chamalia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.697",
+      "lon": "21.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106023_massa-el-janubia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مسه الجنوبية",
+      "en": "Massa El Janubia",
+      "slug": "massa-el-janubia"
+    },
+    "code": {
+      "id": "LY0106023_massa-el-janubia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.787",
+      "lon": "21.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106023_omar-mukhtar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عمر المختار",
+      "en": "Omar Mukhtar",
+      "slug": "omar-mukhtar"
+    },
+    "code": {
+      "id": "LY0106023_omar-mukhtar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.546",
+      "lon": "21.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106023_qandula",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قندولة",
+      "en": "Qandula",
+      "slug": "qandula"
+    },
+    "code": {
+      "id": "LY0106023_qandula",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.539",
+      "lon": "21.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106023_sidi-abdul-wahid",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي عبد الواحد",
+      "en": "Sidi Abdul Wahid",
+      "slug": "sidi-abdul-wahid"
+    },
+    "code": {
+      "id": "LY0106023_sidi-abdul-wahid",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.766",
+      "lon": "21.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106023_slonta",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سلنطة",
+      "en": "Slonta",
+      "slug": "slonta"
+    },
+    "code": {
+      "id": "LY0106023_slonta",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.591",
+      "lon": "21.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106023_wardama",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "وردامه",
+      "en": "Wardama",
+      "slug": "wardama"
+    },
+    "code": {
+      "id": "LY0106023_wardama",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106023",
+      "level": 3,
+      "name": {
+        "local": "البيضاء",
+        "en": "Al Bayda",
+        "slug": "al-bayda"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106023",
+        "level": 3,
+        "name": {
+          "local": "البيضاء",
+          "en": "Al Bayda",
+          "slug": "al-bayda"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.792",
+      "lon": "21.794"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

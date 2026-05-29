@@ -1,0 +1,380 @@
+[
+  {
+    "id": "LY0216073_aghrim",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اغرم",
+      "en": "Aghrim",
+      "slug": "aghrim"
+    },
+    "code": {
+      "id": "LY0216073_aghrim",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216073",
+      "level": 3,
+      "name": {
+        "local": "القلعة",
+        "en": "Al Qal'ah",
+        "slug": "al-qalah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216073",
+        "level": 3,
+        "name": {
+          "local": "القلعة",
+          "en": "Al Qal'ah",
+          "slug": "al-qalah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.056",
+      "lon": "12.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216073_al-alyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العلية",
+      "en": "Al alyah",
+      "slug": "al-alyah"
+    },
+    "code": {
+      "id": "LY0216073_al-alyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216073",
+      "level": 3,
+      "name": {
+        "local": "القلعة",
+        "en": "Al Qal'ah",
+        "slug": "al-qalah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216073",
+        "level": 3,
+        "name": {
+          "local": "القلعة",
+          "en": "Al Qal'ah",
+          "slug": "al-qalah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.066",
+      "lon": "12.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216073_al-kalaa-al-jadida",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القلعة الجديدة",
+      "en": "Al kalaa al jadida",
+      "slug": "al-kalaa-al-jadida"
+    },
+    "code": {
+      "id": "LY0216073_al-kalaa-al-jadida",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216073",
+      "level": 3,
+      "name": {
+        "local": "القلعة",
+        "en": "Al Qal'ah",
+        "slug": "al-qalah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216073",
+        "level": 3,
+        "name": {
+          "local": "القلعة",
+          "en": "Al Qal'ah",
+          "slug": "al-qalah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.048",
+      "lon": "12.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216073_al-wadi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوادي",
+      "en": "Al wadi",
+      "slug": "al-wadi"
+    },
+    "code": {
+      "id": "LY0216073_al-wadi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216073",
+      "level": 3,
+      "name": {
+        "local": "القلعة",
+        "en": "Al Qal'ah",
+        "slug": "al-qalah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216073",
+        "level": 3,
+        "name": {
+          "local": "القلعة",
+          "en": "Al Qal'ah",
+          "slug": "al-qalah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.065",
+      "lon": "12.969"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216073_al-wosta",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الؤسطة",
+      "en": "Al wosta",
+      "slug": "al-wosta"
+    },
+    "code": {
+      "id": "LY0216073_al-wosta",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216073",
+      "level": 3,
+      "name": {
+        "local": "القلعة",
+        "en": "Al Qal'ah",
+        "slug": "al-qalah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216073",
+        "level": 3,
+        "name": {
+          "local": "القلعة",
+          "en": "Al Qal'ah",
+          "slug": "al-qalah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.048",
+      "lon": "12.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216073_mildyan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ملديان",
+      "en": "Mildyan",
+      "slug": "mildyan"
+    },
+    "code": {
+      "id": "LY0216073_mildyan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216073",
+      "level": 3,
+      "name": {
+        "local": "القلعة",
+        "en": "Al Qal'ah",
+        "slug": "al-qalah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216073",
+        "level": 3,
+        "name": {
+          "local": "القلعة",
+          "en": "Al Qal'ah",
+          "slug": "al-qalah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.057",
+      "lon": "12.574"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

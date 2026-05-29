@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "LY0101",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "درنه",
+      "en": "Derna",
+      "slug": "derna-ly0101"
+    },
+    "code": {
+      "id": "LY0101",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 5,
+      "muhalla": 46
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.869",
+      "lon": "22.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0102",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "المرج",
+      "en": "Almarj",
+      "slug": "almarj-ly0102"
+    },
+    "code": {
+      "id": "LY0102",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 3,
+      "muhalla": 46
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.908",
+      "lon": "21.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "بنغازي",
+      "en": "Benghazi",
+      "slug": "benghazi-ly0103"
+    },
+    "code": {
+      "id": "LY0103",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 5,
+      "muhalla": 88
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.778",
+      "lon": "20.443"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "طبرق",
+      "en": "Tobruk",
+      "slug": "tobruk-ly0104"
+    },
+    "code": {
+      "id": "LY0104",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 4,
+      "muhalla": 30
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.155",
+      "lon": "23.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "اجدابيا",
+      "en": "Ejdabia",
+      "slug": "ejdabia-ly0105"
+    },
+    "code": {
+      "id": "LY0105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 5,
+      "muhalla": 28
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.02",
+      "lon": "20.784"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "الجبل الاخضر",
+      "en": "Al Jabal Al Akhdar",
+      "slug": "al-jabal-al-akhdar-ly0106"
+    },
+    "code": {
+      "id": "LY0106",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 2,
+      "muhalla": 32
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.007",
+      "lon": "21.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0107",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "الكفرة",
+      "en": "Alkufra",
+      "slug": "alkufra-ly0107"
+    },
+    "code": {
+      "id": "LY0107",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 2,
+      "muhalla": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.29",
+      "lon": "22.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "سرت",
+      "en": "Sirt",
+      "slug": "sirt-ly0208"
+    },
+    "code": {
+      "id": "LY0208",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 3,
+      "muhalla": 23
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.943",
+      "lon": "16.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "نالوت",
+      "en": "Nalut",
+      "slug": "nalut-ly0209"
+    },
+    "code": {
+      "id": "LY0209",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 8,
+      "muhalla": 62
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.598",
+      "lon": "11.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "المرقب",
+      "en": "Almargeb",
+      "slug": "almargeb-ly0210"
+    },
+    "code": {
+      "id": "LY0210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 6,
+      "muhalla": 123
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.406",
+      "lon": "13.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "طرابلس",
+      "en": "Tripoli",
+      "slug": "tripoli-ly0211"
+    },
+    "code": {
+      "id": "LY0211",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 5,
+      "muhalla": 83
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.773",
+      "lon": "13.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "الجفارة",
+      "en": "Aljfara",
+      "slug": "aljfara-ly0212"
+    },
+    "code": {
+      "id": "LY0212",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 10,
+      "muhalla": 83
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.559",
+      "lon": "13.07"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "الزاوية",
+      "en": "Azzawya",
+      "slug": "azzawya-ly0213"
+    },
+    "code": {
+      "id": "LY0213",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 5,
+      "muhalla": 58
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.497",
+      "lon": "12.532"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0214",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "مصراته",
+      "en": "Misrata",
+      "slug": "misrata-ly0214"
+    },
+    "code": {
+      "id": "LY0214",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 4,
+      "muhalla": 63
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.461",
+      "lon": "14.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "زوارة",
+      "en": "Zwara",
+      "slug": "zwara-ly0215"
+    },
+    "code": {
+      "id": "LY0215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 6,
+      "muhalla": 56
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.717",
+      "lon": "11.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "الجبل الغربي",
+      "en": "Al Jabal Al Gharbi",
+      "slug": "al-jabal-al-gharbi-ly0216"
+    },
+    "code": {
+      "id": "LY0216",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 16,
+      "muhalla": 190
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.593",
+      "lon": "13.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0317",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "الجفرة",
+      "en": "Aljufra",
+      "slug": "aljufra-ly0317"
+    },
+    "code": {
+      "id": "LY0317",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY03",
+      "level": 1,
+      "name": {
+        "local": "الجنوب",
+        "en": "South",
+        "slug": "south-ly03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 1,
+      "muhalla": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.956",
+      "lon": "17.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0318",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "وادى الشاطئ",
+      "en": "Wadi Ashshati",
+      "slug": "wadi-ashshati-ly0318"
+    },
+    "code": {
+      "id": "LY0318",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY03",
+      "level": 1,
+      "name": {
+        "local": "الجنوب",
+        "en": "South",
+        "slug": "south-ly03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 2,
+      "muhalla": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.596",
+      "lon": "12.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "سبها",
+      "en": "Sebha",
+      "slug": "sebha-ly0319"
+    },
+    "code": {
+      "id": "LY0319",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY03",
+      "level": 1,
+      "name": {
+        "local": "الجنوب",
+        "en": "South",
+        "slug": "south-ly03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 3,
+      "muhalla": 27
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.007",
+      "lon": "15.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0320",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "اوباري",
+      "en": "Ubari",
+      "slug": "ubari-ly0320"
+    },
+    "code": {
+      "id": "LY0320",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY03",
+      "level": 1,
+      "name": {
+        "local": "الجنوب",
+        "en": "South",
+        "slug": "south-ly03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 4,
+      "muhalla": 41
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.396",
+      "lon": "12.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "مرزق",
+      "en": "Murzuq",
+      "slug": "murzuq-ly0322"
+    },
+    "code": {
+      "id": "LY0322",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY03",
+      "level": 1,
+      "name": {
+        "local": "الجنوب",
+        "en": "South",
+        "slug": "south-ly03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 4,
+      "muhalla": 33
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.529",
+      "lon": "15.321"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0321",
+    "level": 2,
+    "level_name": {
+      "local": "شعبية",
+      "en": "District"
+    },
+    "name": {
+      "local": "غات",
+      "en": "Ghat",
+      "slug": "ghat-ly0321"
+    },
+    "code": {
+      "id": "LY0321",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY03",
+      "level": 1,
+      "name": {
+        "local": "الجنوب",
+        "en": "South",
+        "slug": "south-ly03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      }
+    ],
+    "children_count": {
+      "baladiya": 1,
+      "muhalla": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.037",
+      "lon": "10.416"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

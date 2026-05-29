@@ -1,0 +1,56 @@
+{
+  "id": "LY0216085",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "مزدة",
+    "en": "Mizdah",
+    "slug": "mizdah"
+  },
+  "code": {
+    "id": "LY0216085",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0216",
+    "level": 2,
+    "name": {
+      "local": "الجبل الغربي",
+      "en": "Al Jabal Al Gharbi",
+      "slug": "al-jabal-al-gharbi-ly0216"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    {
+      "id": "LY0216",
+      "level": 2,
+      "name": {
+        "local": "الجبل الغربي",
+        "en": "Al Jabal Al Gharbi",
+        "slug": "al-jabal-al-gharbi-ly0216"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "31.447",
+    "lon": "12.981"
+  },
+  "metadata": {},
+  "source": {}
+}

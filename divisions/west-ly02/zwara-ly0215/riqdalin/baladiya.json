@@ -1,0 +1,56 @@
+{
+  "id": "LY0215068",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "رقدالين",
+    "en": "Riqdalin",
+    "slug": "riqdalin"
+  },
+  "code": {
+    "id": "LY0215068",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0215",
+    "level": 2,
+    "name": {
+      "local": "زوارة",
+      "en": "Zwara",
+      "slug": "zwara-ly0215"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    {
+      "id": "LY0215",
+      "level": 2,
+      "name": {
+        "local": "زوارة",
+        "en": "Zwara",
+        "slug": "zwara-ly0215"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "32.887",
+    "lon": "11.987"
+  },
+  "metadata": {},
+  "source": {}
+}

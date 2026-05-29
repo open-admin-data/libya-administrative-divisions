@@ -1,0 +1,632 @@
+[
+  {
+    "id": "LY0103009_alakoriah-el-markaz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العقورية المركز",
+      "en": "Alakoriah El markaz",
+      "slug": "alakoriah-el-markaz"
+    },
+    "code": {
+      "id": "LY0103009_alakoriah-el-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103009",
+      "level": 3,
+      "name": {
+        "local": "توكرة",
+        "en": "Tocra",
+        "slug": "tocra"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103009",
+        "level": 3,
+        "name": {
+          "local": "توكرة",
+          "en": "Tocra",
+          "slug": "tocra"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.533",
+      "lon": "20.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103009_ardno",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اردنـــــــو",
+      "en": "Ardno",
+      "slug": "ardno"
+    },
+    "code": {
+      "id": "LY0103009_ardno",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103009",
+      "level": 3,
+      "name": {
+        "local": "توكرة",
+        "en": "Tocra",
+        "slug": "tocra"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103009",
+        "level": 3,
+        "name": {
+          "local": "توكرة",
+          "en": "Tocra",
+          "slug": "tocra"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.532",
+      "lon": "20.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103009_bercess",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "برسس",
+      "en": "bercess",
+      "slug": "bercess"
+    },
+    "code": {
+      "id": "LY0103009_bercess",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103009",
+      "level": 3,
+      "name": {
+        "local": "توكرة",
+        "en": "Tocra",
+        "slug": "tocra"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103009",
+        "level": 3,
+        "name": {
+          "local": "توكرة",
+          "en": "Tocra",
+          "slug": "tocra"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.428",
+      "lon": "20.448"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103009_bogerar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بوجـــــرار",
+      "en": "Bogerar",
+      "slug": "bogerar"
+    },
+    "code": {
+      "id": "LY0103009_bogerar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103009",
+      "level": 3,
+      "name": {
+        "local": "توكرة",
+        "en": "Tocra",
+        "slug": "tocra"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103009",
+        "level": 3,
+        "name": {
+          "local": "توكرة",
+          "en": "Tocra",
+          "slug": "tocra"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.497",
+      "lon": "20.526"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103009_deriana",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "دريـــــانة",
+      "en": "Deriana",
+      "slug": "deriana"
+    },
+    "code": {
+      "id": "LY0103009_deriana",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103009",
+      "level": 3,
+      "name": {
+        "local": "توكرة",
+        "en": "Tocra",
+        "slug": "tocra"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103009",
+        "level": 3,
+        "name": {
+          "local": "توكرة",
+          "en": "Tocra",
+          "slug": "tocra"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.347",
+      "lon": "20.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103009_el-hemda",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "لحمـــده",
+      "en": "El Hemda",
+      "slug": "el-hemda"
+    },
+    "code": {
+      "id": "LY0103009_el-hemda",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103009",
+      "level": 3,
+      "name": {
+        "local": "توكرة",
+        "en": "Tocra",
+        "slug": "tocra"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103009",
+        "level": 3,
+        "name": {
+          "local": "توكرة",
+          "en": "Tocra",
+          "slug": "tocra"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.423",
+      "lon": "20.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103009_el-jbal",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجبـــل",
+      "en": "El jbal",
+      "slug": "el-jbal"
+    },
+    "code": {
+      "id": "LY0103009_el-jbal",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103009",
+      "level": 3,
+      "name": {
+        "local": "توكرة",
+        "en": "Tocra",
+        "slug": "tocra"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103009",
+        "level": 3,
+        "name": {
+          "local": "توكرة",
+          "en": "Tocra",
+          "slug": "tocra"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.532",
+      "lon": "20.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103009_el-mabna",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المبنى",
+      "en": "El mabna",
+      "slug": "el-mabna"
+    },
+    "code": {
+      "id": "LY0103009_el-mabna",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103009",
+      "level": 3,
+      "name": {
+        "local": "توكرة",
+        "en": "Tocra",
+        "slug": "tocra"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103009",
+        "level": 3,
+        "name": {
+          "local": "توكرة",
+          "en": "Tocra",
+          "slug": "tocra"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.463",
+      "lon": "20.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103009_sidi-ali",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي علــي",
+      "en": "Sidi Ali",
+      "slug": "sidi-ali"
+    },
+    "code": {
+      "id": "LY0103009_sidi-ali",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103009",
+      "level": 3,
+      "name": {
+        "local": "توكرة",
+        "en": "Tocra",
+        "slug": "tocra"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103009",
+        "level": 3,
+        "name": {
+          "local": "توكرة",
+          "en": "Tocra",
+          "slug": "tocra"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.532",
+      "lon": "20.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103009_tocra-el-markaz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "توكــرة المركـــز",
+      "en": "Tocra El Markaz",
+      "slug": "tocra-el-markaz"
+    },
+    "code": {
+      "id": "LY0103009_tocra-el-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103009",
+      "level": 3,
+      "name": {
+        "local": "توكرة",
+        "en": "Tocra",
+        "slug": "tocra"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103009",
+        "level": 3,
+        "name": {
+          "local": "توكرة",
+          "en": "Tocra",
+          "slug": "tocra"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.532",
+      "lon": "20.572"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

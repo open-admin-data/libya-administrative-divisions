@@ -1,0 +1,695 @@
+[
+  {
+    "id": "LY0209036_aoulad-talab",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد طالب",
+      "en": "Aoulad talab",
+      "slug": "aoulad-talab"
+    },
+    "code": {
+      "id": "LY0209036_aoulad-talab",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209036",
+      "level": 3,
+      "name": {
+        "local": "باطن الجبل",
+        "en": "Baten Al Jabal",
+        "slug": "baten-al-jabal"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209036",
+        "level": 3,
+        "name": {
+          "local": "باطن الجبل",
+          "en": "Baten Al Jabal",
+          "slug": "baten-al-jabal"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.993",
+      "lon": "11.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209036_badr",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بدر",
+      "en": "Badr",
+      "slug": "badr"
+    },
+    "code": {
+      "id": "LY0209036_badr",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209036",
+      "level": 3,
+      "name": {
+        "local": "باطن الجبل",
+        "en": "Baten Al Jabal",
+        "slug": "baten-al-jabal"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209036",
+        "level": 3,
+        "name": {
+          "local": "باطن الجبل",
+          "en": "Baten Al Jabal",
+          "slug": "baten-al-jabal"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.061",
+      "lon": "11.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209036_dhahret-el-majen",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ظهرة الماجن",
+      "en": "Dhahret El Majen",
+      "slug": "dhahret-el-majen"
+    },
+    "code": {
+      "id": "LY0209036_dhahret-el-majen",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209036",
+      "level": 3,
+      "name": {
+        "local": "باطن الجبل",
+        "en": "Baten Al Jabal",
+        "slug": "baten-al-jabal"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209036",
+        "level": 3,
+        "name": {
+          "local": "باطن الجبل",
+          "en": "Baten Al Jabal",
+          "slug": "baten-al-jabal"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.032",
+      "lon": "11.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209036_ouled-ahmed",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد احمد",
+      "en": "Ouled Ahmed",
+      "slug": "ouled-ahmed"
+    },
+    "code": {
+      "id": "LY0209036_ouled-ahmed",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209036",
+      "level": 3,
+      "name": {
+        "local": "باطن الجبل",
+        "en": "Baten Al Jabal",
+        "slug": "baten-al-jabal"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209036",
+        "level": 3,
+        "name": {
+          "local": "باطن الجبل",
+          "en": "Baten Al Jabal",
+          "slug": "baten-al-jabal"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.032",
+      "lon": "11.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209036_ouled-sellam",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد سلام",
+      "en": "Ouled Sellam",
+      "slug": "ouled-sellam"
+    },
+    "code": {
+      "id": "LY0209036_ouled-sellam",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209036",
+      "level": 3,
+      "name": {
+        "local": "باطن الجبل",
+        "en": "Baten Al Jabal",
+        "slug": "baten-al-jabal"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209036",
+        "level": 3,
+        "name": {
+          "local": "باطن الجبل",
+          "en": "Baten Al Jabal",
+          "slug": "baten-al-jabal"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.032",
+      "lon": "11.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209036_ouled-sharrad",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد شراد",
+      "en": "Ouled Sharrad",
+      "slug": "ouled-sharrad"
+    },
+    "code": {
+      "id": "LY0209036_ouled-sharrad",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209036",
+      "level": 3,
+      "name": {
+        "local": "باطن الجبل",
+        "en": "Baten Al Jabal",
+        "slug": "baten-al-jabal"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209036",
+        "level": 3,
+        "name": {
+          "local": "باطن الجبل",
+          "en": "Baten Al Jabal",
+          "slug": "baten-al-jabal"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.032",
+      "lon": "11.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209036_quasr-wattayah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قصر الوطية",
+      "en": "Quasr Wattayah",
+      "slug": "quasr-wattayah"
+    },
+    "code": {
+      "id": "LY0209036_quasr-wattayah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209036",
+      "level": 3,
+      "name": {
+        "local": "باطن الجبل",
+        "en": "Baten Al Jabal",
+        "slug": "baten-al-jabal"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209036",
+        "level": 3,
+        "name": {
+          "local": "باطن الجبل",
+          "en": "Baten Al Jabal",
+          "slug": "baten-al-jabal"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.032",
+      "lon": "11.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209036_tendmirh-el-chamalia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تندميرة الشمالية",
+      "en": "Tendmirh El Chamalia",
+      "slug": "tendmirh-el-chamalia"
+    },
+    "code": {
+      "id": "LY0209036_tendmirh-el-chamalia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209036",
+      "level": 3,
+      "name": {
+        "local": "باطن الجبل",
+        "en": "Baten Al Jabal",
+        "slug": "baten-al-jabal"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209036",
+        "level": 3,
+        "name": {
+          "local": "باطن الجبل",
+          "en": "Baten Al Jabal",
+          "slug": "baten-al-jabal"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.032",
+      "lon": "11.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209036_tigi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تيجي",
+      "en": "Tigi",
+      "slug": "tigi"
+    },
+    "code": {
+      "id": "LY0209036_tigi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209036",
+      "level": 3,
+      "name": {
+        "local": "باطن الجبل",
+        "en": "Baten Al Jabal",
+        "slug": "baten-al-jabal"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209036",
+        "level": 3,
+        "name": {
+          "local": "باطن الجبل",
+          "en": "Baten Al Jabal",
+          "slug": "baten-al-jabal"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.012",
+      "lon": "11.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209036_tmazrin-alhmaylah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "طمزرين الهمايلة",
+      "en": "Tmazrin Alhmaylah",
+      "slug": "tmazrin-alhmaylah"
+    },
+    "code": {
+      "id": "LY0209036_tmazrin-alhmaylah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209036",
+      "level": 3,
+      "name": {
+        "local": "باطن الجبل",
+        "en": "Baten Al Jabal",
+        "slug": "baten-al-jabal"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209036",
+        "level": 3,
+        "name": {
+          "local": "باطن الجبل",
+          "en": "Baten Al Jabal",
+          "slug": "baten-al-jabal"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.032",
+      "lon": "11.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209036_zakzak",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "زقزاق",
+      "en": "Zakzak",
+      "slug": "zakzak"
+    },
+    "code": {
+      "id": "LY0209036_zakzak",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209036",
+      "level": 3,
+      "name": {
+        "local": "باطن الجبل",
+        "en": "Baten Al Jabal",
+        "slug": "baten-al-jabal"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209036",
+        "level": 3,
+        "name": {
+          "local": "باطن الجبل",
+          "en": "Baten Al Jabal",
+          "slug": "baten-al-jabal"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.032",
+      "lon": "11.521"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "id": "LY0214",
+  "level": 2,
+  "level_name": {
+    "local": "شعبية",
+    "en": "District"
+  },
+  "name": {
+    "local": "مصراته",
+    "en": "Misrata",
+    "slug": "misrata-ly0214"
+  },
+  "code": {
+    "id": "LY0214",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY02",
+    "level": 1,
+    "name": {
+      "local": "الغرب",
+      "en": "West",
+      "slug": "west-ly02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    }
+  ],
+  "children_count": {
+    "baladiya": 4,
+    "muhalla": 63
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "31.461",
+    "lon": "14.563"
+  },
+  "metadata": {},
+  "source": {}
+}

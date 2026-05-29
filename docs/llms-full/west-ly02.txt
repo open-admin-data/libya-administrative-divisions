@@ -1,0 +1,1173 @@
+# West — Libya Administrative Divisions
+
+> 9 districts, 63 baladiyas, 741 muhallas
+> Code: LY02
+> Coordinates: 30.826, 14.155
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### الجبل الغربي (Al Jabal Al Gharbi)
+
+Code: LY0216, Coordinates: 30.593, 13.022
+Baladiyas: 16, Muhallas: 190
+
+#### الأصابعة (Al Asabiah)
+
+Code: LY0216072, Coordinates: 32.033, 12.867
+
+Muhallas:
+- الضوء (Adhaw) [LY0216072_adhaw]
+- البشيرات (Al bashirat) [LY0216072_al-bashirat]
+- الظاهر / غريان (Al dhahir / Gharyan) [LY0216072_al-dhahir-gharyan]
+- الحوامد (Al hawamid) [LY0216072_al-hawamid]
+- الهنشير (Al hinshirr) [LY0216072_al-hinshirr]
+- الجفارة (Al jafara) [LY0216072_al-jafara]
+- المهلهل (Al mhalhill) [LY0216072_al-mhalhill]
+- الرابطة (Al rabitah) [LY0216072_al-rabitah]
+- الوادي الحي (Al wadi al hay) [LY0216072_al-wadi-al-hay]
+- الوسط  / الاصابعة (Al wasatt / Al assabaah) [LY0216072_al-wasatt-al-assabaah]
+- الجبور (Aljbur) [LY0216072_aljbur]
+- الشرف (Asharaf) [LY0216072_asharaf]
+- السنانين (Assananin) [LY0216072_assananin]
+- اولاد الحاج (Awlad al haj) [LY0216072_awlad-al-haj]
+- اولاد بنينة (Awlad Baninah) [LY0216072_awlad-baninah]
+- اولاد فرج (Awlad faraj) [LY0216072_awlad-faraj]
+- اولاد ادريس (Awlad Idriss) [LY0216072_awlad-idriss]
+- اولاد مبارك (Awlad mubarak) [LY0216072_awlad-mubarak]
+- اولاد موسى (Awlad mussa) [LY0216072_awlad-mussa]
+- بئر غني (Birr ghani) [LY0216072_birr-ghani]
+- جندوبة (Jindoubah) [LY0216072_jindoubah]
+- مسكة (Misskah) [LY0216072_misskah]
+- سيف النصر (Sayf annasr) [LY0216072_sayf-annasr]
+
+#### القلعة (Al Qal&#39;ah)
+
+Code: LY0216073, Coordinates: 32.048, 12.561
+
+Muhallas:
+- اغرم (Aghrim) [LY0216073_aghrim]
+- العلية (Al alyah) [LY0216073_al-alyah]
+- القلعة الجديدة (Al kalaa al jadida) [LY0216073_al-kalaa-al-jadida]
+- الوادي (Al wadi) [LY0216073_al-wadi]
+- الؤسطة (Al wosta) [LY0216073_al-wosta]
+- ملديان (Mildyan) [LY0216073_mildyan]
+
+#### الشقيقة (Al Shaqeqah)
+
+Code: LY0216082, Coordinates: 31.65, 12.817
+
+Muhallas:
+- الشقيقة المركز (Al Shaqeqah Markaz) [LY0216082_al-shaqeqah-markaz]
+- الوسطي الشرقية (Al Wasat El Charquia) [LY0216082_al-wasat-el-charquia]
+- الوسطي الغربية (Al Wasat El Gharbia) [LY0216082_al-wasat-el-gharbia]
+- عطاء الله (Atallah) [LY0216082_atallah]
+- قصر وامس (Quasr Wames) [LY0216082_quasr-wames]
+
+#### الشرقية (Al Sharqiyah)
+
+Code: LY0216083, Coordinates: 30.389, 13.582
+
+Muhallas:
+- حميرة (Humaira) [LY0216083_humaira]
+- مجدول (Mjadwal) [LY0216083_mjadwal]
+- ام الارانب (Om El Araneb) [LY0216083_om-el-araneb]
+- الشرقية\ام الارنب (Om El Araneb (east)) [LY0216083_om-el-araneb-east]
+- تمسة (Tmessah) [LY0216083_tmessah]
+- تربو وأم زوير (Trbou w om Zweir) [LY0216083_trbou-w-om-zweir]
+- زويلة (Zuwayla) [LY0216083_zuwayla]
+
+#### الشويريف (AlShwareef)
+
+Code: LY0216084, Coordinates: 29.979, 14.26
+
+Muhallas:
+- الشويريف (Alchuirif) [LY0216084_alchuirif]
+- الشويرف الشرقية (Alchuirif El charquia) [LY0216084_alchuirif-el-charquia]
+- الشويرف الغربية (Alchuirif El gharbia) [LY0216084_alchuirif-el-gharbia]
+
+#### الزنتان (Alzintan)
+
+Code: LY0216071, Coordinates: 31.93, 12.248
+
+Muhallas:
+- الغربية\الزنتان (Al gharbiyah / Al zintan) [LY0216071_al-gharbiyah-al-zintan]
+- الجنوبية الزنتان (Al janubiyah / Al zintan) [LY0216071_al-janubiyah-al-zintan]
+- القرية الغربية (Al karyah al gharbiyah) [LY0216071_al-karyah-al-gharbiyah]
+- القرية الشرقية (Al karyah al sharkiyah) [LY0216071_al-karyah-al-sharkiyah]
+- المركز\الزنتان (Al markaz / al zintan) [LY0216071_al-markaz-al-zintan]
+- الشرقية \الزنتان (Alsaharkiyah / Al zintan) [LY0216071_alsaharkiyah-al-zintan]
+- الشمالية \الزنتان (Ashamaliyah /Al zintan) [LY0216071_ashamaliyah-al-zintan]
+- فسانو (fsanu) [LY0216071_fsanu]
+- مزدة المركز (Muzzda al markaz) [LY0216071_muzzda-al-markaz]
+- طبقة (Tabka) [LY0216071_tabka]
+
+#### الرياينة (Ar Rayayna)
+
+Code: LY0216081, Coordinates: 31.995, 12.346
+
+Muhallas:
+- ابو حسين الشمالي (Abu Hussein Echamali) [LY0216081_abu-hussein-echamali]
+- ابو لجام (Abu Lijam) [LY0216081_abu-lijam]
+- العقيبة (Alaguiba) [LY0216081_alaguiba]
+- اولاد عبد العزيز (Aoulad Abdul Aziz) [LY0216081_aoulad-abdul-aziz]
+- اولاد بو حسين (Aoulad Abu Hussein) [LY0216081_aoulad-abu-hussein]
+- اولاد عامر (Aoulad Amer) [LY0216081_aoulad-amer]
+- اولاد عنان (Awlad Annan) [LY0216081_awlad-annan]
+- اولاد جابر (Awlad Jaber) [LY0216081_awlad-jaber]
+- اولاد ريان (Awlad Rayan) [LY0216081_awlad-rayan]
+- المنعة (El Aanaa) [LY0216081_el-aanaa]
+- الافاضل (El Afadhel) [LY0216081_el-afadhel]
+- العين \الرياينة (El Ain\ Riyaanh) [LY0216081_el-ain-riyaanh]
+- الحلالبة (El Allalba) [LY0216081_el-allalba]
+- الشرقية \الرياينة (EL Charquia\ Riyaanh) [LY0216081_el-charquia-riyaanh]
+- الغربية \الرياينة (El Gharbia\ Riyaanh) [LY0216081_el-gharbia-riyaanh]
+- المغالرية (El Maghaloriah) [LY0216081_el-maghaloriah]
+- الوسط \الرياينة (El ouassat \ Riyaanh) [LY0216081_el-ouassat-riyaanh]
+- القوايدة (EL Quouaiyda) [LY0216081_el-quouaiyda]
+
+#### الرحيبات (Ar Ruhaibat)
+
+Code: LY0216079, Coordinates: 31.763, 11.89
+
+Muhallas:
+- الوسطى (Al wosta) [LY0216079_al-wosta]
+- الشمالية (Ashamaliya) [LY0216079_ashamaliya]
+- امسين (Imsin) [LY0216079_imsin]
+- زملة (Zamla) [LY0216079_zamla]
+
+#### الرجبان (Ar Rujban)
+
+Code: LY0216077, Coordinates: 31.94, 12.091
+
+Muhallas:
+- الغربية (Al gharbiyah) [LY0216077_al-gharbiyah]
+- الوسطى (Al wosta) [LY0216077_al-wosta]
+- الشرقية (Asharkiyah) [LY0216077_asharkiyah]
+- قصر الحاج (Kassr Al Haj) [LY0216077_kassr-al-haj]
+
+#### غريان (Garyan)
+
+Code: LY0216075, Coordinates: 32.172, 13.021
+
+Muhallas:
+- ابو جعفر (Abu jafaar) [LY0216075_abu-jafaar]
+- ابوغيلان (Abu yaghlan) [LY0216075_abu-yaghlan]
+- ابوزيان (Abu zayan) [LY0216075_abu-zayan]
+- البحرية (Al bahriyah) [LY0216075_al-bahriyah]
+- البيضاء (Al baydha) [LY0216075_al-baydha]
+- البرج (Al burj) [LY0216075_al-burj]
+- البوصيري (Al busiri) [LY0216075_al-busiri]
+- الدياسير (Al dayasir) [LY0216075_al-dayasir]
+- الجعافرة (Al jaafira) [LY0216075_al-jaafira]
+- الجحيشة (Al jahisha) [LY0216075_al-jahisha]
+- الجنوب / ابو زيان (Al janub / Abu zayan) [LY0216075_al-janub-abu-zayan]
+- الكليبة (Al kaliba) [LY0216075_al-kaliba]
+- القصبة (Al kassbah) [LY0216075_al-kassbah]
+- القواسم (Al kawassim) [LY0216075_al-kawassim]
+- المغاربة (Al magharibah) [LY0216075_al-magharibah]
+- الرابطة الغربية (Al rabita Al gharbiyah) [LY0216075_al-rabita-al-gharbiyah]
+- الرابطة الشرقية (Al rabita Al sharkiyah) [LY0216075_al-rabita-al-sharkiyah]
+- الشيخ (Al shikh) [LY0216075_al-shikh]
+- الوسط  / ابو زيان (Al wasat / Abu zayan) [LY0216075_al-wasat-abu-zayan]
+- الوسط  / القواسم (Al wasatt/al kawassim) [LY0216075_al-wasattal-kawassim]
+- الوحدة (Al wihda) [LY0216075_al-wihda]
+- السواعدية (Assawaidiyah) [LY0216075_assawaidiyah]
+- اولاد بن يعقوب (Awlad bin yakub) [LY0216075_awlad-bin-yakub]
+- اولاد بريك (Awlad brik) [LY0216075_awlad-brik]
+- بني وزير (Bani wazir) [LY0216075_bani-wazir]
+- غوط الريح (ghut arrih) [LY0216075_ghut-arrih]
+- امسوفين (Imsufin) [LY0216075_imsufin]
+- انصير (Insirr) [LY0216075_insirr]
+- قطيس (Katiss) [LY0216075_katiss]
+- قباع (kbaa) [LY0216075_kbaa]
+- قماطة (Kmatah) [LY0216075_kmatah]
+- سيدي يعقوب (Sdi yakub) [LY0216075_sdi-yakub]
+- شعتان (Shaatan) [LY0216075_shaatan]
+- سيدي انطاط (Sidi antat) [LY0216075_sidi-antat]
+- سيدي اخليفة (Sidi Khalifa) [LY0216075_sidi-khalifa]
+- سيدي موسى (Sidi mussa) [LY0216075_sidi-mussa]
+- تغرنة (Taghirnah) [LY0216075_taghirnah]
+- تغسات (Taghsat) [LY0216075_taghsat]
+- اوسادن (Usaddin) [LY0216075_usaddin]
+- وادي الارباع (wadi al arbaa) [LY0216075_wadi-al-arbaa]
+
+#### قواليش (Gwalesh)
+
+Code: LY0216080, Coordinates: 31.997, 12.63
+
+Muhallas:
+- الغربية (EL  gharbia) [LY0216080_el-gharbia]
+- الشرقية (El charquia) [LY0216080_el-charquia]
+- شهداء (El chouhadaa) [LY0216080_el-chouhadaa]
+
+#### جادو (Jadu)
+
+Code: LY0216078, Coordinates: 31.953, 12.026
+
+Muhallas:
+- الشمالية (Ashamaliyah) [LY0216078_ashamaliyah]
+- الوسط \جادو (Jadu / Al wasat) [LY0216078_jadu-al-wasat]
+- القصبة \جادو (Jadu /Al kassbah) [LY0216078_jadu-al-kassbah]
+- الغربية \جادو (Jadu/ Al gharbiyah) [LY0216078_jadu-al-gharbiyah]
+- جماري (Jamari) [LY0216078_jamari]
+- جناون (Jinawn) [LY0216078_jinawn]
+- مزغورة (Mazghoura) [LY0216078_mazghoura]
+- مزو (mzu) [LY0216078_mzu]
+- المركز (Ql markaz) [LY0216078_ql-markaz]
+- رقرق (Rakrak) [LY0216078_rakrak]
+- شكشوك (Shakshuk) [LY0216078_shakshuk]
+- ترميصة (Tarmissah) [LY0216078_tarmissah]
+- تندباس (Tindbass) [LY0216078_tindbass]
+- تمزدة (Tmozdah) [LY0216078_tmozdah]
+- اوشباري (ushbari) [LY0216078_ushbari]
+- وفات (Wfatt) [LY0216078_wfatt]
+- يوجلين (Youjlin) [LY0216078_youjlin]
+
+#### ككلة (Kikla)
+
+Code: LY0216076, Coordinates: 32.069, 12.694
+
+Muhallas:
+- ابو ماضي (Abu Madhi) [LY0216076_abu-madhi]
+- العبيات (Al Abiyatt) [LY0216076_al-abiyatt]
+- العاقيب (Al Akib) [LY0216076_al-akib]
+- الغربية / ككلة (Al gharbiyah /kiklah) [LY0216076_al-gharbiyah-kiklah]
+- القواليش (Al kawalish) [LY0216076_al-kawalish]
+- الخشاربة (Al khasharibah) [LY0216076_al-khasharibah]
+- المعايفة (Al maayfah) [LY0216076_al-maayfah]
+- المزائدة (Al mazaydah) [LY0216076_al-mazaydah]
+- العموريين (Al umuriyin) [LY0216076_al-umuriyin]
+- الوادي / ككلة (Al wadi / kiklah) [LY0216076_al-wadi-kiklah]
+- الوسط / ككلة (Al wasat / kiklah) [LY0216076_al-wasat-kiklah]
+- الشمالية / ككلة (Ashamaliyah / kiklah) [LY0216076_ashamaliyah-kiklah]
+- السوادنة (Assudanah) [LY0216076_assudanah]
+- أولاد عبدالمولي (Awlad Abd Al ;ulah) [LY0216076_awlad-abd-al-ulah]
+- أولاد علي (Awlad ali) [LY0216076_awlad-ali]
+- أولاد بوزيري (Awlad buziri) [LY0216076_awlad-buziri]
+- أولاد عيسي (Awlad issa) [LY0216076_awlad-issa]
+- أولاد نعم (Awlad naam) [LY0216076_awlad-naam]
+- أولاد سعيد (Awlad said) [LY0216076_awlad-said]
+- أولاد يوسف (Awlad yussuf) [LY0216076_awlad-yussuf]
+- امزير (Imzirr) [LY0216076_imzirr]
+- انزو (Inzu) [LY0216076_inzu]
+- جحيش (Jahish) [LY0216076_jahish]
+- جارفت (Jarift) [LY0216076_jarift]
+- خزور (Khazur) [LY0216076_khazur]
+- تكبال (Tikbal) [LY0216076_tikbal]
+
+#### مزدة (Mizdah)
+
+Code: LY0216085, Coordinates: 31.447, 12.981
+
+Muhallas:
+- ابو غرة (Abu gharah) [LY0216085_abu-gharah]
+- بني بدر (Bani Badr) [LY0216085_bani-badr]
+- حي ابي سبطة (El hay abi sabta) [LY0216085_el-hay-abi-sabta]
+- فسانو (Vsano) [LY0216085_vsano]
+
+#### نسمة (Nasmah)
+
+Code: LY0216070, Coordinates: 31.392, 13.328
+
+Muhallas:
+- المكمورة (Al makmura) [LY0216070_al-makmura]
+- نسمة المركز (Nesmit Al markaz) [LY0216070_nesmit-al-markaz]
+- راس الطبل (Ras Tabl) [LY0216070_ras-tabl]
+
+#### يفرن (Yefren)
+
+Code: LY0216074, Coordinates: 32.064, 12.528
+
+Muhallas:
+- العوينية (Al Awiniyah) [LY0216074_al-awiniyah]
+- البخابخة (Al Bakhabikha) [LY0216074_al-bakhabikha]
+- الجديدة (Al jadida) [LY0216074_al-jadida]
+- القصير (Al Kassir) [LY0216074_al-kassir]
+- القصر (Al kassr) [LY0216074_al-kassr]
+- القردين (Al kirdayn) [LY0216074_al-kirdayn]
+- المركز (Al markaz) [LY0216074_al-markaz]
+- الشقارنة (Ashakarinah) [LY0216074_ashakarinah]
+- الشمالية / يفرن (Ashamaliyah / Yafrin) [LY0216074_ashamaliyah-yafrin]
+- ات معان (Att maan) [LY0216074_att-maan]
+- ات مشوشة (Att machucha) [LY0216074_att-machucha]
+- اولاد عطية (Awlad Attiyah) [LY0216074_awlad-attiyah]
+- اولاد يحيى (Awlad yahya) [LY0216074_awlad-yahya]
+- الزاوية (Azzawiyah) [LY0216074_azzawiyah]
+- تاغمة (Taghma) [LY0216074_taghma]
+- تاقريست (Takrisst) [LY0216074_takrisst]
+- تاز مريت (Tazzmrit) [LY0216074_tazzmrit]
+
+### الجفارة (Aljfara)
+
+Code: LY0212, Coordinates: 32.559, 13.07
+Baladiyas: 10, Muhallas: 83
+
+#### العزيزية (Al Aziziyah)
+
+Code: LY0212054, Coordinates: 32.533, 13.018
+
+Muhallas:
+- العامرية (Al Amriyah) [LY0212054_al-amriyah]
+- البئر الجديد (Al bir al jadid) [LY0212054_al-bir-al-jadid]
+- الغربية (Al gharibah) [LY0212054_al-gharibah]
+- الهيرة (Al hira) [LY0212054_al-hira]
+- الساعدية (Al saidiyah) [LY0212054_al-saidiyah]
+- الشرقية (Al sharkiyah) [LY0212054_al-sharkiyah]
+- اليرموك (Al yurmuk) [LY0212054_al-yurmuk]
+
+#### الماية (Al Mayah)
+
+Code: LY0212055, Coordinates: 32.792, 12.885
+
+Muhallas:
+- المعمورة (Al maamura) [LY0212055_al-maamura]
+- الماية (Al maya) [LY0212055_al-maya]
+- الطينة (Al tina) [LY0212055_al-tina]
+- الطويبية (Al twibiyah) [LY0212055_al-twibiyah]
+- قرقوزة (Karkuza) [LY0212055_karkuza]
+
+#### الزهراء (Az Zahrah)
+
+Code: LY0212056, Coordinates: 32.678, 12.872
+
+Muhallas:
+- الحاثة (Al hatha) [LY0212056_al-hatha]
+- الحاثة الجنوبية (Al hatha al janubiyah) [LY0212056_al-hatha-al-janubiyah]
+- الجليدة (Al jalida) [LY0212056_al-jalida]
+- الزهراء الغربية (Al zahra al gharbiyah) [LY0212056_al-zahra-al-gharbiyah]
+- الزهراء الوسطى (Al zahra al wosta) [LY0212056_al-zahra-al-wosta]
+- الناصرية (Annasiriyah) [LY0212056_annasiriyah]
+- الناصرية المركز (Annasiriyah al markaz) [LY0212056_annasiriyah-al-markaz]
+- الزهراء الجنوبية (Azaahra algharbiya) [LY0212056_azaahra-algharbiya]
+- الزهراء (Azzahra) [LY0212056_azzahra]
+- الزهراء الشرقية (Azzahra asharkiyah) [LY0212056_azzahra-asharkiyah]
+- الزيات (Azzayat) [LY0212056_azzayat]
+- بئر ابو نجيم (Bir Abu Najim) [LY0212056_bir-abu-najim]
+- بئر الحاج (Bir al haj) [LY0212056_bir-al-haj]
+- بئر بن سالم (Bir bin salim) [LY0212056_bir-bin-salim]
+- جمال عبد الناصر (Jamal Abd  Nasir) [LY0212056_jamal-abd-nasir]
+
+#### السبيعة (Espiaa)
+
+Code: LY0212051, Coordinates: 32.537, 13.177
+
+Muhallas:
+- أبو عرقوب (Abu arkub) [LY0212051_abu-arkub]
+- الأنوار (al anwar) [LY0212051_al-anwar]
+- أولاد أحمد (awlad ahmad) [LY0212051_awlad-ahmad]
+- اولاد ابو عائشة (Awlad bu Aisha) [LY0212051_awlad-bu-aisha]
+- أولاد مرغم (Awlad margham) [LY0212051_awlad-margham]
+- بني عطية (Bani attiyah) [LY0212051_bani-attiyah]
+
+#### جنزور (Janzour)
+
+Code: LY0212053, Coordinates: 32.826, 13.026
+
+Muhallas:
+- الحشان (Al hashan) [LY0212053_al-hashan]
+- السراج (Assaraj) [LY0212053_assaraj]
+- انجيله (Injilah) [LY0212053_injilah]
+- محلة جنزور الغربيه (Jinzur al gharbiyah) [LY0212053_jinzur-al-gharbiyah]
+- جنزور  المركز (Jinzur al markaz) [LY0212053_jinzur-al-markaz]
+- جنزور الشرقيه (Jinzur al sharkiyah) [LY0212053_jinzur-al-sharkiyah]
+- جنزور الوسط (Jinzur al wasat) [LY0212053_jinzur-al-wasat]
+- صياد (Sayad) [LY0212053_sayad]
+- محلة شهداء عبدالجليل (Shuhadaa Abd jlil) [LY0212053_shuhadaa-abd-jlil]
+- سيدي عبد اللطيف (Sidi Abd latif) [LY0212053_sidi-abd-latif]
+
+#### مشاشية (Mashashiya)
+
+Code: LY0212057, Coordinates: 31.978, 12.481
+
+Muhallas:
+- العوينية (El Aouina) [LY0212057_el-aouina]
+- عومر (Oumar) [LY0212057_oumar]
+- زاوية الباقور (Zawiyah Albacour) [LY0212057_zawiyah-albacour]
+
+#### قصر بن غشير (Qasr Bin Ghashir)
+
+Code: LY0212050, Coordinates: 32.682, 13.183
+
+Muhallas:
+- العوانين (al awanin) [LY0212050_al-awanin]
+- المطار (Al matar) [LY0212050_al-matar]
+- بئر التوته (Bir attutah) [LY0212050_bir-attutah]
+- خويلد (Khwilid) [LY0212050_khwilid]
+- ردود الزاوية (Rudud azzawiyah) [LY0212050_rudud-azzawiyah]
+- سوق السبت (suk assabt) [LY0212050_suk-assabt]
+
+#### سواني بن آدم (Sawani Bin Adam)
+
+Code: LY0212052, Coordinates: 32.713, 13.067
+
+Muhallas:
+- العمائم (al amaim) [LY0212052_al-amaim]
+- الأصفاح (Al asfah) [LY0212052_al-asfah]
+- الكريمية الغربية (Al karima al gharibah) [LY0212052_al-karima-al-gharibah]
+- المياين (Al mayamin) [LY0212052_al-mayamin]
+- النجيلة (Al najila) [LY0212052_al-najila]
+- السهله (Assahla) [LY0212052_assahla]
+- السواني المركز (assawani al markaz) [LY0212052_assawani-al-markaz]
+- السواني الشرقية (Assawani asharkiyah) [LY0212052_assawani-asharkiyah]
+- أولاد صالح (Awlad salih) [LY0212052_awlad-salih]
+- غوط أبو ساق (Ghut Abu sak) [LY0212052_ghut-abu-sak]
+- انجيله الوسط (In jlah al wasat) [LY0212052_in-jlah-al-wasat]
+- انجيله الغربية (Injilah al gharbiyah) [LY0212052_injilah-al-gharbiyah]
+- جامع التوغار (Jami al tughar) [LY0212052_jami-al-tughar]
+- زيتون المائدة (Zaitun al maida) [LY0212052_zaitun-al-maida]
+
+#### سيدي السايح (Sidi al Saeh)
+
+Code: LY0212048, Coordinates: 32.561, 13.254
+
+Muhallas:
+- أبوعائشة (Abu aisha) [LY0212048_abu-aisha]
+- الغلاليه (Al ghalaliyah) [LY0212048_al-ghalaliyah]
+- السوق (Alsouq) [LY0212048_alsouq]
+- السايح الوسط (Assayih al wasat) [LY0212048_assayih-al-wasat]
+- السائح المركز (Assayih Almarkaz) [LY0212048_assayih-almarkaz]
+- بئر ذياب (Bir dhiab) [LY0212048_bir-dhiab]
+- بئر الطوبه (Bir tuba) [LY0212048_bir-tuba]
+
+#### سوق الخميس (Suq al Khamis)
+
+Code: LY0212049, Coordinates: 32.528, 13.22
+
+Muhallas:
+- الجوابر (Al jawabir) [LY0212049_al-jawabir]
+- الخشايده (Al khashaida) [LY0212049_al-khashaida]
+- الستوت (Al stut) [LY0212049_al-stut]
+- اولاد حسين (Awlad hussein) [LY0212049_awlad-hussein]
+- اولاد زايد (Awlad zayid) [LY0212049_awlad-zayid]
+- بالريش (Birrish) [LY0212049_birrish]
+- امسيحل (Imsihil) [LY0212049_imsihil]
+- سيدي الجيلاني (Sidi al jilani) [LY0212049_sidi-al-jilani]
+- سيدي جابر (Sidi Jaber) [LY0212049_sidi-jaber]
+- سوق الخميس (Suq al Khamis) [LY0212049_suq-al-khamis]
+
+### المرقب (Almargeb)
+
+Code: LY0210, Coordinates: 32.406, 13.855
+Baladiyas: 6, Muhallas: 123
+
+#### الخمس (Al Khums)
+
+Code: LY0210037, Coordinates: 32.652, 14.268
+
+Muhallas:
+- البلدية (Al baladiah) [LY0210037_al-baladiah]
+- المعقولة (Al maakoula) [LY0210037_al-maakoula]
+- المرقب (Al markab) [LY0210037_al-markab]
+- الجحاوات (Aljuhaoat) [LY0210037_aljuhaoat]
+- أولاد خليفة (Aouled Khalifa) [LY0210037_aouled-khalifa]
+- بن جحا (Bani Juha) [LY0210037_bani-juha]
+- سيلين (Celine) [LY0210037_celine]
+- غنيمة (Ghaneema) [LY0210037_ghaneema]
+- كعام (Kaam) [LY0210037_kaam]
+- لبدة (Labda) [LY0210037_labda]
+- الوادي / الخمس (Ouedi / khoms) [LY0210037_ouedi-khoms]
+- بندار (Pindar) [LY0210037_pindar]
+- قوقاص (Qoukas) [LY0210037_qoukas]
+- رأس الحمام (Ras hamam) [LY0210037_ras-hamam]
+- الساحل (Sahel) [LY0210037_sahel]
+
+#### القره بولي (Garaboli)
+
+Code: LY0210040, Coordinates: 32.743, 13.713
+
+Muhallas:
+- العاطية (Al attiyah) [LY0210040_al-attiyah]
+- الخوالق (Al khawalik) [LY0210040_al-khawalik]
+- الكرواع (Al kirwaa) [LY0210040_al-kirwaa]
+- الكراوة (Al krawa) [LY0210040_al-krawa]
+- القويعة (Al kwiaa) [LY0210040_al-kwiaa]
+- المرواج (Al mirwej) [LY0210040_al-mirwej]
+- الرواجح (Arawajih) [LY0210040_arawajih]
+- الشرقية (Asharkiyah) [LY0210040_asharkiyah]
+
+#### مسلاتة (Msallata)
+
+Code: LY0210038, Coordinates: 32.58, 14.042
+
+Muhallas:
+- الأشراف ودانة (Achraf Oudana) [LY0210038_achraf-oudana]
+- البواعيش (Al bawaish) [LY0210038_al-bawaish]
+- الشباعنة (Al chaabanah) [LY0210038_al-chaabanah]
+- الشعافين (Al chaafin) [LY0210038_al-chaafin]
+- الدوكالي (Al dukali) [LY0210038_al-dukali]
+- الفاسي (Al fassi) [LY0210038_al-fassi]
+- الغرارات (Al ghararat) [LY0210038_al-ghararat]
+- الجبارنة (Al jabarinah) [LY0210038_al-jabarinah]
+- القليل (Al kalil) [LY0210038_al-kalil]
+- القطارة (Al ktara) [LY0210038_al-ktara]
+- الكوارغلية (Al kuargliah) [LY0210038_al-kuargliah]
+- المعطن (Al maatin) [LY0210038_al-maatin]
+- المسيد (Al massid) [LY0210038_al-massid]
+- أولاد إرحومة (Aoulad Arhoumah) [LY0210038_aoulad-arhoumah]
+- أولاد امحمد (Awlad imhamad) [LY0210038_awlad-imhamad]
+- بني ليث (Bani Laith) [LY0210038_bani-laith]
+- بني مسلم (Bani Muslim) [LY0210038_bani-muslim]
+- البركات (Barakat) [LY0210038_barakat]
+- بن ناصر (Bin nasir) [LY0210038_bin-nasir]
+- الشرف (Charaf) [LY0210038_charaf]
+- سم الديس الجبل (CM Dees El jabal) [LY0210038_cm-dees-el-jabal]
+- الفواتير (El fawatir) [LY0210038_el-fawatir]
+- الجموع (EL jmoua) [LY0210038_el-jmoua]
+- الوادي (El Ouedi) [LY0210038_el-ouedi]
+- السوق (Essouq) [LY0210038_essouq]
+- القلعة (Kalaa) [LY0210038_kalaa]
+- قصر الجديد (Kassr al jadid) [LY0210038_kassr-al-jadid]
+- قصر سم الديس (Kassr sim addis) [LY0210038_kassr-sim-addis]
+- الخشش (Kchch) [LY0210038_kchch]
+- الخزان (Khazan) [LY0210038_khazan]
+- لواته (Loatah) [LY0210038_loatah]
+- مراد (Murad) [LY0210038_murad]
+- أولاد حامد (Ouled Hamid) [LY0210038_ouled-hamid]
+- سم الديس (Sim Addis) [LY0210038_sim-addis]
+- سيندارة (Sindarah) [LY0210038_sindarah]
+- السوادنية (Sudania) [LY0210038_sudania]
+- الطياش (Taiash) [LY0210038_taiash]
+- وادي أوعينى (Wadi uiini) [LY0210038_wadi-uiini]
+- زعفران (Zaafran) [LY0210038_zaafran]
+- زاوية السماح (Zawiyat assamah) [LY0210038_zawiyat-assamah]
+- زاوية سيدي عطية (Zawiyat sidi attiyah) [LY0210038_zawiyat-sidi-attiyah]
+
+#### قصر الأخيار (Qasr Al Akhyar)
+
+Code: LY0210039, Coordinates: 32.697, 13.846
+
+Muhallas:
+- العلوص (Al aalus) [LY0210039_al-aalus]
+- الاخيار الغربية (Al akhyar al gharbiyah) [LY0210039_al-akhyar-al-gharbiyah]
+- الخضراء (Al khadraa) [LY0210039_al-khadraa]
+- الجبل (Aljabal) [LY0210039_aljabal]
+- الجزيرة (Aljazira) [LY0210039_aljazira]
+- الشط الغربية (Alshat Algharbiya) [LY0210039_alshat-algharbiya]
+- الشط الشرقية (Alshat Alsharqiya) [LY0210039_alshat-alsharqiya]
+- الثمانين (Althamanin) [LY0210039_althamanin]
+- الشط (Ashatt) [LY0210039_ashatt]
+- قصر الاخيار الجنوبية (Kassr al akhyar al janubiyah) [LY0210039_kassr-al-akhyar-al-janubiyah]
+- قصر الاخيار المركز (Kassr al akhyar al markaz) [LY0210039_kassr-al-akhyar-al-markaz]
+- قماطة (Kmatah) [LY0210039_kmatah]
+- سيدي عمير (Sidi amir) [LY0210039_sidi-amir]
+
+#### سوق الجمعة (Suq al Jumah)
+
+Code: LY0210042, Coordinates: 32.262, 13.376
+
+Muhallas:
+- الفتح (Al fath) [LY0210042_al-fath]
+- الغرارات (Al ghararat) [LY0210042_al-ghararat]
+- الهاني (Al hani) [LY0210042_al-hani]
+- الحارات (Al harat) [LY0210042_al-harat]
+- الحارتي (Al harti) [LY0210042_al-harti]
+- الحشان (Al hashan) [LY0210042_al-hashan]
+- الجلاء (Al jalaa) [LY0210042_al-jalaa]
+- الجهاد (Al jihad) [LY0210042_al-jihad]
+- المجد (Al majd) [LY0210042_al-majd]
+- المرغني (Al marghni) [LY0210042_al-marghni]
+- النصر (Annasr) [LY0210042_annasr]
+- عرادة (Arada) [LY0210042_arada]
+- الساحل (Assahil) [LY0210042_assahil]
+- فوز زناتة (Fuz znatah) [LY0210042_fuz-znatah]
+- عقبة بن نافع (Okba bin nafaa) [LY0210042_okba-bin-nafaa]
+- رأس حسن (Ras hasan) [LY0210042_ras-hasan]
+- شرفة الملاحة (Shurfat al milaha) [LY0210042_shurfat-al-milaha]
+- سيدي ابو غرارة (Sidi abu gharara) [LY0210042_sidi-abu-gharara]
+- عمر بن العاص (Umar bin al aas) [LY0210042_umar-bin-al-aas]
+- وريمه (Warimah) [LY0210042_warimah]
+- زناتة (Znatah) [LY0210042_znatah]
+
+#### ترهونة (Tarhuna)
+
+Code: LY0210041, Coordinates: 32.437, 13.64
+
+Muhallas:
+- أبيار مجي (Abyar maji) [LY0210041_abyar-maji]
+- الداوون (Adaunn) [LY0210041_adaunn]
+- الاكوام (Al akwam) [LY0210041_al-akwam]
+- الفرجان (Al firjan) [LY0210041_al-firjan]
+- الجنوبية سيدي الصيد (Al janubiyah /sidi Assid) [LY0210041_al-janubiyah-sidi-assid]
+- القصيعة (Al kasiaa) [LY0210041_al-kasiaa]
+- الخضراء (Al khadraa) [LY0210041_al-khadraa]
+- الشقيقة (Ashakika) [LY0210041_ashakika]
+- الشمالية سيدي الصيد (Ashamaliyah / sidi assid) [LY0210041_ashamaliyah-sidi-assid]
+- الشرشارة (Asharshara) [LY0210041_asharshara]
+- الشويرف (Ashwirif) [LY0210041_ashwirif]
+- الساقية و الوادي (Assakiyah wal wadi) [LY0210041_assakiyah-wal-wadi]
+- اولادعلي (Awlad ali) [LY0210041_awlad-ali]
+- بئر معتوق (Bir maatuk) [LY0210041_bir-maatuk]
+- دوغة (Dugha) [LY0210041_dugha]
+- فم ملغة (Fum malgha) [LY0210041_fum-malgha]
+- جبل معروف (Jabal maaruf) [LY0210041_jabal-maaruf]
+- سيدي احميد (Sidi Ahmid) [LY0210041_sidi-ahmid]
+- سيدي الصيد (Sidi Assid) [LY0210041_sidi-assid]
+- سيدي معمر (Sidi maamar) [LY0210041_sidi-maamar]
+- سوق الاحد (Suk al ahad) [LY0210041_suk-al-ahad]
+- سوق الجمعة (Suk al jumuaa) [LY0210041_suk-al-jumuaa]
+- ترغلات (Targhlat) [LY0210041_targhlat]
+- ترهونة المدينة (Tarhuna al madina) [LY0210041_tarhuna-al-madina]
+- ترغت (Tirghit) [LY0210041_tirghit]
+
+### الزاوية (Azzawya)
+
+Code: LY0213, Coordinates: 32.497, 12.532
+Baladiyas: 5, Muhallas: 58
+
+#### الزاوية (Az Zawiyah)
+
+Code: LY0213058, Coordinates: 32.763, 12.726
+
+Muhallas:
+- الفاسي (Al fasi) [LY0213058_al-fasi]
+- الحاج عبيد (Al haj Abid) [LY0213058_al-haj-abid]
+- الحي القديم (Al hay al kadim) [LY0213058_al-hay-al-kadim]
+- المقطع (Al maktaa) [LY0213058_al-maktaa]
+- العوزية (Al uziyah) [LY0213058_al-uziyah]
+- الولاني (Al walani) [LY0213058_al-walani]
+- الشرفاء (Ashurafaa) [LY0213058_ashurafaa]
+- السيدة زينب (Assaida zinab) [LY0213058_assaida-zinab]
+- السمريات (Assamariyat) [LY0213058_assamariyat]
+- الزاويةالمدينة (Azzawiyah al madina) [LY0213058_azzawiyah-al-madina]
+- الزاوية الشرقية (Azzawiyah asharkiyah) [LY0213058_azzawiyah-asharkiyah]
+- بحر السماح (Bahr assamah) [LY0213058_bahr-assamah]
+- بئر معمر (Ber Mouammar) [LY0213058_ber-mouammar]
+- بن سباع (Bin sbaa) [LY0213058_bin-sbaa]
+- بئر بن حسن (Bir bin hssin) [LY0213058_bir-bin-hssin]
+- ضئ الهلال (dhaa al hilal) [LY0213058_dhaa-al-hilal]
+- ديلة (Dila) [LY0213058_dila]
+- جامع الحاجة (jami al haja) [LY0213058_jami-al-haja]
+- جامع القمودي (Jami al kmudi) [LY0213058_jami-al-kmudi]
+- جود دائم (Ju daim) [LY0213058_ju-daim]
+- سيدي عيسى (Sidi issa) [LY0213058_sidi-issa]
+- سيدي نصر (Sidi nasr) [LY0213058_sidi-nasr]
+- ترفاس (Tirfass) [LY0213058_tirfass]
+- وسط الزاوية (Wasat Az Zawiah) [LY0213058_wasat-az-zawiah]
+
+#### غرب الزاوية (Gharb Al Zawiya)
+
+Code: LY0213100, Coordinates: 32.767, 12.626
+
+Muhallas:
+- ابوعيس – الصابرية (Abu Issa - Sabriyah) [LY0213100_abu-issa---sabriyah]
+- الحرشة (Al harcha) [LY0213100_al-harcha]
+- الخضراء (Al khadhra) [LY0213100_al-khadhra]
+- الرابطة (Al rabita) [LY0213100_al-rabita]
+- المطردالشرقية (Almatard al charquia) [LY0213100_almatard-al-charquia]
+- العموري (Amory) [LY0213100_amory]
+- المطرد (Matrad) [LY0213100_matrad]
+- الراقوبة (Ragouba) [LY0213100_ragouba]
+- الصابرية \الشرقية (Sabriya  charquia) [LY0213100_sabriya-charquia]
+- الصابرية \الغربية (Sabriyah gharbia) [LY0213100_sabriyah-gharbia]
+- الطيانية (Taianiah) [LY0213100_taianiah]
+
+#### الزاوية جنوب (South Zawiyah)
+
+Code: LY0213102, Coordinates: 32.312, 12.57
+
+Muhallas:
+- بن شعيب (Bin Shoaib) [LY0213102_bin-shoaib]
+- بئر الغنم الشرقية (Bir al-Ghanam el charquia) [LY0213102_bir-al-ghanam-el-charquia]
+- بير الغانم (Bir Ghanem) [LY0213102_bir-ghanem]
+- شعاليل (Chaalil) [LY0213102_chaalil]
+- شلغوذة (Chalghoutha) [LY0213102_chalghoutha]
+- شهداء مداكم (Chouhadaa Mdakm) [LY0213102_chouhadaa-mdakm]
+- قرية ناصر (Nasser el karia) [LY0213102_nasser-el-karia]
+- الزاوية الجنوبية (Zawiyah el janoubia) [LY0213102_zawiyah-el-janoubia]
+
+#### صرمان (Surman)
+
+Code: LY0213059, Coordinates: 32.758, 12.573
+
+Muhallas:
+- ابي الريش (Abi al rish) [LY0213059_abi-al-rish]
+- ابو هلال (Abu hilal) [LY0213059_abu-hilal]
+- العين (Al ain) [LY0213059_al-ain]
+- الشاطئ (Ashati) [LY0213059_ashati]
+- مخلوف (Makhluf) [LY0213059_makhluf]
+- عطاف (Utaf) [LY0213059_utaf]
+- زكري (Zikri) [LY0213059_zikri]
+
+#### ظاهر الجبل (Thaher Al Jabal)
+
+Code: LY0213104, Coordinates: 32.633, 12.555
+
+Muhallas:
+- الغنايمة (Aghanayamh) [LY0213104_aghanayamh]
+- الرومية (AL Roumia) [LY0213104_al-roumia]
+- الزرقان (Al zarqan) [LY0213104_al-zarqan]
+- الخلايفة (Alkhalayfa) [LY0213104_alkhalayfa]
+- الطهر (El Tahr) [LY0213104_el-tahr]
+- ام الجرسان (Um Jersan) [LY0213104_um-jersan]
+- وامس (Wames) [LY0213104_wames]
+- الظاهر/يفرن (Zahir / Yafran) [LY0213104_zahir-yafran]
+
+### مصراته (Misrata)
+
+Code: LY0214, Coordinates: 31.461, 14.563
+Baladiyas: 4, Muhallas: 63
+
+#### بني وليد (Bani Waled)
+
+Code: LY0214063, Coordinates: 31.757, 13.995
+
+Muhallas:
+- ابو عمود (Abu amud) [LY0214063_abu-amud]
+- ابونجرة (Abu najra) [LY0214063_abu-najra]
+- ابوراس (Abu rass) [LY0214063_abu-rass]
+- ابوراوي (Abu rawi) [LY0214063_abu-rawi]
+- البلدية (Al baladiyah) [LY0214063_al-baladiyah]
+- الظهرة (Al dhuhra) [LY0214063_al-dhuhra]
+- الخرماني (Al khurmani) [LY0214063_al-khurmani]
+- المربوعة (Al marbuaa) [LY0214063_al-marbuaa]
+- الثنية البيضاء (Al thanya al baydha) [LY0214063_al-thanya-al-baydha]
+- الوحدة (Al wihda) [LY0214063_al-wihda]
+- السند (Assind) [LY0214063_assind]
+- اشميخ (Ishmikh) [LY0214063_ishmikh]
+- ميمون (Mimun) [LY0214063_mimun]
+- سوف الجين (Suf al jin) [LY0214063_suf-al-jin]
+- تيناي الوادي (Tinay Al wadi) [LY0214063_tinay-al-wadi]
+
+#### مصراتة (Misratah)
+
+Code: LY0214060, Coordinates: 31.978, 12.481
+
+Muhallas:
+- ابو روية (Abu rawiyah) [LY0214060_abu-rawiyah]
+- ابو شعيرة (Abu shaira) [LY0214060_abu-shaira]
+- الدافنية / مصراتة (Al dafiniyah /misratah) [LY0214060_al-dafiniyah-misratah]
+- الغيران (Al ghiran) [LY0214060_al-ghiran]
+- الجزيرة (Al jazira) [LY0214060_al-jazira]
+- الكراريم (AL kararim) [LY0214060_al-kararim]
+- الخروبة (Al kharruba) [LY0214060_al-kharruba]
+- القوشي (Al kushi) [LY0214060_al-kushi]
+- المحجوب (Al mahjub) [LY0214060_al-mahjub]
+- المرسي (Al marsa) [LY0214060_al-marsa]
+- الرميلة (Al ramila) [LY0214060_al-ramila]
+- الرويسات (Arrwisat) [LY0214060_arrwisat]
+- الزروق (Azzaruk) [LY0214060_azzaruk]
+- غزوان (Ghazuwan) [LY0214060_ghazuwan]
+- كرزازة (Karzazah) [LY0214060_karzazah]
+- قصر احمد (Kassr ahmad) [LY0214060_kassr-ahmad]
+- مقاس (makass) [LY0214060_makass]
+- راس الماجل (Rass al magil) [LY0214060_rass-al-magil]
+- راس عمار (Rass Ammar) [LY0214060_rass-ammar]
+- راس التوتة (Rass attuta) [LY0214060_rass-attuta]
+- راس فريدغ (Rass fridhigh) [LY0214060_rass-fridhigh]
+- سيدي امبارك (Sidi Imbarak) [LY0214060_sidi-imbarak]
+- طمينة (Taminah) [LY0214060_taminah]
+- وادي الازرق (Wadi al Azrak) [LY0214060_wadi-al-azrak]
+
+#### تاورغاء (Tawergha)
+
+Code: LY0214061, Coordinates: 32.02, 15.05
+
+Muhallas:
+- تاورغاء (Tawergha) [LY0214061_tawergha]
+
+#### زليتن (Zliten)
+
+Code: LY0214062, Coordinates: 32.468, 14.566
+
+Muhallas:
+- ابوجريدة (Abu jridah) [LY0214062_abu-jridah]
+- ابو رقية (Abu rkaya) [LY0214062_abu-rkaya]
+- البازة (Al baza) [LY0214062_al-baza]
+- الدافنية / زليتن (Al dafiniyah / zlitan) [LY0214062_al-dafiniyah-zlitan]
+- الظهير ة (Al dhahira) [LY0214062_al-dhahira]
+- الغويلات (Al ghwilat) [LY0214062_al-ghwilat]
+- الجهاد (Al jihad) [LY0214062_al-jihad]
+- القاعة (Al kaa) [LY0214062_al-kaa]
+- القصبة (Al Kassbah) [LY0214062_al-kassbah]
+- القزاحية (Al kuzahiyah) [LY0214062_al-kuzahiyah]
+- المنطرحة (Al muntarihah) [LY0214062_al-muntarihah]
+- الشيخ (Al shikh) [LY0214062_al-shikh]
+- المنحرجة (AlMinherja) [LY0214062_alminherja]
+- السبعة (Essipaa) [LY0214062_essipaa]
+- ادواو (Idwaw) [LY0214062_idwaw]
+- ازدو الشمالية (Izdu ashamaliyah) [LY0214062_izdu-ashamaliyah]
+- ازدو الجنوبية (izdu ashamaliyah (south)) [LY0214062_izdu-ashamaliyah-south]
+- كعام / زليتن (Kaam /zlitan) [LY0214062_kaam-zlitan]
+- كادوش (Kadush) [LY0214062_kadush]
+- ماجر (Majir) [LY0214062_majir]
+- مغر غرين (Mughr ghrin) [LY0214062_mughr-ghrin]
+- سوق الجمعة (Suq al Jumah) [LY0214062_suq-al-jumah]
+- ازدو الجنوبية [LY0214062_]
+
+### نالوت (Nalut)
+
+Code: LY0209, Coordinates: 30.598, 11.024
+Baladiyas: 8, Muhallas: 62
+
+#### الحرابة (Al Harabah)
+
+Code: LY0209030, Coordinates: 31.774, 11.544
+
+Muhallas:
+- الجوش (Al joch) [LY0209030_al-joch]
+- ابقيقيلة (Bakiqilah) [LY0209030_bakiqilah]
+- بقالة (Bkala) [LY0209030_bkala]
+- الشرقية \الحرابة (charquia Haraba) [LY0209030_charquia-haraba]
+- دارنة (Darnah) [LY0209030_darnah]
+- المركز (El markaz) [LY0209030_el-markaz]
+- جريجين (Griguin) [LY0209030_griguin]
+- الحرابة الغربية (Haraba el gharbia) [LY0209030_haraba-el-gharbia]
+- المنشية (Mansheya) [LY0209030_mansheya]
+- مرقس (Markas) [LY0209030_markas]
+- نفات (Nafat) [LY0209030_nafat]
+- الوسط \الحرابة (Oust haraba) [LY0209030_oust-haraba]
+- الطهر (Tahr) [LY0209030_tahr]
+- تمزين (Tamzine) [LY0209030_tamzine]
+- تنزغت (Tensgt) [LY0209030_tensgt]
+- ام صفار (Um sfar) [LY0209030_um-sfar]
+
+#### الحوامد (Al Hawamid)
+
+Code: LY0209032, Coordinates: 31.975, 11.162
+
+Muhallas:
+- الجوش (Aljoch) [LY0209032_aljoch]
+- الحوامد (El Houamed) [LY0209032_el-houamed]
+
+#### باطن الجبل (Baten Al Jabal)
+
+Code: LY0209036, Coordinates: 32.032, 11.521
+
+Muhallas:
+- اولاد طالب (Aoulad talab) [LY0209036_aoulad-talab]
+- بدر (Badr) [LY0209036_badr]
+- ظهرة الماجن (Dhahret El Majen) [LY0209036_dhahret-el-majen]
+- اولاد احمد (Ouled Ahmed) [LY0209036_ouled-ahmed]
+- اولاد سلام (Ouled Sellam) [LY0209036_ouled-sellam]
+- اولاد شراد (Ouled Sharrad) [LY0209036_ouled-sharrad]
+- قصر الوطية (Quasr Wattayah) [LY0209036_quasr-wattayah]
+- تندميرة الشمالية (Tendmirh El Chamalia) [LY0209036_tendmirh-el-chamalia]
+- تيجي (Tigi) [LY0209036_tigi]
+- طمزرين الهمايلة (Tmazrin Alhmaylah) [LY0209036_tmazrin-alhmaylah]
+- زقزاق (Zakzak) [LY0209036_zakzak]
+
+#### درج (Dirj)
+
+Code: LY0209035, Coordinates: 30.164, 10.459
+
+Muhallas:
+- الشعواء (Al Chawaa) [LY0209035_al-chawaa]
+- أوال (Awal) [LY0209035_awal]
+- بنغستان (Bangestan) [LY0209035_bangestan]
+- درج (Dirj) [LY0209035_dirj]
+- ماترس (Mattress) [LY0209035_mattress]
+- نقطة (Nokta) [LY0209035_nokta]
+- سيناون (Sinaon) [LY0209035_sinaon]
+
+#### غدامس (Gadamis)
+
+Code: LY0209029, Coordinates: 30.126, 9.49
+
+Muhallas:
+- افوغاس (Aafogas) [LY0209029_aafogas]
+- وليد (Waleed) [LY0209029_waleed]
+- وازيت (wasit) [LY0209029_wasit]
+
+#### كاباو (Kabaw)
+
+Code: LY0209031, Coordinates: 31.846, 11.341
+
+Muhallas:
+- الجديدة (Al jadida) [LY0209031_al-jadida]
+- القديمة (Al kadima) [LY0209031_al-kadima]
+- كاباو (Capao) [LY0209031_capao]
+- الشمالية (Chamalia) [LY0209031_chamalia]
+- الجنوبية (El janoubia) [LY0209031_el-janoubia]
+- فرستا (Ffersta) [LY0209031_ffersta]
+- المجابرة الجديدة (Majabrah El jadida) [LY0209031_majabrah-el-jadida]
+- تندميرة (Tendmirah) [LY0209031_tendmirah]
+- تندميرة الجديدة (Tendmirah El jadida) [LY0209031_tendmirah-el-jadida]
+- تموشايت (Tmuchayt) [LY0209031_tmuchayt]
+
+#### نالوت (Nalut)
+
+Code: LY0209033, Coordinates: 31.864, 10.983
+
+Muhallas:
+- الهمالية (Alhmaliah) [LY0209033_alhmaliah]
+- اولاد محمود (Aould Mahmoud) [LY0209033_aould-mahmoud]
+- القصر (El quasr) [LY0209033_el-quasr]
+- الغزايا (Ghazaya) [LY0209033_ghazaya]
+- المجابرة (Majabrah) [LY0209033_majabrah]
+- شداد (Shaddad) [LY0209033_shaddad]
+- سيدي خليفة (Sidi Khalifa) [LY0209033_sidi-khalifa]
+- زفزف (Zafzaf) [LY0209033_zafzaf]
+
+#### وازن (Wazin)
+
+Code: LY0209034, Coordinates: 31.946, 10.67
+
+Muhallas:
+- المدينة (Almadina) [LY0209034_almadina]
+- اموسوف (Amosuf) [LY0209034_amosuf]
+- تمسرو (Tamesru) [LY0209034_tamesru]
+- تنفويات (Tenfweyat) [LY0209034_tenfweyat]
+- وازن (Wazin) [LY0209034_wazin]
+
+### سرت (Sirt)
+
+Code: LY0208, Coordinates: 29.943, 16.714
+Baladiyas: 3, Muhallas: 23
+
+#### خليج السدرة (As Sidr)
+
+Code: LY0208026, Coordinates: 30.632, 18.349
+
+Muhallas:
+- ابوسعدة (Abu Seada) [LY0208026_abu-seada]
+- بن جواد (Ben Jawad) [LY0208026_ben-jawad]
+- الجرم (El Jorm) [LY0208026_el-jorm]
+- الوسـط (El ouest) [LY0208026_el-ouest]
+- النــــوفليـة (Nofaliya) [LY0208026_nofaliya]
+- الوادي الاحمر (Ouedi El Ahmar) [LY0208026_ouedi-el-ahmar]
+- راس لانوف (Ras Lanuf) [LY0208026_ras-lanuf]
+- السدرة (Sidra) [LY0208026_sidra]
+- ام القنديـل (Um Kendil) [LY0208026_um-kendil]
+
+#### هراوة (Harawa)
+
+Code: LY0208027, Coordinates: 31.054, 17.28
+
+Muhallas:
+- العامرة (Amra) [LY0208027_amra]
+- هراوة (Harawa) [LY0208027_harawa]
+
+#### سرت (Sirte)
+
+Code: LY0208028, Coordinates: 31.205, 16.589
+
+Muhallas:
+- ابو زاهية (Abu Zahia) [LY0208028_abu-zahia]
+- الجزيرة (Al Jazeera) [LY0208028_al-jazeera]
+- القبيبة (Alaqbibh) [LY0208028_alaqbibh]
+- الحنيوة (Alhanioh) [LY0208028_alhanioh]
+- القرضابية (Alkarzabiya) [LY0208028_alkarzabiya]
+- الغربيات (El gharbiyat) [LY0208028_el-gharbiyat]
+- المنارة (El Manara) [LY0208028_el-manara]
+- الزعفران (El zaafaran) [LY0208028_el-zaafaran]
+- ناصر (Nasser) [LY0208028_nasser]
+- قضوار (Qadwar) [LY0208028_qadwar]
+- السد (Sad) [LY0208028_sad]
+- تلال (Tilal) [LY0208028_tilal]
+
+### طرابلس (Tripoli)
+
+Code: LY0211, Coordinates: 32.773, 13.414
+Baladiyas: 5, Muhallas: 83
+
+#### ابوسليم (Abu Salim)
+
+Code: LY0211046, Coordinates: 32.852, 13.168
+
+Muhallas:
+- أبو ذر الغفاري (Abu dhirr al ghafari) [LY0211046_abu-dhirr-al-ghafari]
+- ابو سليم الجنوبي (Abu Salim al janubi) [LY0211046_abu-salim-al-janubi]
+- الهضبة الخضراء (Al hadhba al khadra) [LY0211046_al-hadhba-al-khadra]
+- الحسين (Al hussein) [LY0211046_al-hussein]
+- القرية الضمانية (Al karya al damaniya) [LY0211046_al-karya-al-damaniya]
+- الزبير (Al zubeiyr) [LY0211046_al-zubeiyr]
+- الزحف الاخضر (Azzahf al akhdhar) [LY0211046_azzahf-al-akhdhar]
+- باب عكارة (Bab akkara) [LY0211046_bab-akkara]
+- باب السلام (Bab Assalam) [LY0211046_bab-assalam]
+- باب بن غشير (Bab bin ghshir) [LY0211046_bab-bin-ghshir]
+- باب طرابلس (Bab tripoli) [LY0211046_bab-tripoli]
+- بلوزة (Bluza) [LY0211046_bluza]
+- حي 12 مارس (Hay 12 mars) [LY0211046_hay-12-mars]
+- حي الاكواخ (Hay al akwakh) [LY0211046_hay-al-akwakh]
+- حي الأنتصار (Hay al intissar) [LY0211046_hay-al-intissar]
+- حي المجاهدين (Hay al mujahidin) [LY0211046_hay-al-mujahidin]
+- حي دمشق (Hay dimashk) [LY0211046_hay-dimashk]
+- حي صلاح الدين (Hay salah eddin) [LY0211046_hay-salah-eddin]
+- ابن المنظور (Ibn al mandur) [LY0211046_ibn-al-mandur]
+- خالد بن وليد (Khalid bin walid) [LY0211046_khalid-bin-walid]
+- مشروع الهضبة الزراعي (Mashruu Al hadhba zirai) [LY0211046_mashruu-al-hadhba-zirai]
+- شارع الزاوية (Shari azzawiyah) [LY0211046_shari-azzawiyah]
+- شهداء ابوسليم (Shuhadaa abu salim) [LY0211046_shuhadaa-abu-salim]
+- شهداء الدموار (Shuhadaa adumwar) [LY0211046_shuhadaa-adumwar]
+- سيدي سليم (Sidi Salim) [LY0211046_sidi-salim]
+
+#### عين زارة (Ain Zara)
+
+Code: LY0211044, Coordinates: 32.813, 13.27
+
+Muhallas:
+- عبدالمنعم رياض (Abd al muniim riadh) [LY0211044_abd-al-muniim-riadh]
+- ابو نعيم جامع الطاهر (Abu naim jamaa attahar) [LY0211044_abu-naim-jamaa-attahar]
+- عين زارة (Ain zara) [LY0211044_ain-zara]
+- عين زارة الجنوبي (Ain zara al janubi) [LY0211044_ain-zara-al-janubi]
+- عين زارة الوسط (Ain zara al wasat) [LY0211044_ain-zara-al-wasat]
+- عين زارة الشمالي (Ain zara ashamali) [LY0211044_ain-zara-ashamali]
+- البدري (Al badri) [LY0211044_al-badri]
+- البطاطا بن دخيل (Al batata bin dkhil) [LY0211044_al-batata-bin-dkhil]
+- الفردوس (Al firdaws) [LY0211044_al-firdaws]
+- الفرناج (Al firnaj) [LY0211044_al-firnaj]
+- السبعة (Al sibaa) [LY0211044_al-sibaa]
+- الشرقية (Asharkiyah) [LY0211044_asharkiyah]
+- 20 اغسطس (Augustus) [LY0211044_augustus]
+- بئر الأسطي ميلاد (Bir al asta milad) [LY0211044_bir-al-asta-milad]
+- فطرة (Fitra) [LY0211044_fitra]
+- جابر بن حيان (Jabir bin hayan) [LY0211044_jabir-bin-hayan]
+- خلة الفرجان (Khalat al firjan) [LY0211044_khalat-al-firjan]
+- صلاح الدين (Salah addin) [LY0211044_salah-addin]
+- شهداء عين زارة (Shuhadaa ain zara) [LY0211044_shuhadaa-ain-zara]
+- شهداء ليبيا (Shuhadaa libya) [LY0211044_shuhadaa-libya]
+- طريق الشوك (Tarik ashuk) [LY0211044_tarik-ashuk]
+
+#### حي الأندلس (Hai Alandalus)
+
+Code: LY0211047, Coordinates: 32.875, 13.128
+
+Muhallas:
+- الدريبي (Al daribi) [LY0211047_al-daribi]
+- الحي الصناعي (Al hay assinayi) [LY0211047_al-hay-assinayi]
+- الكرامة (Al karama) [LY0211047_al-karama]
+- المدينة السياحية (Al madina assiyahiyah) [LY0211047_al-madina-assiyahiyah]
+- الشارع الغربي (Ashari al gharbi) [LY0211047_ashari-al-gharbi]
+- الشارع الغربي الجنوبي (Ashari al gharbi al janubi) [LY0211047_ashari-al-gharbi-al-janubi]
+- الشارع الغربي الشمالي (Ashari al gharbi al shamali) [LY0211047_ashari-al-gharbi-al-shamali]
+- السلام (Assalam) [LY0211047_assalam]
+- السراج الشرقية (Assaraj asharkiyah) [LY0211047_assaraj-asharkiyah]
+- التضامن (Attadamun) [LY0211047_attadamun]
+- فندق التوغار (Funduk attughar) [LY0211047_funduk-attughar]
+- غوط الشعال (Ghut ashaal) [LY0211047_ghut-ashaal]
+- حي الاندلس (Hay al andalus) [LY0211047_hay-al-andalus]
+- قرقارش (Karkarish) [LY0211047_karkarish]
+- قرطبة (Kortuba) [LY0211047_kortuba]
+
+#### تاجوراء (Tajoura)
+
+Code: LY0211043, Coordinates: 32.883, 13.353
+
+Muhallas:
+- الباراهنية (Al barahiniyah) [LY0211043_al-barahiniyah]
+- الحميدية (Al hamidiyah) [LY0211043_al-hamidiyah]
+- الحرية (Al hurriyah) [LY0211043_al-hurriyah]
+- المشاي (Al mashay) [LY0211043_al-mashay]
+- العثمانية (Al ottmaniyah) [LY0211043_al-ottmaniyah]
+- الوادي الغربي (Al wadi al gharbi) [LY0211043_al-wadi-al-gharbi]
+- الوادى الشرقي (Al wadi asharki) [LY0211043_al-wadi-asharki]
+- بالأشهر (Bil ashhur) [LY0211043_bil-ashhur]
+- سيدي خليفة (Sidi Khalifa) [LY0211043_sidi-khalifa]
+
+#### طرابلس (Tripoli)
+
+Code: LY0211045, Coordinates: 32.897, 13.178
+
+Muhallas:
+- الظهره (Adhohra) [LY0211045_adhohra]
+- المدينه القديمه (Al madina al kadima) [LY0211045_al-madina-al-kadima]
+- المنصوره (Al mansura) [LY0211045_al-mansura]
+- المسيره الكبرى (Al masira al kubra) [LY0211045_al-masira-al-kubra]
+- المنشيه (Al minshiyah) [LY0211045_al-minshiyah]
+- السابع من ابريل (Assabaa min ibril) [LY0211045_assabaa-min-ibril]
+- باب طرابلس (Bab tripoli) [LY0211045_bab-tripoli]
+- فشلوم (Fashlum) [LY0211045_fashlum]
+- ميدان الشهداء (maydan ashuhadaa) [LY0211045_maydan-ashuhadaa]
+- شارع الزاويه (Shari azzaziyah) [LY0211045_shari-azzaziyah]
+- شهداء ابومليانه (Shuhadaa abu milyanah) [LY0211045_shuhadaa-abu-milyanah]
+- شهداء الشط (Shuhadaa Ashaatt) [LY0211045_shuhadaa-ashaatt]
+- شهداء الهاني (Suhadaa al hani) [LY0211045_suhadaa-al-hani]
+
+### زوارة (Zwara)
+
+Code: LY0215, Coordinates: 32.717, 11.992
+Baladiyas: 6, Muhallas: 56
+
+#### العجيلات (Al Ajaylat)
+
+Code: LY0215064, Coordinates: 32.758, 12.378
+
+Muhallas:
+- الهنشير (Al hinshirr) [LY0215064_al-hinshirr]
+- الجديدة (Al jadidah) [LY0215064_al-jadidah]
+- الجنانات (Al jananat) [LY0215064_al-jananat]
+- النصر (Al nassr) [LY0215064_al-nassr]
+- السدرة (Assidra) [LY0215064_assidra]
+- غوط الروضة (Ghut arrawdhah) [LY0215064_ghut-arrawdhah]
+- جنان عطية (Jinan attiyah) [LY0215064_jinan-attiyah]
+- سيدي احمد (Sidi ahmad) [LY0215064_sidi-ahmad]
+
+#### الجميل (Aljmail)
+
+Code: LY0215067, Coordinates: 32.853, 12.06
+
+Muhallas:
+- أبي عرادة (Abi Aradah) [LY0215067_abi-aradah]
+- العقربية (Al akrabiyah) [LY0215067_al-akrabiyah]
+- الذداودة (Al dhadawdah) [LY0215067_al-dhadawdah]
+- الجميل المركز (Al jamil al markaz) [LY0215067_al-jamil-al-markaz]
+- الميدان (al maydan) [LY0215067_al-maydan]
+- المنشية (Al minshiyah) [LY0215067_al-minshiyah]
+- بن شعيب (bin shaiib) [LY0215067_bin-shaiib]
+- بئر الحلو (bir al holw) [LY0215067_bir-al-holw]
+- حمدة (Hamda) [LY0215067_hamda]
+- جنان بن نصيب (Jinan bin nassib) [LY0215067_jinan-bin-nassib]
+- كبيرة الاخباء (Kaberat Al Ekhba&#39;s) [LY0215067_kaberat-al-ekhbas]
+- ام عزيز (Um Aziz) [LY0215067_um-aziz]
+
+#### رقدالين (Riqdalin)
+
+Code: LY0215068, Coordinates: 32.887, 11.987
+
+Muhallas:
+- العسة (Al issa) [LY0215068_al-issa]
+- الوسط  / رقدالين (Al Wasat / riqdalin) [LY0215068_al-wasat-riqdalin]
+- العلين (Alalin) [LY0215068_alalin]
+- السبخة (Assabkha) [LY0215068_assabkha]
+- الطويلة (Attawilah) [LY0215068_attawilah]
+- حمدون (Hamdun) [LY0215068_hamdun]
+- رقدالين المركز (Riqdalin Al markaz) [LY0215068_riqdalin-al-markaz]
+
+#### صبراتة (Sabratah)
+
+Code: LY0215065, Coordinates: 32.792, 12.486
+
+Muhallas:
+- الغوط (Al ghut) [LY0215065_al-ghut]
+- الخطاطية (Al khatatiyah) [LY0215065_al-khatatiyah]
+- الوادي (Al wadi) [LY0215065_al-wadi]
+- النهضة (Annahdha) [LY0215065_annahdha]
+- السوق  / صبراتة (Assuk / sabratah) [LY0215065_assuk-sabratah]
+- دحمان الشرقية (Dahman al sharkiyah) [LY0215065_dahman-al-sharkiyah]
+- دحمان الوسط (Dahman Al wasat) [LY0215065_dahman-al-wasat]
+- قاليل (Kalil) [LY0215065_kalil]
+- راس الدايون (Rass al dayun) [LY0215065_rass-al-dayun]
+- صبراتة المدينة (Sabratah Al madina) [LY0215065_sabratah-al-madina]
+- سيدي معروف (Sidi maaruf) [LY0215065_sidi-maaruf]
+- تليل (Tlil) [LY0215065_tlil]
+
+#### زلطن (Ziltan)
+
+Code: LY0215069, Coordinates: 32.946, 11.866
+
+Muhallas:
+- زلطن (Ziltan) [LY0215069_ziltan]
+- زلطن الغربية (Ziltan al gharbiyah) [LY0215069_ziltan-al-gharbiyah]
+- زلطن الشرقية (Ziltan Al sharkiyah) [LY0215069_ziltan-al-sharkiyah]
+- زلطن الشمالية (Ziltan ashamaliyah) [LY0215069_ziltan-ashamaliyah]
+
+#### زوارة (Zuwara)
+
+Code: LY0215066, Coordinates: 32.933, 12.081
+
+Muhallas:
+- ابوكماش (Abu kammash) [LY0215066_abu-kammash]
+- الغربية (Al gharbiyah) [LY0215066_al-gharbiyah]
+- الجنوبية (Al janubiyah / Al zintan) [LY0215066_al-janubiyah-al-zintan]
+- المدينة القديمة (Al madina al kadima) [LY0215066_al-madina-al-kadima]
+- المنقوب (Al mankub) [LY0215066_al-mankub]
+- الشرقية (Al sharkiyah) [LY0215066_al-sharkiyah]
+- الشمالية (Ashamaliyah) [LY0215066_ashamaliyah]
+- فروة (Farwah) [LY0215066_farwah]
+- مليتة (mlittah) [LY0215066_mlittah]
+- راس اجدير (Rass ijdir) [LY0215066_rass-ijdir]
+- طويلة غزالة (Tawila ghazalah) [LY0215066_tawila-ghazalah]
+- تيبودا (Tibuda) [LY0215066_tibuda]
+- زوارة البحرية (Zuwara al bahriyah) [LY0215066_zuwara-al-bahriyah]
+

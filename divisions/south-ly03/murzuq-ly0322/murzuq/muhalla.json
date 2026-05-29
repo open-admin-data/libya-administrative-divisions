@@ -1,0 +1,380 @@
+[
+  {
+    "id": "LY0322098_ag-hujail",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "حج احجيل",
+      "en": "Ag Hujail",
+      "slug": "ag-hujail"
+    },
+    "code": {
+      "id": "LY0322098_ag-hujail",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322098",
+      "level": 3,
+      "name": {
+        "local": "مرزق",
+        "en": "Murzuq",
+        "slug": "murzuq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322098",
+        "level": 3,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.914",
+      "lon": "13.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322098_el-charquia-murzuq",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشرقية \\ مرزق",
+      "en": "El charquia \\ Murzuq",
+      "slug": "el-charquia-murzuq"
+    },
+    "code": {
+      "id": "LY0322098_el-charquia-murzuq",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322098",
+      "level": 3,
+      "name": {
+        "local": "مرزق",
+        "en": "Murzuq",
+        "slug": "murzuq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322098",
+        "level": 3,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.914",
+      "lon": "13.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322098_el-gharbia-murzuq",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغربية \\ مرزق",
+      "en": "El Gharbia \\ Murzuq",
+      "slug": "el-gharbia-murzuq"
+    },
+    "code": {
+      "id": "LY0322098_el-gharbia-murzuq",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322098",
+      "level": 3,
+      "name": {
+        "local": "مرزق",
+        "en": "Murzuq",
+        "slug": "murzuq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322098",
+        "level": 3,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.914",
+      "lon": "13.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322098_el-madina",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المدينة",
+      "en": "El Madina",
+      "slug": "el-madina"
+    },
+    "code": {
+      "id": "LY0322098_el-madina",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322098",
+      "level": 3,
+      "name": {
+        "local": "مرزق",
+        "en": "Murzuq",
+        "slug": "murzuq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322098",
+        "level": 3,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.914",
+      "lon": "13.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322098_el-wosta-murzuq",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوسطى \\ مرزق",
+      "en": "El Wosta \\ Murzuq",
+      "slug": "el-wosta-murzuq"
+    },
+    "code": {
+      "id": "LY0322098_el-wosta-murzuq",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322098",
+      "level": 3,
+      "name": {
+        "local": "مرزق",
+        "en": "Murzuq",
+        "slug": "murzuq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322098",
+        "level": 3,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.914",
+      "lon": "13.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0322098_jizau",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جيزاو",
+      "en": "Jizau",
+      "slug": "jizau"
+    },
+    "code": {
+      "id": "LY0322098_jizau",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0322098",
+      "level": 3,
+      "name": {
+        "local": "مرزق",
+        "en": "Murzuq",
+        "slug": "murzuq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0322",
+        "level": 2,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq-ly0322"
+        }
+      },
+      {
+        "id": "LY0322098",
+        "level": 3,
+        "name": {
+          "local": "مرزق",
+          "en": "Murzuq",
+          "slug": "murzuq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.914",
+      "lon": "13.92"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

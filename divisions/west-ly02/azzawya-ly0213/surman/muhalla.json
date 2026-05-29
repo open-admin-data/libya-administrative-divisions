@@ -1,0 +1,443 @@
+[
+  {
+    "id": "LY0213059_abi-al-rish",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابي الريش",
+      "en": "Abi al rish",
+      "slug": "abi-al-rish"
+    },
+    "code": {
+      "id": "LY0213059_abi-al-rish",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213059",
+      "level": 3,
+      "name": {
+        "local": "صرمان",
+        "en": "Surman",
+        "slug": "surman"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213059",
+        "level": 3,
+        "name": {
+          "local": "صرمان",
+          "en": "Surman",
+          "slug": "surman"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.729",
+      "lon": "12.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213059_abu-hilal",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابو هلال",
+      "en": "Abu hilal",
+      "slug": "abu-hilal"
+    },
+    "code": {
+      "id": "LY0213059_abu-hilal",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213059",
+      "level": 3,
+      "name": {
+        "local": "صرمان",
+        "en": "Surman",
+        "slug": "surman"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213059",
+        "level": 3,
+        "name": {
+          "local": "صرمان",
+          "en": "Surman",
+          "slug": "surman"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.764",
+      "lon": "12.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213059_al-ain",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العين",
+      "en": "Al ain",
+      "slug": "al-ain"
+    },
+    "code": {
+      "id": "LY0213059_al-ain",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213059",
+      "level": 3,
+      "name": {
+        "local": "صرمان",
+        "en": "Surman",
+        "slug": "surman"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213059",
+        "level": 3,
+        "name": {
+          "local": "صرمان",
+          "en": "Surman",
+          "slug": "surman"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.758",
+      "lon": "12.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213059_ashati",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشاطئ",
+      "en": "Ashati",
+      "slug": "ashati"
+    },
+    "code": {
+      "id": "LY0213059_ashati",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213059",
+      "level": 3,
+      "name": {
+        "local": "صرمان",
+        "en": "Surman",
+        "slug": "surman"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213059",
+        "level": 3,
+        "name": {
+          "local": "صرمان",
+          "en": "Surman",
+          "slug": "surman"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.777",
+      "lon": "12.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213059_makhluf",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مخلوف",
+      "en": "Makhluf",
+      "slug": "makhluf"
+    },
+    "code": {
+      "id": "LY0213059_makhluf",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213059",
+      "level": 3,
+      "name": {
+        "local": "صرمان",
+        "en": "Surman",
+        "slug": "surman"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213059",
+        "level": 3,
+        "name": {
+          "local": "صرمان",
+          "en": "Surman",
+          "slug": "surman"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.742",
+      "lon": "12.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213059_utaf",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عطاف",
+      "en": "Utaf",
+      "slug": "utaf"
+    },
+    "code": {
+      "id": "LY0213059_utaf",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213059",
+      "level": 3,
+      "name": {
+        "local": "صرمان",
+        "en": "Surman",
+        "slug": "surman"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213059",
+        "level": 3,
+        "name": {
+          "local": "صرمان",
+          "en": "Surman",
+          "slug": "surman"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.759",
+      "lon": "12.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213059_zikri",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "زكري",
+      "en": "Zikri",
+      "slug": "zikri"
+    },
+    "code": {
+      "id": "LY0213059_zikri",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213059",
+      "level": 3,
+      "name": {
+        "local": "صرمان",
+        "en": "Surman",
+        "slug": "surman"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213059",
+        "level": 3,
+        "name": {
+          "local": "صرمان",
+          "en": "Surman",
+          "slug": "surman"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.758",
+      "lon": "12.573"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

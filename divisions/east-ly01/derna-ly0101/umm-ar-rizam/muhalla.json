@@ -1,0 +1,506 @@
+[
+  {
+    "id": "LY0101001_abu-lafraas",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابو الفرايس",
+      "en": "Abu Lafraas",
+      "slug": "abu-lafraas"
+    },
+    "code": {
+      "id": "LY0101001_abu-lafraas",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101001",
+      "level": 3,
+      "name": {
+        "local": "ام الرزم",
+        "en": "Umm ar Rizam",
+        "slug": "umm-ar-rizam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101001",
+        "level": 3,
+        "name": {
+          "local": "ام الرزم",
+          "en": "Umm ar Rizam",
+          "slug": "umm-ar-rizam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.532",
+      "lon": "23.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101001_al-bemba",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البمبة",
+      "en": "Al Bemba",
+      "slug": "al-bemba"
+    },
+    "code": {
+      "id": "LY0101001_al-bemba",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101001",
+      "level": 3,
+      "name": {
+        "local": "ام الرزم",
+        "en": "Umm ar Rizam",
+        "slug": "umm-ar-rizam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101001",
+        "level": 3,
+        "name": {
+          "local": "ام الرزم",
+          "en": "Umm ar Rizam",
+          "slug": "umm-ar-rizam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.442",
+      "lon": "23.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101001_el-ezzeiat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العزيات",
+      "en": "El Ezzeiat",
+      "slug": "el-ezzeiat"
+    },
+    "code": {
+      "id": "LY0101001_el-ezzeiat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101001",
+      "level": 3,
+      "name": {
+        "local": "ام الرزم",
+        "en": "Umm ar Rizam",
+        "slug": "umm-ar-rizam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101001",
+        "level": 3,
+        "name": {
+          "local": "ام الرزم",
+          "en": "Umm ar Rizam",
+          "slug": "umm-ar-rizam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.205",
+      "lon": "22.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101001_martuba",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مرتوبة",
+      "en": "Martuba",
+      "slug": "martuba"
+    },
+    "code": {
+      "id": "LY0101001_martuba",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101001",
+      "level": 3,
+      "name": {
+        "local": "ام الرزم",
+        "en": "Umm ar Rizam",
+        "slug": "umm-ar-rizam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101001",
+        "level": 3,
+        "name": {
+          "local": "ام الرزم",
+          "en": "Umm ar Rizam",
+          "slug": "umm-ar-rizam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.356",
+      "lon": "22.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101001_om-rizam-el-markaz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أم الرزم المركز",
+      "en": "Om Rizam El Markaz",
+      "slug": "om-rizam-el-markaz"
+    },
+    "code": {
+      "id": "LY0101001_om-rizam-el-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101001",
+      "level": 3,
+      "name": {
+        "local": "ام الرزم",
+        "en": "Umm ar Rizam",
+        "slug": "umm-ar-rizam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101001",
+        "level": 3,
+        "name": {
+          "local": "ام الرزم",
+          "en": "Umm ar Rizam",
+          "slug": "umm-ar-rizam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.532",
+      "lon": "23.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101001_ras-el-teen",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "راس التين",
+      "en": "Ras El-Teen",
+      "slug": "ras-el-teen"
+    },
+    "code": {
+      "id": "LY0101001_ras-el-teen",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101001",
+      "level": 3,
+      "name": {
+        "local": "ام الرزم",
+        "en": "Umm ar Rizam",
+        "slug": "umm-ar-rizam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101001",
+        "level": 3,
+        "name": {
+          "local": "ام الرزم",
+          "en": "Umm ar Rizam",
+          "slug": "umm-ar-rizam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.603",
+      "lon": "23.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101001_tamimi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "التميمي",
+      "en": "Tamimi",
+      "slug": "tamimi"
+    },
+    "code": {
+      "id": "LY0101001_tamimi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101001",
+      "level": 3,
+      "name": {
+        "local": "ام الرزم",
+        "en": "Umm ar Rizam",
+        "slug": "umm-ar-rizam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101001",
+        "level": 3,
+        "name": {
+          "local": "ام الرزم",
+          "en": "Umm ar Rizam",
+          "slug": "umm-ar-rizam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.196",
+      "lon": "23.034"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101001_um-hfin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ام حفين",
+      "en": "Um Hfin",
+      "slug": "um-hfin"
+    },
+    "code": {
+      "id": "LY0101001_um-hfin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101001",
+      "level": 3,
+      "name": {
+        "local": "ام الرزم",
+        "en": "Umm ar Rizam",
+        "slug": "umm-ar-rizam"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101001",
+        "level": 3,
+        "name": {
+          "local": "ام الرزم",
+          "en": "Umm ar Rizam",
+          "slug": "umm-ar-rizam"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.361",
+      "lon": "23.056"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

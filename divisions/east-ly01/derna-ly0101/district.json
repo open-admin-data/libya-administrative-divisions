@@ -1,0 +1,48 @@
+{
+  "id": "LY0101",
+  "level": 2,
+  "level_name": {
+    "local": "شعبية",
+    "en": "District"
+  },
+  "name": {
+    "local": "درنه",
+    "en": "Derna",
+    "slug": "derna-ly0101"
+  },
+  "code": {
+    "id": "LY0101",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY01",
+    "level": 1,
+    "name": {
+      "local": "الشرق",
+      "en": "East",
+      "slug": "east-ly01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    }
+  ],
+  "children_count": {
+    "baladiya": 5,
+    "muhalla": 46
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "31.869",
+    "lon": "22.562"
+  },
+  "metadata": {},
+  "source": {}
+}

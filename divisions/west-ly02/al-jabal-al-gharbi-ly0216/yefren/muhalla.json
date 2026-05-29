@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "LY0216074_al-awiniyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العوينية",
+      "en": "Al Awiniyah",
+      "slug": "al-awiniyah"
+    },
+    "code": {
+      "id": "LY0216074_al-awiniyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216074",
+      "level": 3,
+      "name": {
+        "local": "يفرن",
+        "en": "Yefren",
+        "slug": "yefren"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216074",
+        "level": 3,
+        "name": {
+          "local": "يفرن",
+          "en": "Yefren",
+          "slug": "yefren"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.053",
+      "lon": "12.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216074_al-bakhabikha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البخابخة",
+      "en": "Al Bakhabikha",
+      "slug": "al-bakhabikha"
+    },
+    "code": {
+      "id": "LY0216074_al-bakhabikha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216074",
+      "level": 3,
+      "name": {
+        "local": "يفرن",
+        "en": "Yefren",
+        "slug": "yefren"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216074",
+        "level": 3,
+        "name": {
+          "local": "يفرن",
+          "en": "Yefren",
+          "slug": "yefren"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.06",
+      "lon": "12.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216074_al-jadida",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجديدة",
+      "en": "Al jadida",
+      "slug": "al-jadida"
+    },
+    "code": {
+      "id": "LY0216074_al-jadida",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216074",
+      "level": 3,
+      "name": {
+        "local": "يفرن",
+        "en": "Yefren",
+        "slug": "yefren"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216074",
+        "level": 3,
+        "name": {
+          "local": "يفرن",
+          "en": "Yefren",
+          "slug": "yefren"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.064",
+      "lon": "12.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216074_al-kassir",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القصير",
+      "en": "Al Kassir",
+      "slug": "al-kassir"
+    },
+    "code": {
+      "id": "LY0216074_al-kassir",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216074",
+      "level": 3,
+      "name": {
+        "local": "يفرن",
+        "en": "Yefren",
+        "slug": "yefren"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216074",
+        "level": 3,
+        "name": {
+          "local": "يفرن",
+          "en": "Yefren",
+          "slug": "yefren"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.072",
+      "lon": "12.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216074_al-kassr",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القصر",
+      "en": "Al kassr",
+      "slug": "al-kassr"
+    },
+    "code": {
+      "id": "LY0216074_al-kassr",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216074",
+      "level": 3,
+      "name": {
+        "local": "يفرن",
+        "en": "Yefren",
+        "slug": "yefren"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216074",
+        "level": 3,
+        "name": {
+          "local": "يفرن",
+          "en": "Yefren",
+          "slug": "yefren"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.072",
+      "lon": "12.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216074_al-kirdayn",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القردين",
+      "en": "Al kirdayn",
+      "slug": "al-kirdayn"
+    },
+    "code": {
+      "id": "LY0216074_al-kirdayn",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216074",
+      "level": 3,
+      "name": {
+        "local": "يفرن",
+        "en": "Yefren",
+        "slug": "yefren"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216074",
+        "level": 3,
+        "name": {
+          "local": "يفرن",
+          "en": "Yefren",
+          "slug": "yefren"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.064",
+      "lon": "12.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216074_al-markaz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المركز",
+      "en": "Al markaz",
+      "slug": "al-markaz"
+    },
+    "code": {
+      "id": "LY0216074_al-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216074",
+      "level": 3,
+      "name": {
+        "local": "يفرن",
+        "en": "Yefren",
+        "slug": "yefren"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216074",
+        "level": 3,
+        "name": {
+          "local": "يفرن",
+          "en": "Yefren",
+          "slug": "yefren"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.063",
+      "lon": "12.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216074_ashakarinah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشقارنة",
+      "en": "Ashakarinah",
+      "slug": "ashakarinah"
+    },
+    "code": {
+      "id": "LY0216074_ashakarinah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216074",
+      "level": 3,
+      "name": {
+        "local": "يفرن",
+        "en": "Yefren",
+        "slug": "yefren"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216074",
+        "level": 3,
+        "name": {
+          "local": "يفرن",
+          "en": "Yefren",
+          "slug": "yefren"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.073",
+      "lon": "12.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216074_ashamaliyah-yafrin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشمالية / يفرن",
+      "en": "Ashamaliyah / Yafrin",
+      "slug": "ashamaliyah-yafrin"
+    },
+    "code": {
+      "id": "LY0216074_ashamaliyah-yafrin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216074",
+      "level": 3,
+      "name": {
+        "local": "يفرن",
+        "en": "Yefren",
+        "slug": "yefren"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216074",
+        "level": 3,
+        "name": {
+          "local": "يفرن",
+          "en": "Yefren",
+          "slug": "yefren"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.064",
+      "lon": "12.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216074_att-maan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ات معان",
+      "en": "Att maan",
+      "slug": "att-maan"
+    },
+    "code": {
+      "id": "LY0216074_att-maan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216074",
+      "level": 3,
+      "name": {
+        "local": "يفرن",
+        "en": "Yefren",
+        "slug": "yefren"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216074",
+        "level": 3,
+        "name": {
+          "local": "يفرن",
+          "en": "Yefren",
+          "slug": "yefren"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.068",
+      "lon": "12.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216074_att-machucha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ات مشوشة",
+      "en": "Att machucha",
+      "slug": "att-machucha"
+    },
+    "code": {
+      "id": "LY0216074_att-machucha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216074",
+      "level": 3,
+      "name": {
+        "local": "يفرن",
+        "en": "Yefren",
+        "slug": "yefren"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216074",
+        "level": 3,
+        "name": {
+          "local": "يفرن",
+          "en": "Yefren",
+          "slug": "yefren"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.064",
+      "lon": "12.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216074_awlad-attiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد عطية",
+      "en": "Awlad Attiyah",
+      "slug": "awlad-attiyah"
+    },
+    "code": {
+      "id": "LY0216074_awlad-attiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216074",
+      "level": 3,
+      "name": {
+        "local": "يفرن",
+        "en": "Yefren",
+        "slug": "yefren"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216074",
+        "level": 3,
+        "name": {
+          "local": "يفرن",
+          "en": "Yefren",
+          "slug": "yefren"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.064",
+      "lon": "12.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216074_awlad-yahya",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد يحيى",
+      "en": "Awlad yahya",
+      "slug": "awlad-yahya"
+    },
+    "code": {
+      "id": "LY0216074_awlad-yahya",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216074",
+      "level": 3,
+      "name": {
+        "local": "يفرن",
+        "en": "Yefren",
+        "slug": "yefren"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216074",
+        "level": 3,
+        "name": {
+          "local": "يفرن",
+          "en": "Yefren",
+          "slug": "yefren"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.023",
+      "lon": "12.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216074_azzawiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزاوية",
+      "en": "Azzawiyah",
+      "slug": "azzawiyah"
+    },
+    "code": {
+      "id": "LY0216074_azzawiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216074",
+      "level": 3,
+      "name": {
+        "local": "يفرن",
+        "en": "Yefren",
+        "slug": "yefren"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216074",
+        "level": 3,
+        "name": {
+          "local": "يفرن",
+          "en": "Yefren",
+          "slug": "yefren"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.064",
+      "lon": "12.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216074_taghma",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تاغمة",
+      "en": "Taghma",
+      "slug": "taghma"
+    },
+    "code": {
+      "id": "LY0216074_taghma",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216074",
+      "level": 3,
+      "name": {
+        "local": "يفرن",
+        "en": "Yefren",
+        "slug": "yefren"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216074",
+        "level": 3,
+        "name": {
+          "local": "يفرن",
+          "en": "Yefren",
+          "slug": "yefren"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.102",
+      "lon": "12.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216074_takrisst",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تاقريست",
+      "en": "Takrisst",
+      "slug": "takrisst"
+    },
+    "code": {
+      "id": "LY0216074_takrisst",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216074",
+      "level": 3,
+      "name": {
+        "local": "يفرن",
+        "en": "Yefren",
+        "slug": "yefren"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216074",
+        "level": 3,
+        "name": {
+          "local": "يفرن",
+          "en": "Yefren",
+          "slug": "yefren"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.064",
+      "lon": "12.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216074_tazzmrit",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تاز مريت",
+      "en": "Tazzmrit",
+      "slug": "tazzmrit"
+    },
+    "code": {
+      "id": "LY0216074_tazzmrit",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216074",
+      "level": 3,
+      "name": {
+        "local": "يفرن",
+        "en": "Yefren",
+        "slug": "yefren"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216074",
+        "level": 3,
+        "name": {
+          "local": "يفرن",
+          "en": "Yefren",
+          "slug": "yefren"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.079",
+      "lon": "12.564"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

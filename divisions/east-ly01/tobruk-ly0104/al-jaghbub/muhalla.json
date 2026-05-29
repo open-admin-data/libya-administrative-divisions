@@ -1,0 +1,65 @@
+[
+  {
+    "id": "LY0104015_jaghbub",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجغبوب",
+      "en": "Jaghbub",
+      "slug": "jaghbub"
+    },
+    "code": {
+      "id": "LY0104015_jaghbub",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104015",
+      "level": 3,
+      "name": {
+        "local": "الجغبوب",
+        "en": "Al Jaghbub",
+        "slug": "al-jaghbub"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104015",
+        "level": 3,
+        "name": {
+          "local": "الجغبوب",
+          "en": "Al Jaghbub",
+          "slug": "al-jaghbub"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.741",
+      "lon": "24.516"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

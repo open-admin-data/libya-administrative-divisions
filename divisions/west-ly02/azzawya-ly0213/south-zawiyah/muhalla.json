@@ -1,0 +1,506 @@
+[
+  {
+    "id": "LY0213102_bin-shoaib",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بن شعيب",
+      "en": "Bin Shoaib",
+      "slug": "bin-shoaib"
+    },
+    "code": {
+      "id": "LY0213102_bin-shoaib",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213102",
+      "level": 3,
+      "name": {
+        "local": "الزاوية جنوب",
+        "en": "South Zawiyah",
+        "slug": "south-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213102",
+        "level": 3,
+        "name": {
+          "local": "الزاوية جنوب",
+          "en": "South Zawiyah",
+          "slug": "south-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.479",
+      "lon": "12.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213102_bir-al-ghanam-el-charquia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بئر الغنم الشرقية",
+      "en": "Bir al-Ghanam el charquia",
+      "slug": "bir-al-ghanam-el-charquia"
+    },
+    "code": {
+      "id": "LY0213102_bir-al-ghanam-el-charquia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213102",
+      "level": 3,
+      "name": {
+        "local": "الزاوية جنوب",
+        "en": "South Zawiyah",
+        "slug": "south-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213102",
+        "level": 3,
+        "name": {
+          "local": "الزاوية جنوب",
+          "en": "South Zawiyah",
+          "slug": "south-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.315",
+      "lon": "12.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213102_bir-ghanem",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بير الغانم",
+      "en": "Bir Ghanem",
+      "slug": "bir-ghanem"
+    },
+    "code": {
+      "id": "LY0213102_bir-ghanem",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213102",
+      "level": 3,
+      "name": {
+        "local": "الزاوية جنوب",
+        "en": "South Zawiyah",
+        "slug": "south-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213102",
+        "level": 3,
+        "name": {
+          "local": "الزاوية جنوب",
+          "en": "South Zawiyah",
+          "slug": "south-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.312",
+      "lon": "12.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213102_chaalil",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شعاليل",
+      "en": "Chaalil",
+      "slug": "chaalil"
+    },
+    "code": {
+      "id": "LY0213102_chaalil",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213102",
+      "level": 3,
+      "name": {
+        "local": "الزاوية جنوب",
+        "en": "South Zawiyah",
+        "slug": "south-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213102",
+        "level": 3,
+        "name": {
+          "local": "الزاوية جنوب",
+          "en": "South Zawiyah",
+          "slug": "south-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.312",
+      "lon": "12.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213102_chalghoutha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شلغوذة",
+      "en": "Chalghoutha",
+      "slug": "chalghoutha"
+    },
+    "code": {
+      "id": "LY0213102_chalghoutha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213102",
+      "level": 3,
+      "name": {
+        "local": "الزاوية جنوب",
+        "en": "South Zawiyah",
+        "slug": "south-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213102",
+        "level": 3,
+        "name": {
+          "local": "الزاوية جنوب",
+          "en": "South Zawiyah",
+          "slug": "south-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.312",
+      "lon": "12.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213102_chouhadaa-mdakm",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شهداء مداكم",
+      "en": "Chouhadaa Mdakm",
+      "slug": "chouhadaa-mdakm"
+    },
+    "code": {
+      "id": "LY0213102_chouhadaa-mdakm",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213102",
+      "level": 3,
+      "name": {
+        "local": "الزاوية جنوب",
+        "en": "South Zawiyah",
+        "slug": "south-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213102",
+        "level": 3,
+        "name": {
+          "local": "الزاوية جنوب",
+          "en": "South Zawiyah",
+          "slug": "south-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.752",
+      "lon": "12.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213102_nasser-el-karia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قرية ناصر",
+      "en": "Nasser el karia",
+      "slug": "nasser-el-karia"
+    },
+    "code": {
+      "id": "LY0213102_nasser-el-karia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213102",
+      "level": 3,
+      "name": {
+        "local": "الزاوية جنوب",
+        "en": "South Zawiyah",
+        "slug": "south-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213102",
+        "level": 3,
+        "name": {
+          "local": "الزاوية جنوب",
+          "en": "South Zawiyah",
+          "slug": "south-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.435",
+      "lon": "12.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213102_zawiyah-el-janoubia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزاوية الجنوبية",
+      "en": "Zawiyah el janoubia",
+      "slug": "zawiyah-el-janoubia"
+    },
+    "code": {
+      "id": "LY0213102_zawiyah-el-janoubia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213102",
+      "level": 3,
+      "name": {
+        "local": "الزاوية جنوب",
+        "en": "South Zawiyah",
+        "slug": "south-zawiyah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213102",
+        "level": 3,
+        "name": {
+          "local": "الزاوية جنوب",
+          "en": "South Zawiyah",
+          "slug": "south-zawiyah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.312",
+      "lon": "12.57"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,266 @@
+# South — Libya Administrative Divisions
+
+> 6 districts, 15 baladiyas, 137 muhallas
+> Code: LY03
+> Coordinates: 25.95, 14.374
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### الجفرة (Aljufra)
+
+Code: LY0317, Coordinates: 27.956, 17.527
+Baladiyas: 1, Muhallas: 9
+
+#### الجفرة (Al Jufrah)
+
+Code: LY0317086, Coordinates: 29.161, 16.141
+
+Muhallas:
+- الفقهاء (El Foukaha) [LY0317086_el-foukaha]
+- هون (Hun) [LY0317086_hun]
+- هون الشمالية (Hun El chamalia) [LY0317086_hun-el-chamalia]
+- هون الجنوبية (Hun El Janoubia) [LY0317086_hun-el-janoubia]
+- ودان (Oudan) [LY0317086_oudan]
+- ودان الشمالية (Oudan El chamalia) [LY0317086_oudan-el-chamalia]
+- ودان الجنوبية (Oudan El janoubia) [LY0317086_oudan-el-janoubia]
+- سوكنه (Suknah) [LY0317086_suknah]
+- زله (Zalah) [LY0317086_zalah]
+
+### غات (Ghat)
+
+Code: LY0321, Coordinates: 26.037, 10.416
+Baladiyas: 1, Muhallas: 6
+
+#### غات (Ghat)
+
+Code: LY0321095, Coordinates: 24.963, 10.18
+
+Muhallas:
+- العوينات (Al Awinat) [LY0321095_al-awinat]
+- البركت (Al barkat) [LY0321095_al-barkat]
+- الفيوت (Alfyout) [LY0321095_alfyout]
+- ايسين (Eisin) [LY0321095_eisin]
+- غات (Ghat) [LY0321095_ghat]
+- تهالا (Tehala) [LY0321095_tehala]
+
+### مرزق (Murzuq)
+
+Code: LY0322, Coordinates: 24.529, 15.321
+Baladiyas: 4, Muhallas: 33
+
+#### القطرون (Al Qatrun)
+
+Code: LY0322096, Coordinates: 24.889, 14.531
+
+Muhallas:
+- البخي (Al boukha) [LY0322096_al-boukha]
+- القطرون (Al Qatrun) [LY0322096_al-qatrun]
+- الجنوبية \القطرون (El janoubia \ Al Qatrun) [LY0322096_el-janoubia-al-qatrun]
+- نقركنما (Enkercnamah) [LY0322096_enkercnamah]
+- مدروسة (Madroussa) [LY0322096_madroussa]
+- تجرهي (Tjrhi) [LY0322096_tjrhi]
+
+#### مرزق (Murzuq)
+
+Code: LY0322098, Coordinates: 25.914, 13.92
+
+Muhallas:
+- حج احجيل (Ag Hujail) [LY0322098_ag-hujail]
+- الشرقية \ مرزق (El charquia \ Murzuq) [LY0322098_el-charquia-murzuq]
+- الغربية \ مرزق (El Gharbia \ Murzuq) [LY0322098_el-gharbia-murzuq]
+- المدينة (El Madina) [LY0322098_el-madina]
+- الوسطى \ مرزق (El Wosta \ Murzuq) [LY0322098_el-wosta-murzuq]
+- جيزاو (Jizau) [LY0322098_jizau]
+
+#### تراغن (Taraghin)
+
+Code: LY0322097, Coordinates: 25.937, 14.431
+
+Muhallas:
+- بندليف (Bendalif) [LY0322097_bendalif]
+- الديسة (Dissa) [LY0322097_dissa]
+- البيضان (EL bidhan) [LY0322097_el-bidhan]
+- الشرقية \تراغن (El Charquia \ Traghan) [LY0322097_el-charquia-traghan]
+- الغربية \ تراغن (El gharbia \ Traghan) [LY0322097_el-gharbia-traghan]
+- الجنوبية\ تراغن (El Janoubia \ Traghan) [LY0322097_el-janoubia-traghan]
+- الوسط \ تراغن (El wasat\ Traghan) [LY0322097_el-wasat-traghan]
+- فنقل (Fenkol) [LY0322097_fenkol]
+- االقليب (KULAIB) [LY0322097_kulaib]
+- معفن (Maafan) [LY0322097_maafan]
+- مخاتن (Mkhatn) [LY0322097_mkhatn]
+- تراغن المدينة (Traghan el Madina) [LY0322097_traghan-el-madina]
+
+#### وادي عتبة (Wadi Attaba)
+
+Code: LY0322099, Coordinates: 26.094, 13.557
+
+Muhallas:
+- اقار عتبة (Agar ataba) [LY0322099_agar-ataba]
+- انجارن(تعرف بمكنوسة) (Anjarn) [LY0322099_anjarn]
+- دوجال (Dougal) [LY0322099_dougal]
+- الشرقية \وادي عتبة (El Charquia \ Ouedi ataba) [LY0322099_el-charquia-ouedi-ataba]
+- الغربية \وادي عتبة (El gharbia \ Ouedi ataba) [LY0322099_el-gharbia-ouedi-ataba]
+- مرحبا (Marhaba) [LY0322099_marhaba]
+- تقروطين (Tkarotin) [LY0322099_tkarotin]
+- تساوة (Tsawah) [LY0322099_tsawah]
+- ام الحمام (Um Al Hammam) [LY0322099_um-al-hammam]
+
+### سبها (Sebha)
+
+Code: LY0319, Coordinates: 27.007, 15.021
+Baladiyas: 3, Muhallas: 27
+
+#### البوانيس (Al Bwanees)
+
+Code: LY0319101, Coordinates: 27.267, 14.904
+
+Muhallas:
+- الزيغن (El-zighen) [LY0319101_el-zighen]
+- سمنو (Samnou) [LY0319101_samnou]
+- تمنهنت (Tamnhnt) [LY0319101_tamnhnt]
+
+#### القرضة الشاطئ (Al Qardha AlShati)
+
+Code: LY0319090, Coordinates: 27.029, 14.433
+
+Muhallas:
+- الديسة (Disi) [LY0319090_disi]
+- العيون (El Ouyoun) [LY0319090_el-ouyoun]
+- ققم (Fakm) [LY0319090_fakm]
+- القرضة (Gardah) [LY0319090_gardah]
+- محروقة (Mahrouka) [LY0319090_mahrouka]
+- تامزاوه (Tamzawh) [LY0319090_tamzawh]
+- تاروت (Tarot) [LY0319090_tarot]
+
+#### سبها (Sabha)
+
+Code: LY0319089, Coordinates: 27.033, 14.432
+
+Muhallas:
+- عبد الكافي (Abdul Kafi) [LY0319089_abdul-kafi]
+- الثانوية (Al Thanawia) [LY0319089_al-thanawia]
+- الديسة (Dissa) [LY0319089_dissa]
+- حجارة (El Hijara) [LY0319089_el-hijara]
+- الجديدة (El Jadida) [LY0319089_el-jadida]
+- القاهرة (El Kahira) [LY0319089_el-kahira]
+- القرضة (Gardah) [LY0319089_gardah]
+- غدوة (Ghodwa) [LY0319089_ghodwa]
+- حي الجديد (Hai Aljadid) [LY0319089_hai-aljadid]
+- حي اقعيد (Hay Aqaid) [LY0319089_hay-aqaid]
+- حي التحرير (HayTahrir) [LY0319089_haytahrir]
+- المشروع السكني (Machrou sakani) [LY0319089_machrou-sakani]
+- المهدية (Mahdia) [LY0319089_mahdia]
+- المنشية (Mansheya) [LY0319089_mansheya]
+- الناصرية (Nasiriyah) [LY0319089_nasiriyah]
+- سكرة (Sakra) [LY0319089_sakra]
+- الطيوري (Taiouri) [LY0319089_taiouri]
+
+### اوباري (Ubari)
+
+Code: LY0320, Coordinates: 26.396, 12.812
+Baladiyas: 4, Muhallas: 41
+
+#### الغريفة (Al Ghurayfah)
+
+Code: LY0320093, Coordinates: 26.526, 13.01
+
+Muhallas:
+- جرمة (Al jarma) [LY0320093_al-jarma]
+- الفخفاخة (Alfakhfakha) [LY0320093_alfakhfakha]
+- القعيرات (Alqairat) [LY0320093_alqairat]
+- الشمالية \الغريفة (Chamalia \ Ghuraifa) [LY0320093_chamalia-ghuraifa]
+- الغريفة (Ghuraifa) [LY0320093_ghuraifa]
+- ابريك (Ibrik) [LY0320093_ibrik]
+- الخرائق (Kheraiq) [LY0320093_kheraiq]
+- قراقرة (Qraqrah) [LY0320093_qraqrah]
+- توش (Touche) [LY0320093_touche]
+- تويوة (Toyota) [LY0320093_toyota]
+
+#### أوباري (Awbari)
+
+Code: LY0320094, Coordinates: 26.59, 12.769
+
+Muhallas:
+- الحطية (Alahtiah) [LY0320094_alahtiah]
+- الديسة (Dissa) [LY0320094_dissa]
+- سبها (Sabha) [LY0320094_sabha]
+- اوباري (Ubari) [LY0320094_ubari]
+
+#### بنت بية (Bint Baya)
+
+Code: LY0320091, Coordinates: 26.644, 13.653
+
+Muhallas:
+- اخليف (Akhalif) [LY0320091_akhalif]
+- التناحمة (Al tnahma) [LY0320091_al-tnahma]
+- القراية (Alaqrayah) [LY0320091_alaqrayah]
+- بن حارث (Bin Harith) [LY0320091_bin-harith]
+- بنت بية \الشمالية (Bint Baya chamalia) [LY0320091_bint-baya-chamalia]
+- بنت بية \الجنوبية (Bint Baya El janoubia) [LY0320091_bint-baya-el-janoubia]
+- بنت بية \الوسطى (Bint Baya El ouesta) [LY0320091_bint-baya-el-ouesta]
+- بنت بية \الغربية (Bint Baya Gharbia) [LY0320091_bint-baya-gharbia]
+- بنت بية \المركز (Bint Baya markaz) [LY0320091_bint-baya-markaz]
+- الأبيض (El Abyadh) [LY0320091_el-abyadh]
+- الحمراء (El Hamra) [LY0320091_el-hamra]
+- القلعة (El Kalaa) [LY0320091_el-kalaa]
+- فجيج (Fjij) [LY0320091_fjij]
+- قبرعون (Kbar Oun) [LY0320091_kbar-oun]
+- لاركو (Larco) [LY0320091_larco]
+- الرقيبة (Rkiba) [LY0320091_rkiba]
+- تكركيبة (Tkirkibah) [LY0320091_tkirkibah]
+
+#### البريقة (Burayk)
+
+Code: LY0320092, Coordinates: 26.557, 13.113
+
+Muhallas:
+- العراسه (Aerasah) [LY0320092_aerasah]
+- العقيلة (Aqeela) [LY0320092_aqeela]
+- العرقوب (Arkoub) [LY0320092_arkoub]
+- بشر (Bechr) [LY0320092_bechr]
+- البريقة (Brega) [LY0320092_brega]
+- البريقة الجديدة (Brega jadida) [LY0320092_brega-jadida]
+- الحي الجامعي (El Hay El jamii) [LY0320092_el-hay-el-jamii]
+- علوه حده (Eloua Hada) [LY0320092_eloua-hada]
+- خور اوقيده (Khor Aoukidah) [LY0320092_khor-aoukidah]
+- البريقة المرسى (Marsa Brega) [LY0320092_marsa-brega]
+
+### وادى الشاطئ (Wadi Ashshati)
+
+Code: LY0318, Coordinates: 27.596, 12.765
+Baladiyas: 2, Muhallas: 21
+
+#### إدري الشاطئ (Adiri)
+
+Code: LY0318088, Coordinates: 27.444, 13.051
+
+Muhallas:
+- ابو قدقود (Abu Kadcod) [LY0318088_abu-kadcod]
+- أبو سليم (Abu Salim) [LY0318088_abu-salim]
+- برقن (Brguen) [LY0318088_brguen]
+- ادري (Edri) [LY0318088_edri]
+- عين المشاشية (Ein el Machachia) [LY0318088_ein-el-machachia]
+- قطة (Ketah) [LY0318088_ketah]
+- المنصورة (Mansoura) [LY0318088_mansoura]
+- ونزريك (Ounzureik) [LY0318088_ounzureik]
+- تمسان (Thomsan) [LY0318088_thomsan]
+- الزهراء (Zahra) [LY0318088_zahra]
+
+#### براك الشاطئ (Brak)
+
+Code: LY0318087, Coordinates: 27.552, 14.272
+
+Muhallas:
+- اقار (Agar) [LY0318087_agar]
+- الزوية (Al Zawiyah) [LY0318087_al-zawiyah]
+- اشكدة (Ashkdah) [LY0318087_ashkdah]
+- الزاوية (azzawiyah) [LY0318087_azzawiyah]
+- براك (Barak) [LY0318087_barak]
+- العافية (El Afia) [LY0318087_el-afia]
+- المصلي (El Mousli) [LY0318087_el-mousli]
+- القصر (El Quasr) [LY0318087_el-quasr]
+- قيرة (Qira) [LY0318087_qira]
+- زلواز (Zaloiz) [LY0318087_zaloiz]
+- الزاوية [LY0318087_]
+

@@ -1,0 +1,56 @@
+{
+  "id": "LY0106022",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "شحات",
+    "en": "Shahat",
+    "slug": "shahat"
+  },
+  "code": {
+    "id": "LY0106022",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0106",
+    "level": 2,
+    "name": {
+      "local": "الجبل الاخضر",
+      "en": "Al Jabal Al Akhdar",
+      "slug": "al-jabal-al-akhdar-ly0106"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    {
+      "id": "LY0106",
+      "level": 2,
+      "name": {
+        "local": "الجبل الاخضر",
+        "en": "Al Jabal Al Akhdar",
+        "slug": "al-jabal-al-akhdar-ly0106"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "32.808",
+    "lon": "21.87"
+  },
+  "metadata": {},
+  "source": {}
+}

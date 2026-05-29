@@ -1,0 +1,56 @@
+{
+  "id": "LY0318088",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "إدري الشاطئ",
+    "en": "Adiri",
+    "slug": "adiri"
+  },
+  "code": {
+    "id": "LY0318088",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0318",
+    "level": 2,
+    "name": {
+      "local": "وادى الشاطئ",
+      "en": "Wadi Ashshati",
+      "slug": "wadi-ashshati-ly0318"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY03",
+      "level": 1,
+      "name": {
+        "local": "الجنوب",
+        "en": "South",
+        "slug": "south-ly03"
+      }
+    },
+    {
+      "id": "LY0318",
+      "level": 2,
+      "name": {
+        "local": "وادى الشاطئ",
+        "en": "Wadi Ashshati",
+        "slug": "wadi-ashshati-ly0318"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "27.444",
+    "lon": "13.051"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,48 @@
+{
+  "id": "LY0318",
+  "level": 2,
+  "level_name": {
+    "local": "شعبية",
+    "en": "District"
+  },
+  "name": {
+    "local": "وادى الشاطئ",
+    "en": "Wadi Ashshati",
+    "slug": "wadi-ashshati-ly0318"
+  },
+  "code": {
+    "id": "LY0318",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY03",
+    "level": 1,
+    "name": {
+      "local": "الجنوب",
+      "en": "South",
+      "slug": "south-ly03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY03",
+      "level": 1,
+      "name": {
+        "local": "الجنوب",
+        "en": "South",
+        "slug": "south-ly03"
+      }
+    }
+  ],
+  "children_count": {
+    "baladiya": 2,
+    "muhalla": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "27.596",
+    "lon": "12.765"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,254 @@
+[
+  {
+    "id": "LY0216085_abu-gharah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابو غرة",
+      "en": "Abu gharah",
+      "slug": "abu-gharah"
+    },
+    "code": {
+      "id": "LY0216085_abu-gharah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216085",
+      "level": 3,
+      "name": {
+        "local": "مزدة",
+        "en": "Mizdah",
+        "slug": "mizdah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216085",
+        "level": 3,
+        "name": {
+          "local": "مزدة",
+          "en": "Mizdah",
+          "slug": "mizdah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.33",
+      "lon": "12.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216085_bani-badr",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بني بدر",
+      "en": "Bani Badr",
+      "slug": "bani-badr"
+    },
+    "code": {
+      "id": "LY0216085_bani-badr",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216085",
+      "level": 3,
+      "name": {
+        "local": "مزدة",
+        "en": "Mizdah",
+        "slug": "mizdah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216085",
+        "level": 3,
+        "name": {
+          "local": "مزدة",
+          "en": "Mizdah",
+          "slug": "mizdah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.459",
+      "lon": "12.993"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216085_el-hay-abi-sabta",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "حي ابي سبطة",
+      "en": "El hay abi sabta",
+      "slug": "el-hay-abi-sabta"
+    },
+    "code": {
+      "id": "LY0216085_el-hay-abi-sabta",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216085",
+      "level": 3,
+      "name": {
+        "local": "مزدة",
+        "en": "Mizdah",
+        "slug": "mizdah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216085",
+        "level": 3,
+        "name": {
+          "local": "مزدة",
+          "en": "Mizdah",
+          "slug": "mizdah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.447",
+      "lon": "12.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216085_vsano",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "فسانو",
+      "en": "Vsano",
+      "slug": "vsano"
+    },
+    "code": {
+      "id": "LY0216085_vsano",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216085",
+      "level": 3,
+      "name": {
+        "local": "مزدة",
+        "en": "Mizdah",
+        "slug": "mizdah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216085",
+        "level": 3,
+        "name": {
+          "local": "مزدة",
+          "en": "Mizdah",
+          "slug": "mizdah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.455",
+      "lon": "12.978"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

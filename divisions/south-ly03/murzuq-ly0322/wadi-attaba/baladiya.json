@@ -1,0 +1,56 @@
+{
+  "id": "LY0322099",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "وادي عتبة",
+    "en": "Wadi Attaba",
+    "slug": "wadi-attaba"
+  },
+  "code": {
+    "id": "LY0322099",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0322",
+    "level": 2,
+    "name": {
+      "local": "مرزق",
+      "en": "Murzuq",
+      "slug": "murzuq-ly0322"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY03",
+      "level": 1,
+      "name": {
+        "local": "الجنوب",
+        "en": "South",
+        "slug": "south-ly03"
+      }
+    },
+    {
+      "id": "LY0322",
+      "level": 2,
+      "name": {
+        "local": "مرزق",
+        "en": "Murzuq",
+        "slug": "murzuq-ly0322"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "26.094",
+    "lon": "13.557"
+  },
+  "metadata": {},
+  "source": {}
+}

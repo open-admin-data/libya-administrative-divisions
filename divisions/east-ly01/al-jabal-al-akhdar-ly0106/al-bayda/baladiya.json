@@ -1,0 +1,56 @@
+{
+  "id": "LY0106023",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "البيضاء",
+    "en": "Al Bayda",
+    "slug": "al-bayda"
+  },
+  "code": {
+    "id": "LY0106023",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0106",
+    "level": 2,
+    "name": {
+      "local": "الجبل الاخضر",
+      "en": "Al Jabal Al Akhdar",
+      "slug": "al-jabal-al-akhdar-ly0106"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    {
+      "id": "LY0106",
+      "level": 2,
+      "name": {
+        "local": "الجبل الاخضر",
+        "en": "Al Jabal Al Akhdar",
+        "slug": "al-jabal-al-akhdar-ly0106"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "32.766",
+    "lon": "21.742"
+  },
+  "metadata": {},
+  "source": {}
+}

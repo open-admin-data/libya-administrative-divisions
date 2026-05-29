@@ -1,0 +1,56 @@
+{
+  "id": "LY0104013",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "امساعد",
+    "en": "Umm Saad",
+    "slug": "umm-saad"
+  },
+  "code": {
+    "id": "LY0104013",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0104",
+    "level": 2,
+    "name": {
+      "local": "طبرق",
+      "en": "Tobruk",
+      "slug": "tobruk-ly0104"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    {
+      "id": "LY0104",
+      "level": 2,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk-ly0104"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "31.614",
+    "lon": "25.049"
+  },
+  "metadata": {},
+  "source": {}
+}

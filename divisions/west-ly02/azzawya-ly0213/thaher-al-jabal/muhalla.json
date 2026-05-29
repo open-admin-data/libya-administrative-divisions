@@ -1,0 +1,506 @@
+[
+  {
+    "id": "LY0213104_aghanayamh",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغنايمة",
+      "en": "Aghanayamh",
+      "slug": "aghanayamh"
+    },
+    "code": {
+      "id": "LY0213104_aghanayamh",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213104",
+      "level": 3,
+      "name": {
+        "local": "ظاهر الجبل",
+        "en": "Thaher Al Jabal",
+        "slug": "thaher-al-jabal"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213104",
+        "level": 3,
+        "name": {
+          "local": "ظاهر الجبل",
+          "en": "Thaher Al Jabal",
+          "slug": "thaher-al-jabal"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213104_al-roumia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الرومية",
+      "en": "AL Roumia",
+      "slug": "al-roumia"
+    },
+    "code": {
+      "id": "LY0213104_al-roumia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213104",
+      "level": 3,
+      "name": {
+        "local": "ظاهر الجبل",
+        "en": "Thaher Al Jabal",
+        "slug": "thaher-al-jabal"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213104",
+        "level": 3,
+        "name": {
+          "local": "ظاهر الجبل",
+          "en": "Thaher Al Jabal",
+          "slug": "thaher-al-jabal"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.633",
+      "lon": "12.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213104_al-zarqan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزرقان",
+      "en": "Al zarqan",
+      "slug": "al-zarqan"
+    },
+    "code": {
+      "id": "LY0213104_al-zarqan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213104",
+      "level": 3,
+      "name": {
+        "local": "ظاهر الجبل",
+        "en": "Thaher Al Jabal",
+        "slug": "thaher-al-jabal"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213104",
+        "level": 3,
+        "name": {
+          "local": "ظاهر الجبل",
+          "en": "Thaher Al Jabal",
+          "slug": "thaher-al-jabal"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.633",
+      "lon": "12.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213104_alkhalayfa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الخلايفة",
+      "en": "Alkhalayfa",
+      "slug": "alkhalayfa"
+    },
+    "code": {
+      "id": "LY0213104_alkhalayfa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213104",
+      "level": 3,
+      "name": {
+        "local": "ظاهر الجبل",
+        "en": "Thaher Al Jabal",
+        "slug": "thaher-al-jabal"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213104",
+        "level": 3,
+        "name": {
+          "local": "ظاهر الجبل",
+          "en": "Thaher Al Jabal",
+          "slug": "thaher-al-jabal"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.633",
+      "lon": "12.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213104_el-tahr",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الطهر",
+      "en": "El Tahr",
+      "slug": "el-tahr"
+    },
+    "code": {
+      "id": "LY0213104_el-tahr",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213104",
+      "level": 3,
+      "name": {
+        "local": "ظاهر الجبل",
+        "en": "Thaher Al Jabal",
+        "slug": "thaher-al-jabal"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213104",
+        "level": 3,
+        "name": {
+          "local": "ظاهر الجبل",
+          "en": "Thaher Al Jabal",
+          "slug": "thaher-al-jabal"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.633",
+      "lon": "12.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213104_um-jersan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ام الجرسان",
+      "en": "Um Jersan",
+      "slug": "um-jersan"
+    },
+    "code": {
+      "id": "LY0213104_um-jersan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213104",
+      "level": 3,
+      "name": {
+        "local": "ظاهر الجبل",
+        "en": "Thaher Al Jabal",
+        "slug": "thaher-al-jabal"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213104",
+        "level": 3,
+        "name": {
+          "local": "ظاهر الجبل",
+          "en": "Thaher Al Jabal",
+          "slug": "thaher-al-jabal"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.992",
+      "lon": "12.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213104_wames",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "وامس",
+      "en": "Wames",
+      "slug": "wames"
+    },
+    "code": {
+      "id": "LY0213104_wames",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213104",
+      "level": 3,
+      "name": {
+        "local": "ظاهر الجبل",
+        "en": "Thaher Al Jabal",
+        "slug": "thaher-al-jabal"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213104",
+        "level": 3,
+        "name": {
+          "local": "ظاهر الجبل",
+          "en": "Thaher Al Jabal",
+          "slug": "thaher-al-jabal"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.633",
+      "lon": "12.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213104_zahir-yafran",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الظاهر/يفرن",
+      "en": "Zahir / Yafran",
+      "slug": "zahir-yafran"
+    },
+    "code": {
+      "id": "LY0213104_zahir-yafran",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213104",
+      "level": 3,
+      "name": {
+        "local": "ظاهر الجبل",
+        "en": "Thaher Al Jabal",
+        "slug": "thaher-al-jabal"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213104",
+        "level": 3,
+        "name": {
+          "local": "ظاهر الجبل",
+          "en": "Thaher Al Jabal",
+          "slug": "thaher-al-jabal"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.633",
+      "lon": "12.555"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

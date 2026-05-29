@@ -1,0 +1,758 @@
+[
+  {
+    "id": "LY0215067_abi-aradah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أبي عرادة",
+      "en": "Abi Aradah",
+      "slug": "abi-aradah"
+    },
+    "code": {
+      "id": "LY0215067_abi-aradah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215067",
+      "level": 3,
+      "name": {
+        "local": "الجميل",
+        "en": "Aljmail",
+        "slug": "aljmail"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215067",
+        "level": 3,
+        "name": {
+          "local": "الجميل",
+          "en": "Aljmail",
+          "slug": "aljmail"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.853",
+      "lon": "12.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215067_al-akrabiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العقربية",
+      "en": "Al akrabiyah",
+      "slug": "al-akrabiyah"
+    },
+    "code": {
+      "id": "LY0215067_al-akrabiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215067",
+      "level": 3,
+      "name": {
+        "local": "الجميل",
+        "en": "Aljmail",
+        "slug": "aljmail"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215067",
+        "level": 3,
+        "name": {
+          "local": "الجميل",
+          "en": "Aljmail",
+          "slug": "aljmail"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.853",
+      "lon": "12.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215067_al-dhadawdah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الذداودة",
+      "en": "Al dhadawdah",
+      "slug": "al-dhadawdah"
+    },
+    "code": {
+      "id": "LY0215067_al-dhadawdah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215067",
+      "level": 3,
+      "name": {
+        "local": "الجميل",
+        "en": "Aljmail",
+        "slug": "aljmail"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215067",
+        "level": 3,
+        "name": {
+          "local": "الجميل",
+          "en": "Aljmail",
+          "slug": "aljmail"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.83",
+      "lon": "12.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215067_al-jamil-al-markaz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجميل المركز",
+      "en": "Al jamil al markaz",
+      "slug": "al-jamil-al-markaz"
+    },
+    "code": {
+      "id": "LY0215067_al-jamil-al-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215067",
+      "level": 3,
+      "name": {
+        "local": "الجميل",
+        "en": "Aljmail",
+        "slug": "aljmail"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215067",
+        "level": 3,
+        "name": {
+          "local": "الجميل",
+          "en": "Aljmail",
+          "slug": "aljmail"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.851",
+      "lon": "12.073"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215067_al-maydan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الميدان",
+      "en": "al maydan",
+      "slug": "al-maydan"
+    },
+    "code": {
+      "id": "LY0215067_al-maydan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215067",
+      "level": 3,
+      "name": {
+        "local": "الجميل",
+        "en": "Aljmail",
+        "slug": "aljmail"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215067",
+        "level": 3,
+        "name": {
+          "local": "الجميل",
+          "en": "Aljmail",
+          "slug": "aljmail"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.853",
+      "lon": "12.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215067_al-minshiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المنشية",
+      "en": "Al minshiyah",
+      "slug": "al-minshiyah"
+    },
+    "code": {
+      "id": "LY0215067_al-minshiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215067",
+      "level": 3,
+      "name": {
+        "local": "الجميل",
+        "en": "Aljmail",
+        "slug": "aljmail"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215067",
+        "level": 3,
+        "name": {
+          "local": "الجميل",
+          "en": "Aljmail",
+          "slug": "aljmail"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.853",
+      "lon": "12.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215067_bin-shaiib",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بن شعيب",
+      "en": "bin shaiib",
+      "slug": "bin-shaiib"
+    },
+    "code": {
+      "id": "LY0215067_bin-shaiib",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215067",
+      "level": 3,
+      "name": {
+        "local": "الجميل",
+        "en": "Aljmail",
+        "slug": "aljmail"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215067",
+        "level": 3,
+        "name": {
+          "local": "الجميل",
+          "en": "Aljmail",
+          "slug": "aljmail"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.853",
+      "lon": "12.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215067_bir-al-holw",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بئر الحلو",
+      "en": "bir al holw",
+      "slug": "bir-al-holw"
+    },
+    "code": {
+      "id": "LY0215067_bir-al-holw",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215067",
+      "level": 3,
+      "name": {
+        "local": "الجميل",
+        "en": "Aljmail",
+        "slug": "aljmail"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215067",
+        "level": 3,
+        "name": {
+          "local": "الجميل",
+          "en": "Aljmail",
+          "slug": "aljmail"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.853",
+      "lon": "12.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215067_hamda",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "حمدة",
+      "en": "Hamda",
+      "slug": "hamda"
+    },
+    "code": {
+      "id": "LY0215067_hamda",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215067",
+      "level": 3,
+      "name": {
+        "local": "الجميل",
+        "en": "Aljmail",
+        "slug": "aljmail"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215067",
+        "level": 3,
+        "name": {
+          "local": "الجميل",
+          "en": "Aljmail",
+          "slug": "aljmail"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.84",
+      "lon": "12.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215067_jinan-bin-nassib",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جنان بن نصيب",
+      "en": "Jinan bin nassib",
+      "slug": "jinan-bin-nassib"
+    },
+    "code": {
+      "id": "LY0215067_jinan-bin-nassib",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215067",
+      "level": 3,
+      "name": {
+        "local": "الجميل",
+        "en": "Aljmail",
+        "slug": "aljmail"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215067",
+        "level": 3,
+        "name": {
+          "local": "الجميل",
+          "en": "Aljmail",
+          "slug": "aljmail"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.853",
+      "lon": "12.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215067_kaberat-al-ekhbas",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "كبيرة الاخباء",
+      "en": "Kaberat Al Ekhba's",
+      "slug": "kaberat-al-ekhbas"
+    },
+    "code": {
+      "id": "LY0215067_kaberat-al-ekhbas",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215067",
+      "level": 3,
+      "name": {
+        "local": "الجميل",
+        "en": "Aljmail",
+        "slug": "aljmail"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215067",
+        "level": 3,
+        "name": {
+          "local": "الجميل",
+          "en": "Aljmail",
+          "slug": "aljmail"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.853",
+      "lon": "12.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215067_um-aziz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ام عزيز",
+      "en": "Um Aziz",
+      "slug": "um-aziz"
+    },
+    "code": {
+      "id": "LY0215067_um-aziz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215067",
+      "level": 3,
+      "name": {
+        "local": "الجميل",
+        "en": "Aljmail",
+        "slug": "aljmail"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215067",
+        "level": 3,
+        "name": {
+          "local": "الجميل",
+          "en": "Aljmail",
+          "slug": "aljmail"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.853",
+      "lon": "12.06"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

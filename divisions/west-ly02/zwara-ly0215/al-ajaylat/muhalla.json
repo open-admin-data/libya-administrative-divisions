@@ -1,0 +1,506 @@
+[
+  {
+    "id": "LY0215064_al-hinshirr",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الهنشير",
+      "en": "Al hinshirr",
+      "slug": "al-hinshirr"
+    },
+    "code": {
+      "id": "LY0215064_al-hinshirr",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215064",
+      "level": 3,
+      "name": {
+        "local": "العجيلات",
+        "en": "Al Ajaylat",
+        "slug": "al-ajaylat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215064",
+        "level": 3,
+        "name": {
+          "local": "العجيلات",
+          "en": "Al Ajaylat",
+          "slug": "al-ajaylat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.898",
+      "lon": "13.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215064_al-jadidah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجديدة",
+      "en": "Al jadidah",
+      "slug": "al-jadidah"
+    },
+    "code": {
+      "id": "LY0215064_al-jadidah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215064",
+      "level": 3,
+      "name": {
+        "local": "العجيلات",
+        "en": "Al Ajaylat",
+        "slug": "al-ajaylat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215064",
+        "level": 3,
+        "name": {
+          "local": "العجيلات",
+          "en": "Al Ajaylat",
+          "slug": "al-ajaylat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.804",
+      "lon": "12.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215064_al-jananat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجنانات",
+      "en": "Al jananat",
+      "slug": "al-jananat"
+    },
+    "code": {
+      "id": "LY0215064_al-jananat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215064",
+      "level": 3,
+      "name": {
+        "local": "العجيلات",
+        "en": "Al Ajaylat",
+        "slug": "al-ajaylat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215064",
+        "level": 3,
+        "name": {
+          "local": "العجيلات",
+          "en": "Al Ajaylat",
+          "slug": "al-ajaylat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.758",
+      "lon": "12.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215064_al-nassr",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "النصر",
+      "en": "Al nassr",
+      "slug": "al-nassr"
+    },
+    "code": {
+      "id": "LY0215064_al-nassr",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215064",
+      "level": 3,
+      "name": {
+        "local": "العجيلات",
+        "en": "Al Ajaylat",
+        "slug": "al-ajaylat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215064",
+        "level": 3,
+        "name": {
+          "local": "العجيلات",
+          "en": "Al Ajaylat",
+          "slug": "al-ajaylat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.742",
+      "lon": "12.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215064_assidra",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السدرة",
+      "en": "Assidra",
+      "slug": "assidra"
+    },
+    "code": {
+      "id": "LY0215064_assidra",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215064",
+      "level": 3,
+      "name": {
+        "local": "العجيلات",
+        "en": "Al Ajaylat",
+        "slug": "al-ajaylat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215064",
+        "level": 3,
+        "name": {
+          "local": "العجيلات",
+          "en": "Al Ajaylat",
+          "slug": "al-ajaylat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.758",
+      "lon": "12.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215064_ghut-arrawdhah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "غوط الروضة",
+      "en": "Ghut arrawdhah",
+      "slug": "ghut-arrawdhah"
+    },
+    "code": {
+      "id": "LY0215064_ghut-arrawdhah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215064",
+      "level": 3,
+      "name": {
+        "local": "العجيلات",
+        "en": "Al Ajaylat",
+        "slug": "al-ajaylat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215064",
+        "level": 3,
+        "name": {
+          "local": "العجيلات",
+          "en": "Al Ajaylat",
+          "slug": "al-ajaylat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.758",
+      "lon": "12.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215064_jinan-attiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جنان عطية",
+      "en": "Jinan attiyah",
+      "slug": "jinan-attiyah"
+    },
+    "code": {
+      "id": "LY0215064_jinan-attiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215064",
+      "level": 3,
+      "name": {
+        "local": "العجيلات",
+        "en": "Al Ajaylat",
+        "slug": "al-ajaylat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215064",
+        "level": 3,
+        "name": {
+          "local": "العجيلات",
+          "en": "Al Ajaylat",
+          "slug": "al-ajaylat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.766",
+      "lon": "12.338"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215064_sidi-ahmad",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي احمد",
+      "en": "Sidi ahmad",
+      "slug": "sidi-ahmad"
+    },
+    "code": {
+      "id": "LY0215064_sidi-ahmad",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215064",
+      "level": 3,
+      "name": {
+        "local": "العجيلات",
+        "en": "Al Ajaylat",
+        "slug": "al-ajaylat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215064",
+        "level": 3,
+        "name": {
+          "local": "العجيلات",
+          "en": "Al Ajaylat",
+          "slug": "al-ajaylat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.758",
+      "lon": "12.378"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

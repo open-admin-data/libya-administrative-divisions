@@ -1,0 +1,48 @@
+{
+  "id": "LY0103",
+  "level": 2,
+  "level_name": {
+    "local": "شعبية",
+    "en": "District"
+  },
+  "name": {
+    "local": "بنغازي",
+    "en": "Benghazi",
+    "slug": "benghazi-ly0103"
+  },
+  "code": {
+    "id": "LY0103",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY01",
+    "level": 1,
+    "name": {
+      "local": "الشرق",
+      "en": "East",
+      "slug": "east-ly01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    }
+  ],
+  "children_count": {
+    "baladiya": 5,
+    "muhalla": 88
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "31.778",
+    "lon": "20.443"
+  },
+  "metadata": {},
+  "source": {}
+}

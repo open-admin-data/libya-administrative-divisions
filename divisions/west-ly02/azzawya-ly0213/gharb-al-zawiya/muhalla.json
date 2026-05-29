@@ -1,0 +1,695 @@
+[
+  {
+    "id": "LY0213100_abu-issa---sabriyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابوعيس – الصابرية",
+      "en": "Abu Issa - Sabriyah",
+      "slug": "abu-issa---sabriyah"
+    },
+    "code": {
+      "id": "LY0213100_abu-issa---sabriyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213100",
+      "level": 3,
+      "name": {
+        "local": "غرب الزاوية",
+        "en": "Gharb Al Zawiya",
+        "slug": "gharb-al-zawiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213100",
+        "level": 3,
+        "name": {
+          "local": "غرب الزاوية",
+          "en": "Gharb Al Zawiya",
+          "slug": "gharb-al-zawiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.753",
+      "lon": "12.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213100_al-harcha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحرشة",
+      "en": "Al harcha",
+      "slug": "al-harcha"
+    },
+    "code": {
+      "id": "LY0213100_al-harcha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213100",
+      "level": 3,
+      "name": {
+        "local": "غرب الزاوية",
+        "en": "Gharb Al Zawiya",
+        "slug": "gharb-al-zawiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213100",
+        "level": 3,
+        "name": {
+          "local": "غرب الزاوية",
+          "en": "Gharb Al Zawiya",
+          "slug": "gharb-al-zawiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.764",
+      "lon": "12.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213100_al-khadhra",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الخضراء",
+      "en": "Al khadhra",
+      "slug": "al-khadhra"
+    },
+    "code": {
+      "id": "LY0213100_al-khadhra",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213100",
+      "level": 3,
+      "name": {
+        "local": "غرب الزاوية",
+        "en": "Gharb Al Zawiya",
+        "slug": "gharb-al-zawiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213100",
+        "level": 3,
+        "name": {
+          "local": "غرب الزاوية",
+          "en": "Gharb Al Zawiya",
+          "slug": "gharb-al-zawiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.767",
+      "lon": "12.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213100_al-rabita",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الرابطة",
+      "en": "Al rabita",
+      "slug": "al-rabita"
+    },
+    "code": {
+      "id": "LY0213100_al-rabita",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213100",
+      "level": 3,
+      "name": {
+        "local": "غرب الزاوية",
+        "en": "Gharb Al Zawiya",
+        "slug": "gharb-al-zawiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213100",
+        "level": 3,
+        "name": {
+          "local": "غرب الزاوية",
+          "en": "Gharb Al Zawiya",
+          "slug": "gharb-al-zawiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.767",
+      "lon": "12.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213100_almatard-al-charquia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المطردالشرقية",
+      "en": "Almatard al charquia",
+      "slug": "almatard-al-charquia"
+    },
+    "code": {
+      "id": "LY0213100_almatard-al-charquia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213100",
+      "level": 3,
+      "name": {
+        "local": "غرب الزاوية",
+        "en": "Gharb Al Zawiya",
+        "slug": "gharb-al-zawiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213100",
+        "level": 3,
+        "name": {
+          "local": "غرب الزاوية",
+          "en": "Gharb Al Zawiya",
+          "slug": "gharb-al-zawiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.762",
+      "lon": "12.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213100_amory",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العموري",
+      "en": "Amory",
+      "slug": "amory"
+    },
+    "code": {
+      "id": "LY0213100_amory",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213100",
+      "level": 3,
+      "name": {
+        "local": "غرب الزاوية",
+        "en": "Gharb Al Zawiya",
+        "slug": "gharb-al-zawiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213100",
+        "level": 3,
+        "name": {
+          "local": "غرب الزاوية",
+          "en": "Gharb Al Zawiya",
+          "slug": "gharb-al-zawiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.767",
+      "lon": "12.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213100_matrad",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المطرد",
+      "en": "Matrad",
+      "slug": "matrad"
+    },
+    "code": {
+      "id": "LY0213100_matrad",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213100",
+      "level": 3,
+      "name": {
+        "local": "غرب الزاوية",
+        "en": "Gharb Al Zawiya",
+        "slug": "gharb-al-zawiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213100",
+        "level": 3,
+        "name": {
+          "local": "غرب الزاوية",
+          "en": "Gharb Al Zawiya",
+          "slug": "gharb-al-zawiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.776",
+      "lon": "12.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213100_ragouba",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الراقوبة",
+      "en": "Ragouba",
+      "slug": "ragouba"
+    },
+    "code": {
+      "id": "LY0213100_ragouba",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213100",
+      "level": 3,
+      "name": {
+        "local": "غرب الزاوية",
+        "en": "Gharb Al Zawiya",
+        "slug": "gharb-al-zawiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213100",
+        "level": 3,
+        "name": {
+          "local": "غرب الزاوية",
+          "en": "Gharb Al Zawiya",
+          "slug": "gharb-al-zawiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.767",
+      "lon": "12.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213100_sabriya-charquia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الصابرية \\الشرقية",
+      "en": "Sabriya  charquia",
+      "slug": "sabriya-charquia"
+    },
+    "code": {
+      "id": "LY0213100_sabriya-charquia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213100",
+      "level": 3,
+      "name": {
+        "local": "غرب الزاوية",
+        "en": "Gharb Al Zawiya",
+        "slug": "gharb-al-zawiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213100",
+        "level": 3,
+        "name": {
+          "local": "غرب الزاوية",
+          "en": "Gharb Al Zawiya",
+          "slug": "gharb-al-zawiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.728",
+      "lon": "12.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213100_sabriyah-gharbia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الصابرية \\الغربية",
+      "en": "Sabriyah gharbia",
+      "slug": "sabriyah-gharbia"
+    },
+    "code": {
+      "id": "LY0213100_sabriyah-gharbia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213100",
+      "level": 3,
+      "name": {
+        "local": "غرب الزاوية",
+        "en": "Gharb Al Zawiya",
+        "slug": "gharb-al-zawiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213100",
+        "level": 3,
+        "name": {
+          "local": "غرب الزاوية",
+          "en": "Gharb Al Zawiya",
+          "slug": "gharb-al-zawiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.724",
+      "lon": "12.615"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0213100_taianiah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الطيانية",
+      "en": "Taianiah",
+      "slug": "taianiah"
+    },
+    "code": {
+      "id": "LY0213100_taianiah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0213100",
+      "level": 3,
+      "name": {
+        "local": "غرب الزاوية",
+        "en": "Gharb Al Zawiya",
+        "slug": "gharb-al-zawiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0213",
+        "level": 2,
+        "name": {
+          "local": "الزاوية",
+          "en": "Azzawya",
+          "slug": "azzawya-ly0213"
+        }
+      },
+      {
+        "id": "LY0213100",
+        "level": 3,
+        "name": {
+          "local": "غرب الزاوية",
+          "en": "Gharb Al Zawiya",
+          "slug": "gharb-al-zawiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.767",
+      "lon": "12.626"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

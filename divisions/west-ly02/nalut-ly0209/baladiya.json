@@ -1,0 +1,450 @@
+[
+  {
+    "id": "LY0209030",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "الحرابة",
+      "en": "Al Harabah",
+      "slug": "al-harabah"
+    },
+    "code": {
+      "id": "LY0209030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209",
+      "level": 2,
+      "name": {
+        "local": "نالوت",
+        "en": "Nalut",
+        "slug": "nalut-ly0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.774",
+      "lon": "11.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209032",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "الحوامد",
+      "en": "Al Hawamid",
+      "slug": "al-hawamid"
+    },
+    "code": {
+      "id": "LY0209032",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209",
+      "level": 2,
+      "name": {
+        "local": "نالوت",
+        "en": "Nalut",
+        "slug": "nalut-ly0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.975",
+      "lon": "11.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209036",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "باطن الجبل",
+      "en": "Baten Al Jabal",
+      "slug": "baten-al-jabal"
+    },
+    "code": {
+      "id": "LY0209036",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209",
+      "level": 2,
+      "name": {
+        "local": "نالوت",
+        "en": "Nalut",
+        "slug": "nalut-ly0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.032",
+      "lon": "11.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209035",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "درج",
+      "en": "Dirj",
+      "slug": "dirj"
+    },
+    "code": {
+      "id": "LY0209035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209",
+      "level": 2,
+      "name": {
+        "local": "نالوت",
+        "en": "Nalut",
+        "slug": "nalut-ly0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.164",
+      "lon": "10.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209029",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "غدامس",
+      "en": "Gadamis",
+      "slug": "gadamis"
+    },
+    "code": {
+      "id": "LY0209029",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209",
+      "level": 2,
+      "name": {
+        "local": "نالوت",
+        "en": "Nalut",
+        "slug": "nalut-ly0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.126",
+      "lon": "9.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209031",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "كاباو",
+      "en": "Kabaw",
+      "slug": "kabaw"
+    },
+    "code": {
+      "id": "LY0209031",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209",
+      "level": 2,
+      "name": {
+        "local": "نالوت",
+        "en": "Nalut",
+        "slug": "nalut-ly0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.846",
+      "lon": "11.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209033",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "نالوت",
+      "en": "Nalut",
+      "slug": "nalut"
+    },
+    "code": {
+      "id": "LY0209033",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209",
+      "level": 2,
+      "name": {
+        "local": "نالوت",
+        "en": "Nalut",
+        "slug": "nalut-ly0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.864",
+      "lon": "10.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209034",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "وازن",
+      "en": "Wazin",
+      "slug": "wazin"
+    },
+    "code": {
+      "id": "LY0209034",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209",
+      "level": 2,
+      "name": {
+        "local": "نالوت",
+        "en": "Nalut",
+        "slug": "nalut-ly0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.946",
+      "lon": "10.67"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

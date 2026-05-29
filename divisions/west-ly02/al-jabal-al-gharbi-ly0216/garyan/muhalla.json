@@ -1,0 +1,2522 @@
+[
+  {
+    "id": "LY0216075_abu-jafaar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابو جعفر",
+      "en": "Abu jafaar",
+      "slug": "abu-jafaar"
+    },
+    "code": {
+      "id": "LY0216075_abu-jafaar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.172",
+      "lon": "13.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_abu-yaghlan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابوغيلان",
+      "en": "Abu yaghlan",
+      "slug": "abu-yaghlan"
+    },
+    "code": {
+      "id": "LY0216075_abu-yaghlan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.256",
+      "lon": "13.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_abu-zayan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابوزيان",
+      "en": "Abu zayan",
+      "slug": "abu-zayan"
+    },
+    "code": {
+      "id": "LY0216075_abu-zayan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.1",
+      "lon": "12.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_al-bahriyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البحرية",
+      "en": "Al bahriyah",
+      "slug": "al-bahriyah"
+    },
+    "code": {
+      "id": "LY0216075_al-bahriyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.172",
+      "lon": "13.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_al-baydha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البيضاء",
+      "en": "Al baydha",
+      "slug": "al-baydha"
+    },
+    "code": {
+      "id": "LY0216075_al-baydha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.11",
+      "lon": "13.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_al-burj",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البرج",
+      "en": "Al burj",
+      "slug": "al-burj"
+    },
+    "code": {
+      "id": "LY0216075_al-burj",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.16",
+      "lon": "12.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_al-busiri",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البوصيري",
+      "en": "Al busiri",
+      "slug": "al-busiri"
+    },
+    "code": {
+      "id": "LY0216075_al-busiri",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.219",
+      "lon": "13.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_al-dayasir",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الدياسير",
+      "en": "Al dayasir",
+      "slug": "al-dayasir"
+    },
+    "code": {
+      "id": "LY0216075_al-dayasir",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.146",
+      "lon": "12.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_al-jaafira",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجعافرة",
+      "en": "Al jaafira",
+      "slug": "al-jaafira"
+    },
+    "code": {
+      "id": "LY0216075_al-jaafira",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.455",
+      "lon": "12.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_al-jahisha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجحيشة",
+      "en": "Al jahisha",
+      "slug": "al-jahisha"
+    },
+    "code": {
+      "id": "LY0216075_al-jahisha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.098",
+      "lon": "12.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_al-janub-abu-zayan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجنوب / ابو زيان",
+      "en": "Al janub / Abu zayan",
+      "slug": "al-janub-abu-zayan"
+    },
+    "code": {
+      "id": "LY0216075_al-janub-abu-zayan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.172",
+      "lon": "13.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_al-kaliba",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الكليبة",
+      "en": "Al kaliba",
+      "slug": "al-kaliba"
+    },
+    "code": {
+      "id": "LY0216075_al-kaliba",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.052",
+      "lon": "12.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_al-kassbah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القصبة",
+      "en": "Al kassbah",
+      "slug": "al-kassbah"
+    },
+    "code": {
+      "id": "LY0216075_al-kassbah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.172",
+      "lon": "13.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_al-kawassim",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القواسم",
+      "en": "Al kawassim",
+      "slug": "al-kawassim"
+    },
+    "code": {
+      "id": "LY0216075_al-kawassim",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.217",
+      "lon": "13.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_al-magharibah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المغاربة",
+      "en": "Al magharibah",
+      "slug": "al-magharibah"
+    },
+    "code": {
+      "id": "LY0216075_al-magharibah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.085",
+      "lon": "12.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_al-rabita-al-gharbiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الرابطة الغربية",
+      "en": "Al rabita Al gharbiyah",
+      "slug": "al-rabita-al-gharbiyah"
+    },
+    "code": {
+      "id": "LY0216075_al-rabita-al-gharbiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.169",
+      "lon": "12.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_al-rabita-al-sharkiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الرابطة الشرقية",
+      "en": "Al rabita Al sharkiyah",
+      "slug": "al-rabita-al-sharkiyah"
+    },
+    "code": {
+      "id": "LY0216075_al-rabita-al-sharkiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.158",
+      "lon": "12.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_al-shikh",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشيخ",
+      "en": "Al shikh",
+      "slug": "al-shikh"
+    },
+    "code": {
+      "id": "LY0216075_al-shikh",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.162",
+      "lon": "13.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_al-wasat-abu-zayan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوسط  / ابو زيان",
+      "en": "Al wasat / Abu zayan",
+      "slug": "al-wasat-abu-zayan"
+    },
+    "code": {
+      "id": "LY0216075_al-wasat-abu-zayan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.172",
+      "lon": "13.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_al-wasattal-kawassim",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوسط  / القواسم",
+      "en": "Al wasatt/al kawassim",
+      "slug": "al-wasattal-kawassim"
+    },
+    "code": {
+      "id": "LY0216075_al-wasattal-kawassim",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.214",
+      "lon": "13.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_al-wihda",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوحدة",
+      "en": "Al wihda",
+      "slug": "al-wihda"
+    },
+    "code": {
+      "id": "LY0216075_al-wihda",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.172",
+      "lon": "13.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_assawaidiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السواعدية",
+      "en": "Assawaidiyah",
+      "slug": "assawaidiyah"
+    },
+    "code": {
+      "id": "LY0216075_assawaidiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.222",
+      "lon": "13.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_awlad-bin-yakub",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد بن يعقوب",
+      "en": "Awlad bin yakub",
+      "slug": "awlad-bin-yakub"
+    },
+    "code": {
+      "id": "LY0216075_awlad-bin-yakub",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.152",
+      "lon": "12.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_awlad-brik",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اولاد بريك",
+      "en": "Awlad brik",
+      "slug": "awlad-brik"
+    },
+    "code": {
+      "id": "LY0216075_awlad-brik",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.172",
+      "lon": "13.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_bani-wazir",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بني وزير",
+      "en": "Bani wazir",
+      "slug": "bani-wazir"
+    },
+    "code": {
+      "id": "LY0216075_bani-wazir",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.085",
+      "lon": "12.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_ghut-arrih",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "غوط الريح",
+      "en": "ghut arrih",
+      "slug": "ghut-arrih"
+    },
+    "code": {
+      "id": "LY0216075_ghut-arrih",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.172",
+      "lon": "13.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_imsufin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "امسوفين",
+      "en": "Imsufin",
+      "slug": "imsufin"
+    },
+    "code": {
+      "id": "LY0216075_imsufin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.09",
+      "lon": "13.032"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_insirr",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "انصير",
+      "en": "Insirr",
+      "slug": "insirr"
+    },
+    "code": {
+      "id": "LY0216075_insirr",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.172",
+      "lon": "13.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_katiss",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قطيس",
+      "en": "Katiss",
+      "slug": "katiss"
+    },
+    "code": {
+      "id": "LY0216075_katiss",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.172",
+      "lon": "13.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_kbaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قباع",
+      "en": "kbaa",
+      "slug": "kbaa"
+    },
+    "code": {
+      "id": "LY0216075_kbaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.095",
+      "lon": "13.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_kmatah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قماطة",
+      "en": "Kmatah",
+      "slug": "kmatah"
+    },
+    "code": {
+      "id": "LY0216075_kmatah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.167",
+      "lon": "13.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_sdi-yakub",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي يعقوب",
+      "en": "Sdi yakub",
+      "slug": "sdi-yakub"
+    },
+    "code": {
+      "id": "LY0216075_sdi-yakub",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.151",
+      "lon": "12.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_shaatan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شعتان",
+      "en": "Shaatan",
+      "slug": "shaatan"
+    },
+    "code": {
+      "id": "LY0216075_shaatan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.086",
+      "lon": "13.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_sidi-antat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي انطاط",
+      "en": "Sidi antat",
+      "slug": "sidi-antat"
+    },
+    "code": {
+      "id": "LY0216075_sidi-antat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.172",
+      "lon": "13.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_sidi-khalifa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي اخليفة",
+      "en": "Sidi Khalifa",
+      "slug": "sidi-khalifa"
+    },
+    "code": {
+      "id": "LY0216075_sidi-khalifa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.172",
+      "lon": "13.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_sidi-mussa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي موسى",
+      "en": "Sidi mussa",
+      "slug": "sidi-mussa"
+    },
+    "code": {
+      "id": "LY0216075_sidi-mussa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.172",
+      "lon": "13.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_taghirnah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تغرنة",
+      "en": "Taghirnah",
+      "slug": "taghirnah"
+    },
+    "code": {
+      "id": "LY0216075_taghirnah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.13",
+      "lon": "12.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_taghsat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تغسات",
+      "en": "Taghsat",
+      "slug": "taghsat"
+    },
+    "code": {
+      "id": "LY0216075_taghsat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.17",
+      "lon": "13.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_usaddin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اوسادن",
+      "en": "Usaddin",
+      "slug": "usaddin"
+    },
+    "code": {
+      "id": "LY0216075_usaddin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.096",
+      "lon": "13.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216075_wadi-al-arbaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "وادي الارباع",
+      "en": "wadi al arbaa",
+      "slug": "wadi-al-arbaa"
+    },
+    "code": {
+      "id": "LY0216075_wadi-al-arbaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216075",
+      "level": 3,
+      "name": {
+        "local": "غريان",
+        "en": "Garyan",
+        "slug": "garyan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216075",
+        "level": 3,
+        "name": {
+          "local": "غريان",
+          "en": "Garyan",
+          "slug": "garyan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.172",
+      "lon": "13.021"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,1577 @@
+[
+  {
+    "id": "LY0211046_abu-dhirr-al-ghafari",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أبو ذر الغفاري",
+      "en": "Abu dhirr al ghafari",
+      "slug": "abu-dhirr-al-ghafari"
+    },
+    "code": {
+      "id": "LY0211046_abu-dhirr-al-ghafari",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.791",
+      "lon": "13.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_abu-salim-al-janubi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابو سليم الجنوبي",
+      "en": "Abu Salim al janubi",
+      "slug": "abu-salim-al-janubi"
+    },
+    "code": {
+      "id": "LY0211046_abu-salim-al-janubi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.842",
+      "lon": "13.171"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_al-hadhba-al-khadra",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الهضبة الخضراء",
+      "en": "Al hadhba al khadra",
+      "slug": "al-hadhba-al-khadra"
+    },
+    "code": {
+      "id": "LY0211046_al-hadhba-al-khadra",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.843",
+      "lon": "13.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_al-hussein",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحسين",
+      "en": "Al hussein",
+      "slug": "al-hussein"
+    },
+    "code": {
+      "id": "LY0211046_al-hussein",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.794",
+      "lon": "13.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_al-karya-al-damaniya",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القرية الضمانية",
+      "en": "Al karya al damaniya",
+      "slug": "al-karya-al-damaniya"
+    },
+    "code": {
+      "id": "LY0211046_al-karya-al-damaniya",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.855",
+      "lon": "13.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_al-zubeiyr",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزبير",
+      "en": "Al zubeiyr",
+      "slug": "al-zubeiyr"
+    },
+    "code": {
+      "id": "LY0211046_al-zubeiyr",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.847",
+      "lon": "13.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_azzahf-al-akhdhar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزحف الاخضر",
+      "en": "Azzahf al akhdhar",
+      "slug": "azzahf-al-akhdhar"
+    },
+    "code": {
+      "id": "LY0211046_azzahf-al-akhdhar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.852",
+      "lon": "13.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_bab-akkara",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "باب عكارة",
+      "en": "Bab akkara",
+      "slug": "bab-akkara"
+    },
+    "code": {
+      "id": "LY0211046_bab-akkara",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.866",
+      "lon": "13.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_bab-assalam",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "باب السلام",
+      "en": "Bab Assalam",
+      "slug": "bab-assalam"
+    },
+    "code": {
+      "id": "LY0211046_bab-assalam",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.873",
+      "lon": "13.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_bab-bin-ghshir",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "باب بن غشير",
+      "en": "Bab bin ghshir",
+      "slug": "bab-bin-ghshir"
+    },
+    "code": {
+      "id": "LY0211046_bab-bin-ghshir",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.871",
+      "lon": "13.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_bab-tripoli",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "باب طرابلس",
+      "en": "Bab tripoli",
+      "slug": "bab-tripoli"
+    },
+    "code": {
+      "id": "LY0211046_bab-tripoli",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.839",
+      "lon": "13.143"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_bluza",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بلوزة",
+      "en": "Bluza",
+      "slug": "bluza"
+    },
+    "code": {
+      "id": "LY0211046_bluza",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.847",
+      "lon": "13.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_hay-12-mars",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "حي 12 مارس",
+      "en": "Hay 12 mars",
+      "slug": "hay-12-mars"
+    },
+    "code": {
+      "id": "LY0211046_hay-12-mars",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.852",
+      "lon": "13.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_hay-al-akwakh",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "حي الاكواخ",
+      "en": "Hay al akwakh",
+      "slug": "hay-al-akwakh"
+    },
+    "code": {
+      "id": "LY0211046_hay-al-akwakh",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.842",
+      "lon": "13.155"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_hay-al-intissar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "حي الأنتصار",
+      "en": "Hay al intissar",
+      "slug": "hay-al-intissar"
+    },
+    "code": {
+      "id": "LY0211046_hay-al-intissar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.853",
+      "lon": "13.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_hay-al-mujahidin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "حي المجاهدين",
+      "en": "Hay al mujahidin",
+      "slug": "hay-al-mujahidin"
+    },
+    "code": {
+      "id": "LY0211046_hay-al-mujahidin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.859",
+      "lon": "13.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_hay-dimashk",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "حي دمشق",
+      "en": "Hay dimashk",
+      "slug": "hay-dimashk"
+    },
+    "code": {
+      "id": "LY0211046_hay-dimashk",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.855",
+      "lon": "13.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_hay-salah-eddin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "حي صلاح الدين",
+      "en": "Hay salah eddin",
+      "slug": "hay-salah-eddin"
+    },
+    "code": {
+      "id": "LY0211046_hay-salah-eddin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.847",
+      "lon": "13.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_ibn-al-mandur",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابن المنظور",
+      "en": "Ibn al mandur",
+      "slug": "ibn-al-mandur"
+    },
+    "code": {
+      "id": "LY0211046_ibn-al-mandur",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.824",
+      "lon": "13.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_khalid-bin-walid",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "خالد بن وليد",
+      "en": "Khalid bin walid",
+      "slug": "khalid-bin-walid"
+    },
+    "code": {
+      "id": "LY0211046_khalid-bin-walid",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.84",
+      "lon": "13.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_mashruu-al-hadhba-zirai",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مشروع الهضبة الزراعي",
+      "en": "Mashruu Al hadhba zirai",
+      "slug": "mashruu-al-hadhba-zirai"
+    },
+    "code": {
+      "id": "LY0211046_mashruu-al-hadhba-zirai",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.817",
+      "lon": "13.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_shari-azzawiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شارع الزاوية",
+      "en": "Shari azzawiyah",
+      "slug": "shari-azzawiyah"
+    },
+    "code": {
+      "id": "LY0211046_shari-azzawiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.874",
+      "lon": "13.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_shuhadaa-abu-salim",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شهداء ابوسليم",
+      "en": "Shuhadaa abu salim",
+      "slug": "shuhadaa-abu-salim"
+    },
+    "code": {
+      "id": "LY0211046_shuhadaa-abu-salim",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.833",
+      "lon": "13.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_shuhadaa-adumwar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شهداء الدموار",
+      "en": "Shuhadaa adumwar",
+      "slug": "shuhadaa-adumwar"
+    },
+    "code": {
+      "id": "LY0211046_shuhadaa-adumwar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.851",
+      "lon": "13.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211046_sidi-salim",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي سليم",
+      "en": "Sidi Salim",
+      "slug": "sidi-salim"
+    },
+    "code": {
+      "id": "LY0211046_sidi-salim",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211046",
+      "level": 3,
+      "name": {
+        "local": "ابوسليم",
+        "en": "Abu Salim",
+        "slug": "abu-salim"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211046",
+        "level": 3,
+        "name": {
+          "local": "ابوسليم",
+          "en": "Abu Salim",
+          "slug": "abu-salim"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.794",
+      "lon": "13.141"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

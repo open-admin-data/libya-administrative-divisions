@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "LY0209030_al-joch",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجوش",
+      "en": "Al joch",
+      "slug": "al-joch"
+    },
+    "code": {
+      "id": "LY0209030_al-joch",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209030",
+      "level": 3,
+      "name": {
+        "local": "الحرابة",
+        "en": "Al Harabah",
+        "slug": "al-harabah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209030",
+        "level": 3,
+        "name": {
+          "local": "الحرابة",
+          "en": "Al Harabah",
+          "slug": "al-harabah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.993",
+      "lon": "11.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209030_bakiqilah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابقيقيلة",
+      "en": "Bakiqilah",
+      "slug": "bakiqilah"
+    },
+    "code": {
+      "id": "LY0209030_bakiqilah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209030",
+      "level": 3,
+      "name": {
+        "local": "الحرابة",
+        "en": "Al Harabah",
+        "slug": "al-harabah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209030",
+        "level": 3,
+        "name": {
+          "local": "الحرابة",
+          "en": "Al Harabah",
+          "slug": "al-harabah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.862",
+      "lon": "11.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209030_bkala",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بقالة",
+      "en": "Bkala",
+      "slug": "bkala"
+    },
+    "code": {
+      "id": "LY0209030_bkala",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209030",
+      "level": 3,
+      "name": {
+        "local": "الحرابة",
+        "en": "Al Harabah",
+        "slug": "al-harabah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209030",
+        "level": 3,
+        "name": {
+          "local": "الحرابة",
+          "en": "Al Harabah",
+          "slug": "al-harabah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.846",
+      "lon": "11.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209030_charquia-haraba",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشرقية \\الحرابة",
+      "en": "charquia Haraba",
+      "slug": "charquia-haraba"
+    },
+    "code": {
+      "id": "LY0209030_charquia-haraba",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209030",
+      "level": 3,
+      "name": {
+        "local": "الحرابة",
+        "en": "Al Harabah",
+        "slug": "al-harabah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209030",
+        "level": 3,
+        "name": {
+          "local": "الحرابة",
+          "en": "Al Harabah",
+          "slug": "al-harabah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.774",
+      "lon": "11.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209030_darnah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "دارنة",
+      "en": "Darnah",
+      "slug": "darnah"
+    },
+    "code": {
+      "id": "LY0209030_darnah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209030",
+      "level": 3,
+      "name": {
+        "local": "الحرابة",
+        "en": "Al Harabah",
+        "slug": "al-harabah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209030",
+        "level": 3,
+        "name": {
+          "local": "الحرابة",
+          "en": "Al Harabah",
+          "slug": "al-harabah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.774",
+      "lon": "11.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209030_el-markaz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المركز",
+      "en": "El markaz",
+      "slug": "el-markaz"
+    },
+    "code": {
+      "id": "LY0209030_el-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209030",
+      "level": 3,
+      "name": {
+        "local": "الحرابة",
+        "en": "Al Harabah",
+        "slug": "al-harabah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209030",
+        "level": 3,
+        "name": {
+          "local": "الحرابة",
+          "en": "Al Harabah",
+          "slug": "al-harabah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.774",
+      "lon": "11.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209030_griguin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جريجين",
+      "en": "Griguin",
+      "slug": "griguin"
+    },
+    "code": {
+      "id": "LY0209030_griguin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209030",
+      "level": 3,
+      "name": {
+        "local": "الحرابة",
+        "en": "Al Harabah",
+        "slug": "al-harabah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209030",
+        "level": 3,
+        "name": {
+          "local": "الحرابة",
+          "en": "Al Harabah",
+          "slug": "al-harabah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.863",
+      "lon": "11.583"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209030_haraba-el-gharbia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحرابة الغربية",
+      "en": "Haraba el gharbia",
+      "slug": "haraba-el-gharbia"
+    },
+    "code": {
+      "id": "LY0209030_haraba-el-gharbia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209030",
+      "level": 3,
+      "name": {
+        "local": "الحرابة",
+        "en": "Al Harabah",
+        "slug": "al-harabah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209030",
+        "level": 3,
+        "name": {
+          "local": "الحرابة",
+          "en": "Al Harabah",
+          "slug": "al-harabah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.791",
+      "lon": "11.446"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209030_mansheya",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المنشية",
+      "en": "Mansheya",
+      "slug": "mansheya"
+    },
+    "code": {
+      "id": "LY0209030_mansheya",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209030",
+      "level": 3,
+      "name": {
+        "local": "الحرابة",
+        "en": "Al Harabah",
+        "slug": "al-harabah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209030",
+        "level": 3,
+        "name": {
+          "local": "الحرابة",
+          "en": "Al Harabah",
+          "slug": "al-harabah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.774",
+      "lon": "11.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209030_markas",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مرقس",
+      "en": "Markas",
+      "slug": "markas"
+    },
+    "code": {
+      "id": "LY0209030_markas",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209030",
+      "level": 3,
+      "name": {
+        "local": "الحرابة",
+        "en": "Al Harabah",
+        "slug": "al-harabah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209030",
+        "level": 3,
+        "name": {
+          "local": "الحرابة",
+          "en": "Al Harabah",
+          "slug": "al-harabah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.843",
+      "lon": "11.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209030_nafat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "نفات",
+      "en": "Nafat",
+      "slug": "nafat"
+    },
+    "code": {
+      "id": "LY0209030_nafat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209030",
+      "level": 3,
+      "name": {
+        "local": "الحرابة",
+        "en": "Al Harabah",
+        "slug": "al-harabah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209030",
+        "level": 3,
+        "name": {
+          "local": "الحرابة",
+          "en": "Al Harabah",
+          "slug": "al-harabah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.774",
+      "lon": "11.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209030_oust-haraba",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوسط \\الحرابة",
+      "en": "Oust haraba",
+      "slug": "oust-haraba"
+    },
+    "code": {
+      "id": "LY0209030_oust-haraba",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209030",
+      "level": 3,
+      "name": {
+        "local": "الحرابة",
+        "en": "Al Harabah",
+        "slug": "al-harabah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209030",
+        "level": 3,
+        "name": {
+          "local": "الحرابة",
+          "en": "Al Harabah",
+          "slug": "al-harabah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.774",
+      "lon": "11.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209030_tahr",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الطهر",
+      "en": "Tahr",
+      "slug": "tahr"
+    },
+    "code": {
+      "id": "LY0209030_tahr",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209030",
+      "level": 3,
+      "name": {
+        "local": "الحرابة",
+        "en": "Al Harabah",
+        "slug": "al-harabah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209030",
+        "level": 3,
+        "name": {
+          "local": "الحرابة",
+          "en": "Al Harabah",
+          "slug": "al-harabah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.774",
+      "lon": "11.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209030_tamzine",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تمزين",
+      "en": "Tamzine",
+      "slug": "tamzine"
+    },
+    "code": {
+      "id": "LY0209030_tamzine",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209030",
+      "level": 3,
+      "name": {
+        "local": "الحرابة",
+        "en": "Al Harabah",
+        "slug": "al-harabah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209030",
+        "level": 3,
+        "name": {
+          "local": "الحرابة",
+          "en": "Al Harabah",
+          "slug": "al-harabah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.851",
+      "lon": "11.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209030_tensgt",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تنزغت",
+      "en": "Tensgt",
+      "slug": "tensgt"
+    },
+    "code": {
+      "id": "LY0209030_tensgt",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209030",
+      "level": 3,
+      "name": {
+        "local": "الحرابة",
+        "en": "Al Harabah",
+        "slug": "al-harabah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209030",
+        "level": 3,
+        "name": {
+          "local": "الحرابة",
+          "en": "Al Harabah",
+          "slug": "al-harabah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.888",
+      "lon": "11.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209030_um-sfar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ام صفار",
+      "en": "Um sfar",
+      "slug": "um-sfar"
+    },
+    "code": {
+      "id": "LY0209030_um-sfar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209030",
+      "level": 3,
+      "name": {
+        "local": "الحرابة",
+        "en": "Al Harabah",
+        "slug": "al-harabah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209030",
+        "level": 3,
+        "name": {
+          "local": "الحرابة",
+          "en": "Al Harabah",
+          "slug": "al-harabah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.889",
+      "lon": "11.562"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

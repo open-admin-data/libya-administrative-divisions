@@ -1,0 +1,56 @@
+{
+  "id": "LY0209031",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "كاباو",
+    "en": "Kabaw",
+    "slug": "kabaw"
+  },
+  "code": {
+    "id": "LY0209031",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0209",
+    "level": 2,
+    "name": {
+      "local": "نالوت",
+      "en": "Nalut",
+      "slug": "nalut-ly0209"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    {
+      "id": "LY0209",
+      "level": 2,
+      "name": {
+        "local": "نالوت",
+        "en": "Nalut",
+        "slug": "nalut-ly0209"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "31.846",
+    "lon": "11.341"
+  },
+  "metadata": {},
+  "source": {}
+}

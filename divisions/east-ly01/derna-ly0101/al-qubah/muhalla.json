@@ -1,0 +1,632 @@
+[
+  {
+    "id": "LY0101003_ain-mara",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عين مارة",
+      "en": "Ain Mara",
+      "slug": "ain-mara"
+    },
+    "code": {
+      "id": "LY0101003_ain-mara",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101003",
+      "level": 3,
+      "name": {
+        "local": "القبة",
+        "en": "Al Qubah",
+        "slug": "al-qubah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101003",
+        "level": 3,
+        "name": {
+          "local": "القبة",
+          "en": "Al Qubah",
+          "slug": "al-qubah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.757",
+      "lon": "22.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101003_bayt-thamer",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بيت ثامر",
+      "en": "Bayt Thamer",
+      "slug": "bayt-thamer"
+    },
+    "code": {
+      "id": "LY0101003_bayt-thamer",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101003",
+      "level": 3,
+      "name": {
+        "local": "القبة",
+        "en": "Al Qubah",
+        "slug": "al-qubah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101003",
+        "level": 3,
+        "name": {
+          "local": "القبة",
+          "en": "Al Qubah",
+          "slug": "al-qubah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.788",
+      "lon": "22.304"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101003_el-daboussia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الدبوسية",
+      "en": "El Daboussia",
+      "slug": "el-daboussia"
+    },
+    "code": {
+      "id": "LY0101003_el-daboussia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101003",
+      "level": 3,
+      "name": {
+        "local": "القبة",
+        "en": "Al Qubah",
+        "slug": "al-qubah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101003",
+        "level": 3,
+        "name": {
+          "local": "القبة",
+          "en": "Al Qubah",
+          "slug": "al-qubah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.831",
+      "lon": "22.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101003_koba-el-chamalia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القبة الشمالية",
+      "en": "Koba El Chamalia",
+      "slug": "koba-el-chamalia"
+    },
+    "code": {
+      "id": "LY0101003_koba-el-chamalia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101003",
+      "level": 3,
+      "name": {
+        "local": "القبة",
+        "en": "Al Qubah",
+        "slug": "al-qubah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101003",
+        "level": 3,
+        "name": {
+          "local": "القبة",
+          "en": "Al Qubah",
+          "slug": "al-qubah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.771",
+      "lon": "22.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101003_koba-el-janoubia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القبة الجنوبية",
+      "en": "koba El Janoubia",
+      "slug": "koba-el-janoubia"
+    },
+    "code": {
+      "id": "LY0101003_koba-el-janoubia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101003",
+      "level": 3,
+      "name": {
+        "local": "القبة",
+        "en": "Al Qubah",
+        "slug": "al-qubah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101003",
+        "level": 3,
+        "name": {
+          "local": "القبة",
+          "en": "Al Qubah",
+          "slug": "al-qubah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.723",
+      "lon": "22.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101003_lamluda",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "لملودة",
+      "en": "Lamluda",
+      "slug": "lamluda"
+    },
+    "code": {
+      "id": "LY0101003_lamluda",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101003",
+      "level": 3,
+      "name": {
+        "local": "القبة",
+        "en": "Al Qubah",
+        "slug": "al-qubah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101003",
+        "level": 3,
+        "name": {
+          "local": "القبة",
+          "en": "Al Qubah",
+          "slug": "al-qubah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.781",
+      "lon": "22.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101003_obasharh",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أبشاره",
+      "en": "Obasharh",
+      "slug": "obasharh"
+    },
+    "code": {
+      "id": "LY0101003_obasharh",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101003",
+      "level": 3,
+      "name": {
+        "local": "القبة",
+        "en": "Al Qubah",
+        "slug": "al-qubah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101003",
+        "level": 3,
+        "name": {
+          "local": "القبة",
+          "en": "Al Qubah",
+          "slug": "al-qubah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.767",
+      "lon": "22.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101003_ras-al-hilal",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "رأس الهلال",
+      "en": "Ras al-Hilal",
+      "slug": "ras-al-hilal"
+    },
+    "code": {
+      "id": "LY0101003_ras-al-hilal",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101003",
+      "level": 3,
+      "name": {
+        "local": "القبة",
+        "en": "Al Qubah",
+        "slug": "al-qubah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101003",
+        "level": 3,
+        "name": {
+          "local": "القبة",
+          "en": "Al Qubah",
+          "slug": "al-qubah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.885",
+      "lon": "22.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101003_rastago",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "رأس تاجو",
+      "en": "RasTago",
+      "slug": "rastago"
+    },
+    "code": {
+      "id": "LY0101003_rastago",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101003",
+      "level": 3,
+      "name": {
+        "local": "القبة",
+        "en": "Al Qubah",
+        "slug": "al-qubah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101003",
+        "level": 3,
+        "name": {
+          "local": "القبة",
+          "en": "Al Qubah",
+          "slug": "al-qubah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.763",
+      "lon": "22.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0101003_srsrah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سرسرة",
+      "en": "Srsrah",
+      "slug": "srsrah"
+    },
+    "code": {
+      "id": "LY0101003_srsrah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0101003",
+      "level": 3,
+      "name": {
+        "local": "القبة",
+        "en": "Al Qubah",
+        "slug": "al-qubah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0101",
+        "level": 2,
+        "name": {
+          "local": "درنه",
+          "en": "Derna",
+          "slug": "derna-ly0101"
+        }
+      },
+      {
+        "id": "LY0101003",
+        "level": 3,
+        "name": {
+          "local": "القبة",
+          "en": "Al Qubah",
+          "slug": "al-qubah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.748",
+      "lon": "22.389"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

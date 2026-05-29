@@ -1,0 +1,758 @@
+[
+  {
+    "id": "LY0106022_al-faydiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الفايدية",
+      "en": "Al faydiyah",
+      "slug": "al-faydiyah"
+    },
+    "code": {
+      "id": "LY0106022_al-faydiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106022",
+      "level": 3,
+      "name": {
+        "local": "شحات",
+        "en": "Shahat",
+        "slug": "shahat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106022",
+        "level": 3,
+        "name": {
+          "local": "شحات",
+          "en": "Shahat",
+          "slug": "shahat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.689",
+      "lon": "21.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106022_al-mansoura",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المنصورة",
+      "en": "Al mansoura",
+      "slug": "al-mansoura"
+    },
+    "code": {
+      "id": "LY0106022_al-mansoura",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106022",
+      "level": 3,
+      "name": {
+        "local": "شحات",
+        "en": "Shahat",
+        "slug": "shahat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106022",
+        "level": 3,
+        "name": {
+          "local": "شحات",
+          "en": "Shahat",
+          "slug": "shahat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.833",
+      "lon": "21.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106022_ashenishn",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "اشنيشن",
+      "en": "Ashenishn",
+      "slug": "ashenishn"
+    },
+    "code": {
+      "id": "LY0106022_ashenishn",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106022",
+      "level": 3,
+      "name": {
+        "local": "شحات",
+        "en": "Shahat",
+        "slug": "shahat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106022",
+        "level": 3,
+        "name": {
+          "local": "شحات",
+          "en": "Shahat",
+          "slug": "shahat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.808",
+      "lon": "21.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106022_assafsaf",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الصفصاف",
+      "en": "Assafsaf",
+      "slug": "assafsaf"
+    },
+    "code": {
+      "id": "LY0106022_assafsaf",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106022",
+      "level": 3,
+      "name": {
+        "local": "شحات",
+        "en": "Shahat",
+        "slug": "shahat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106022",
+        "level": 3,
+        "name": {
+          "local": "شحات",
+          "en": "Shahat",
+          "slug": "shahat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.778",
+      "lon": "21.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106022_azzawiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزاوية",
+      "en": "Azzawiyah",
+      "slug": "azzawiyah"
+    },
+    "code": {
+      "id": "LY0106022_azzawiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106022",
+      "level": 3,
+      "name": {
+        "local": "شحات",
+        "en": "Shahat",
+        "slug": "shahat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106022",
+        "level": 3,
+        "name": {
+          "local": "شحات",
+          "en": "Shahat",
+          "slug": "shahat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.628",
+      "lon": "21.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106022_balkas",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بلقس",
+      "en": "Balkas",
+      "slug": "balkas"
+    },
+    "code": {
+      "id": "LY0106022_balkas",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106022",
+      "level": 3,
+      "name": {
+        "local": "شحات",
+        "en": "Shahat",
+        "slug": "shahat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106022",
+        "level": 3,
+        "name": {
+          "local": "شحات",
+          "en": "Shahat",
+          "slug": "shahat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.808",
+      "lon": "21.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106022_karnadah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قرنادة",
+      "en": "Karnadah",
+      "slug": "karnadah"
+    },
+    "code": {
+      "id": "LY0106022_karnadah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106022",
+      "level": 3,
+      "name": {
+        "local": "شحات",
+        "en": "Shahat",
+        "slug": "shahat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106022",
+        "level": 3,
+        "name": {
+          "local": "شحات",
+          "en": "Shahat",
+          "slug": "shahat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.732",
+      "lon": "21.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106022_nasirr",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ناصر",
+      "en": "Nasirr",
+      "slug": "nasirr"
+    },
+    "code": {
+      "id": "LY0106022_nasirr",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106022",
+      "level": 3,
+      "name": {
+        "local": "شحات",
+        "en": "Shahat",
+        "slug": "shahat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106022",
+        "level": 3,
+        "name": {
+          "local": "شحات",
+          "en": "Shahat",
+          "slug": "shahat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.808",
+      "lon": "21.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106022_shahat-al-jadida",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شحات الجديدة",
+      "en": "Shahat Al jadida",
+      "slug": "shahat-al-jadida"
+    },
+    "code": {
+      "id": "LY0106022_shahat-al-jadida",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106022",
+      "level": 3,
+      "name": {
+        "local": "شحات",
+        "en": "Shahat",
+        "slug": "shahat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106022",
+        "level": 3,
+        "name": {
+          "local": "شحات",
+          "en": "Shahat",
+          "slug": "shahat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.808",
+      "lon": "21.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106022_shahat-al-kadima",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شحات القديمة",
+      "en": "Shahat Al Kadima",
+      "slug": "shahat-al-kadima"
+    },
+    "code": {
+      "id": "LY0106022_shahat-al-kadima",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106022",
+      "level": 3,
+      "name": {
+        "local": "شحات",
+        "en": "Shahat",
+        "slug": "shahat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106022",
+        "level": 3,
+        "name": {
+          "local": "شحات",
+          "en": "Shahat",
+          "slug": "shahat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.804",
+      "lon": "21.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106022_sousa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سوسة",
+      "en": "Sousa",
+      "slug": "sousa"
+    },
+    "code": {
+      "id": "LY0106022_sousa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106022",
+      "level": 3,
+      "name": {
+        "local": "شحات",
+        "en": "Shahat",
+        "slug": "shahat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106022",
+        "level": 3,
+        "name": {
+          "local": "شحات",
+          "en": "Shahat",
+          "slug": "shahat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.898",
+      "lon": "21.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0106022_wirdamah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "وردامة",
+      "en": "Wirdamah",
+      "slug": "wirdamah"
+    },
+    "code": {
+      "id": "LY0106022_wirdamah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0106022",
+      "level": 3,
+      "name": {
+        "local": "شحات",
+        "en": "Shahat",
+        "slug": "shahat"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0106",
+        "level": 2,
+        "name": {
+          "local": "الجبل الاخضر",
+          "en": "Al Jabal Al Akhdar",
+          "slug": "al-jabal-al-akhdar-ly0106"
+        }
+      },
+      {
+        "id": "LY0106022",
+        "level": 3,
+        "name": {
+          "local": "شحات",
+          "en": "Shahat",
+          "slug": "shahat"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.792",
+      "lon": "21.794"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

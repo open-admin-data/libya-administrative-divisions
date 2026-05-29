@@ -1,0 +1,632 @@
+[
+  {
+    "id": "LY0216071_al-gharbiyah-al-zintan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغربية\\الزنتان",
+      "en": "Al gharbiyah / Al zintan",
+      "slug": "al-gharbiyah-al-zintan"
+    },
+    "code": {
+      "id": "LY0216071_al-gharbiyah-al-zintan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216071",
+      "level": 3,
+      "name": {
+        "local": "الزنتان",
+        "en": "Alzintan",
+        "slug": "alzintan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216071",
+        "level": 3,
+        "name": {
+          "local": "الزنتان",
+          "en": "Alzintan",
+          "slug": "alzintan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.93",
+      "lon": "12.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216071_al-janubiyah-al-zintan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجنوبية الزنتان",
+      "en": "Al janubiyah / Al zintan",
+      "slug": "al-janubiyah-al-zintan"
+    },
+    "code": {
+      "id": "LY0216071_al-janubiyah-al-zintan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216071",
+      "level": 3,
+      "name": {
+        "local": "الزنتان",
+        "en": "Alzintan",
+        "slug": "alzintan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216071",
+        "level": 3,
+        "name": {
+          "local": "الزنتان",
+          "en": "Alzintan",
+          "slug": "alzintan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.93",
+      "lon": "12.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216071_al-karyah-al-gharbiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القرية الغربية",
+      "en": "Al karyah al gharbiyah",
+      "slug": "al-karyah-al-gharbiyah"
+    },
+    "code": {
+      "id": "LY0216071_al-karyah-al-gharbiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216071",
+      "level": 3,
+      "name": {
+        "local": "الزنتان",
+        "en": "Alzintan",
+        "slug": "alzintan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216071",
+        "level": 3,
+        "name": {
+          "local": "الزنتان",
+          "en": "Alzintan",
+          "slug": "alzintan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.93",
+      "lon": "12.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216071_al-karyah-al-sharkiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القرية الشرقية",
+      "en": "Al karyah al sharkiyah",
+      "slug": "al-karyah-al-sharkiyah"
+    },
+    "code": {
+      "id": "LY0216071_al-karyah-al-sharkiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216071",
+      "level": 3,
+      "name": {
+        "local": "الزنتان",
+        "en": "Alzintan",
+        "slug": "alzintan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216071",
+        "level": 3,
+        "name": {
+          "local": "الزنتان",
+          "en": "Alzintan",
+          "slug": "alzintan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.93",
+      "lon": "12.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216071_al-markaz-al-zintan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المركز\\الزنتان",
+      "en": "Al markaz / al zintan",
+      "slug": "al-markaz-al-zintan"
+    },
+    "code": {
+      "id": "LY0216071_al-markaz-al-zintan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216071",
+      "level": 3,
+      "name": {
+        "local": "الزنتان",
+        "en": "Alzintan",
+        "slug": "alzintan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216071",
+        "level": 3,
+        "name": {
+          "local": "الزنتان",
+          "en": "Alzintan",
+          "slug": "alzintan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.93",
+      "lon": "12.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216071_alsaharkiyah-al-zintan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشرقية \\الزنتان",
+      "en": "Alsaharkiyah / Al zintan",
+      "slug": "alsaharkiyah-al-zintan"
+    },
+    "code": {
+      "id": "LY0216071_alsaharkiyah-al-zintan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216071",
+      "level": 3,
+      "name": {
+        "local": "الزنتان",
+        "en": "Alzintan",
+        "slug": "alzintan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216071",
+        "level": 3,
+        "name": {
+          "local": "الزنتان",
+          "en": "Alzintan",
+          "slug": "alzintan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.93",
+      "lon": "12.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216071_ashamaliyah-al-zintan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشمالية \\الزنتان",
+      "en": "Ashamaliyah /Al zintan",
+      "slug": "ashamaliyah-al-zintan"
+    },
+    "code": {
+      "id": "LY0216071_ashamaliyah-al-zintan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216071",
+      "level": 3,
+      "name": {
+        "local": "الزنتان",
+        "en": "Alzintan",
+        "slug": "alzintan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216071",
+        "level": 3,
+        "name": {
+          "local": "الزنتان",
+          "en": "Alzintan",
+          "slug": "alzintan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.93",
+      "lon": "12.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216071_fsanu",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "فسانو",
+      "en": "fsanu",
+      "slug": "fsanu"
+    },
+    "code": {
+      "id": "LY0216071_fsanu",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216071",
+      "level": 3,
+      "name": {
+        "local": "الزنتان",
+        "en": "Alzintan",
+        "slug": "alzintan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216071",
+        "level": 3,
+        "name": {
+          "local": "الزنتان",
+          "en": "Alzintan",
+          "slug": "alzintan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.93",
+      "lon": "12.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216071_muzzda-al-markaz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مزدة المركز",
+      "en": "Muzzda al markaz",
+      "slug": "muzzda-al-markaz"
+    },
+    "code": {
+      "id": "LY0216071_muzzda-al-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216071",
+      "level": 3,
+      "name": {
+        "local": "الزنتان",
+        "en": "Alzintan",
+        "slug": "alzintan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216071",
+        "level": 3,
+        "name": {
+          "local": "الزنتان",
+          "en": "Alzintan",
+          "slug": "alzintan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.93",
+      "lon": "12.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216071_tabka",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "طبقة",
+      "en": "Tabka",
+      "slug": "tabka"
+    },
+    "code": {
+      "id": "LY0216071_tabka",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216071",
+      "level": 3,
+      "name": {
+        "local": "الزنتان",
+        "en": "Alzintan",
+        "slug": "alzintan"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216071",
+        "level": 3,
+        "name": {
+          "local": "الزنتان",
+          "en": "Alzintan",
+          "slug": "alzintan"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.93",
+      "lon": "12.248"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

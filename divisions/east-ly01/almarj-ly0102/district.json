@@ -1,0 +1,48 @@
+{
+  "id": "LY0102",
+  "level": 2,
+  "level_name": {
+    "local": "شعبية",
+    "en": "District"
+  },
+  "name": {
+    "local": "المرج",
+    "en": "Almarj",
+    "slug": "almarj-ly0102"
+  },
+  "code": {
+    "id": "LY0102",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY01",
+    "level": 1,
+    "name": {
+      "local": "الشرق",
+      "en": "East",
+      "slug": "east-ly01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    }
+  ],
+  "children_count": {
+    "baladiya": 3,
+    "muhalla": 46
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "31.908",
+    "lon": "21.21"
+  },
+  "metadata": {},
+  "source": {}
+}

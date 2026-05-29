@@ -1,0 +1,758 @@
+[
+  {
+    "id": "LY0208028_abu-zahia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابو زاهية",
+      "en": "Abu Zahia",
+      "slug": "abu-zahia"
+    },
+    "code": {
+      "id": "LY0208028_abu-zahia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208028",
+      "level": 3,
+      "name": {
+        "local": "سرت",
+        "en": "Sirte",
+        "slug": "sirte"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208028",
+        "level": 3,
+        "name": {
+          "local": "سرت",
+          "en": "Sirte",
+          "slug": "sirte"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.205",
+      "lon": "16.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208028_al-jazeera",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجزيرة",
+      "en": "Al Jazeera",
+      "slug": "al-jazeera"
+    },
+    "code": {
+      "id": "LY0208028_al-jazeera",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208028",
+      "level": 3,
+      "name": {
+        "local": "سرت",
+        "en": "Sirte",
+        "slug": "sirte"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208028",
+        "level": 3,
+        "name": {
+          "local": "سرت",
+          "en": "Sirte",
+          "slug": "sirte"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.205",
+      "lon": "16.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208028_alaqbibh",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القبيبة",
+      "en": "Alaqbibh",
+      "slug": "alaqbibh"
+    },
+    "code": {
+      "id": "LY0208028_alaqbibh",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208028",
+      "level": 3,
+      "name": {
+        "local": "سرت",
+        "en": "Sirte",
+        "slug": "sirte"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208028",
+        "level": 3,
+        "name": {
+          "local": "سرت",
+          "en": "Sirte",
+          "slug": "sirte"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.205",
+      "lon": "16.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208028_alhanioh",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحنيوة",
+      "en": "Alhanioh",
+      "slug": "alhanioh"
+    },
+    "code": {
+      "id": "LY0208028_alhanioh",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208028",
+      "level": 3,
+      "name": {
+        "local": "سرت",
+        "en": "Sirte",
+        "slug": "sirte"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208028",
+        "level": 3,
+        "name": {
+          "local": "سرت",
+          "en": "Sirte",
+          "slug": "sirte"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.205",
+      "lon": "16.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208028_alkarzabiya",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القرضابية",
+      "en": "Alkarzabiya",
+      "slug": "alkarzabiya"
+    },
+    "code": {
+      "id": "LY0208028_alkarzabiya",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208028",
+      "level": 3,
+      "name": {
+        "local": "سرت",
+        "en": "Sirte",
+        "slug": "sirte"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208028",
+        "level": 3,
+        "name": {
+          "local": "سرت",
+          "en": "Sirte",
+          "slug": "sirte"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.12",
+      "lon": "16.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208028_el-gharbiyat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغربيات",
+      "en": "El gharbiyat",
+      "slug": "el-gharbiyat"
+    },
+    "code": {
+      "id": "LY0208028_el-gharbiyat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208028",
+      "level": 3,
+      "name": {
+        "local": "سرت",
+        "en": "Sirte",
+        "slug": "sirte"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208028",
+        "level": 3,
+        "name": {
+          "local": "سرت",
+          "en": "Sirte",
+          "slug": "sirte"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.202",
+      "lon": "16.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208028_el-manara",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المنارة",
+      "en": "El Manara",
+      "slug": "el-manara"
+    },
+    "code": {
+      "id": "LY0208028_el-manara",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208028",
+      "level": 3,
+      "name": {
+        "local": "سرت",
+        "en": "Sirte",
+        "slug": "sirte"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208028",
+        "level": 3,
+        "name": {
+          "local": "سرت",
+          "en": "Sirte",
+          "slug": "sirte"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.205",
+      "lon": "16.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208028_el-zaafaran",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزعفران",
+      "en": "El zaafaran",
+      "slug": "el-zaafaran"
+    },
+    "code": {
+      "id": "LY0208028_el-zaafaran",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208028",
+      "level": 3,
+      "name": {
+        "local": "سرت",
+        "en": "Sirte",
+        "slug": "sirte"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208028",
+        "level": 3,
+        "name": {
+          "local": "سرت",
+          "en": "Sirte",
+          "slug": "sirte"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.199",
+      "lon": "16.541"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208028_nasser",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ناصر",
+      "en": "Nasser",
+      "slug": "nasser"
+    },
+    "code": {
+      "id": "LY0208028_nasser",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208028",
+      "level": 3,
+      "name": {
+        "local": "سرت",
+        "en": "Sirte",
+        "slug": "sirte"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208028",
+        "level": 3,
+        "name": {
+          "local": "سرت",
+          "en": "Sirte",
+          "slug": "sirte"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.205",
+      "lon": "16.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208028_qadwar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قضوار",
+      "en": "Qadwar",
+      "slug": "qadwar"
+    },
+    "code": {
+      "id": "LY0208028_qadwar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208028",
+      "level": 3,
+      "name": {
+        "local": "سرت",
+        "en": "Sirte",
+        "slug": "sirte"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208028",
+        "level": 3,
+        "name": {
+          "local": "سرت",
+          "en": "Sirte",
+          "slug": "sirte"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.205",
+      "lon": "16.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208028_sad",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السد",
+      "en": "Sad",
+      "slug": "sad"
+    },
+    "code": {
+      "id": "LY0208028_sad",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208028",
+      "level": 3,
+      "name": {
+        "local": "سرت",
+        "en": "Sirte",
+        "slug": "sirte"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208028",
+        "level": 3,
+        "name": {
+          "local": "سرت",
+          "en": "Sirte",
+          "slug": "sirte"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.205",
+      "lon": "16.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208028_tilal",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تلال",
+      "en": "Tilal",
+      "slug": "tilal"
+    },
+    "code": {
+      "id": "LY0208028_tilal",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208028",
+      "level": 3,
+      "name": {
+        "local": "سرت",
+        "en": "Sirte",
+        "slug": "sirte"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      },
+      {
+        "id": "LY0208028",
+        "level": 3,
+        "name": {
+          "local": "سرت",
+          "en": "Sirte",
+          "slug": "sirte"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.205",
+      "lon": "16.589"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

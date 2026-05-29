@@ -1,0 +1,758 @@
+[
+  {
+    "id": "LY0103012_almatiflah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المطيفله",
+      "en": "Almatiflah",
+      "slug": "almatiflah"
+    },
+    "code": {
+      "id": "LY0103012_almatiflah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103012",
+      "level": 3,
+      "name": {
+        "local": "قمينس",
+        "en": "Qaminis",
+        "slug": "qaminis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103012",
+        "level": 3,
+        "name": {
+          "local": "قمينس",
+          "en": "Qaminis",
+          "slug": "qaminis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.304",
+      "lon": "20.304"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103012_erakta",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الرقطه",
+      "en": "Erakta",
+      "slug": "erakta"
+    },
+    "code": {
+      "id": "LY0103012_erakta",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103012",
+      "level": 3,
+      "name": {
+        "local": "قمينس",
+        "en": "Qaminis",
+        "slug": "qaminis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103012",
+        "level": 3,
+        "name": {
+          "local": "قمينس",
+          "en": "Qaminis",
+          "slug": "qaminis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.278",
+      "lon": "20.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103012_herz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحرز",
+      "en": "Herz",
+      "slug": "herz"
+    },
+    "code": {
+      "id": "LY0103012_herz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103012",
+      "level": 3,
+      "name": {
+        "local": "قمينس",
+        "en": "Qaminis",
+        "slug": "qaminis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103012",
+        "level": 3,
+        "name": {
+          "local": "قمينس",
+          "en": "Qaminis",
+          "slug": "qaminis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.657",
+      "lon": "20.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103012_jroutah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جروثه",
+      "en": "Jroutah",
+      "slug": "jroutah"
+    },
+    "code": {
+      "id": "LY0103012_jroutah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103012",
+      "level": 3,
+      "name": {
+        "local": "قمينس",
+        "en": "Qaminis",
+        "slug": "qaminis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103012",
+        "level": 3,
+        "name": {
+          "local": "قمينس",
+          "en": "Qaminis",
+          "slug": "qaminis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.422",
+      "lon": "20.038"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103012_karakura",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "كركورة",
+      "en": "Karakura",
+      "slug": "karakura"
+    },
+    "code": {
+      "id": "LY0103012_karakura",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103012",
+      "level": 3,
+      "name": {
+        "local": "قمينس",
+        "en": "Qaminis",
+        "slug": "qaminis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103012",
+        "level": 3,
+        "name": {
+          "local": "قمينس",
+          "en": "Qaminis",
+          "slug": "qaminis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.253",
+      "lon": "20.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103012_magrun",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المقرون",
+      "en": "Magrun",
+      "slug": "magrun"
+    },
+    "code": {
+      "id": "LY0103012_magrun",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103012",
+      "level": 3,
+      "name": {
+        "local": "قمينس",
+        "en": "Qaminis",
+        "slug": "qaminis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103012",
+        "level": 3,
+        "name": {
+          "local": "قمينس",
+          "en": "Qaminis",
+          "slug": "qaminis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.263",
+      "lon": "20.86"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103012_qaminis-chamalia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قمينس الشماليه",
+      "en": "Qaminis Chamalia",
+      "slug": "qaminis-chamalia"
+    },
+    "code": {
+      "id": "LY0103012_qaminis-chamalia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103012",
+      "level": 3,
+      "name": {
+        "local": "قمينس",
+        "en": "Qaminis",
+        "slug": "qaminis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103012",
+        "level": 3,
+        "name": {
+          "local": "قمينس",
+          "en": "Qaminis",
+          "slug": "qaminis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.657",
+      "lon": "20.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103012_qaminis-echarquia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قمينس الشرقيه",
+      "en": "Qaminis Echarquia",
+      "slug": "qaminis-echarquia"
+    },
+    "code": {
+      "id": "LY0103012_qaminis-echarquia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103012",
+      "level": 3,
+      "name": {
+        "local": "قمينس",
+        "en": "Qaminis",
+        "slug": "qaminis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103012",
+        "level": 3,
+        "name": {
+          "local": "قمينس",
+          "en": "Qaminis",
+          "slug": "qaminis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.657",
+      "lon": "20.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103012_qaminis-gharbia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قمينس الغربيه",
+      "en": "Qaminis Gharbia",
+      "slug": "qaminis-gharbia"
+    },
+    "code": {
+      "id": "LY0103012_qaminis-gharbia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103012",
+      "level": 3,
+      "name": {
+        "local": "قمينس",
+        "en": "Qaminis",
+        "slug": "qaminis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103012",
+        "level": 3,
+        "name": {
+          "local": "قمينس",
+          "en": "Qaminis",
+          "slug": "qaminis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.657",
+      "lon": "20.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103012_shatt-elbadine",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شط البدين",
+      "en": "Shatt Elbadine",
+      "slug": "shatt-elbadine"
+    },
+    "code": {
+      "id": "LY0103012_shatt-elbadine",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103012",
+      "level": 3,
+      "name": {
+        "local": "قمينس",
+        "en": "Qaminis",
+        "slug": "qaminis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103012",
+        "level": 3,
+        "name": {
+          "local": "قمينس",
+          "en": "Qaminis",
+          "slug": "qaminis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.657",
+      "lon": "20.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103012_um-hieran",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ام الحيران",
+      "en": "Um Hieran",
+      "slug": "um-hieran"
+    },
+    "code": {
+      "id": "LY0103012_um-hieran",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103012",
+      "level": 3,
+      "name": {
+        "local": "قمينس",
+        "en": "Qaminis",
+        "slug": "qaminis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103012",
+        "level": 3,
+        "name": {
+          "local": "قمينس",
+          "en": "Qaminis",
+          "slug": "qaminis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.442",
+      "lon": "20.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103012_youssef-borahil",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "يوسف بورحيل",
+      "en": "Youssef Borahil",
+      "slug": "youssef-borahil"
+    },
+    "code": {
+      "id": "LY0103012_youssef-borahil",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103012",
+      "level": 3,
+      "name": {
+        "local": "قمينس",
+        "en": "Qaminis",
+        "slug": "qaminis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103012",
+        "level": 3,
+        "name": {
+          "local": "قمينس",
+          "en": "Qaminis",
+          "slug": "qaminis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.486",
+      "lon": "20.021"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

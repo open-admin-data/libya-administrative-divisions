@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "LY0319089_abdul-kafi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عبد الكافي",
+      "en": "Abdul Kafi",
+      "slug": "abdul-kafi"
+    },
+    "code": {
+      "id": "LY0319089_abdul-kafi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319089",
+      "level": 3,
+      "name": {
+        "local": "سبها",
+        "en": "Sabha",
+        "slug": "sabha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319089",
+        "level": 3,
+        "name": {
+          "local": "سبها",
+          "en": "Sabha",
+          "slug": "sabha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.059",
+      "lon": "14.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319089_al-thanawia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الثانوية",
+      "en": "Al Thanawia",
+      "slug": "al-thanawia"
+    },
+    "code": {
+      "id": "LY0319089_al-thanawia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319089",
+      "level": 3,
+      "name": {
+        "local": "سبها",
+        "en": "Sabha",
+        "slug": "sabha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319089",
+        "level": 3,
+        "name": {
+          "local": "سبها",
+          "en": "Sabha",
+          "slug": "sabha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.031",
+      "lon": "14.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319089_dissa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الديسة",
+      "en": "Dissa",
+      "slug": "dissa"
+    },
+    "code": {
+      "id": "LY0319089_dissa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319089",
+      "level": 3,
+      "name": {
+        "local": "سبها",
+        "en": "Sabha",
+        "slug": "sabha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319089",
+        "level": 3,
+        "name": {
+          "local": "سبها",
+          "en": "Sabha",
+          "slug": "sabha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.033",
+      "lon": "14.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319089_el-hijara",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "حجارة",
+      "en": "El Hijara",
+      "slug": "el-hijara"
+    },
+    "code": {
+      "id": "LY0319089_el-hijara",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319089",
+      "level": 3,
+      "name": {
+        "local": "سبها",
+        "en": "Sabha",
+        "slug": "sabha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319089",
+        "level": 3,
+        "name": {
+          "local": "سبها",
+          "en": "Sabha",
+          "slug": "sabha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.029",
+      "lon": "14.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319089_el-jadida",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجديدة",
+      "en": "El Jadida",
+      "slug": "el-jadida"
+    },
+    "code": {
+      "id": "LY0319089_el-jadida",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319089",
+      "level": 3,
+      "name": {
+        "local": "سبها",
+        "en": "Sabha",
+        "slug": "sabha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319089",
+        "level": 3,
+        "name": {
+          "local": "سبها",
+          "en": "Sabha",
+          "slug": "sabha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.05",
+      "lon": "14.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319089_el-kahira",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القاهرة",
+      "en": "El Kahira",
+      "slug": "el-kahira"
+    },
+    "code": {
+      "id": "LY0319089_el-kahira",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319089",
+      "level": 3,
+      "name": {
+        "local": "سبها",
+        "en": "Sabha",
+        "slug": "sabha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319089",
+        "level": 3,
+        "name": {
+          "local": "سبها",
+          "en": "Sabha",
+          "slug": "sabha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.033",
+      "lon": "14.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319089_gardah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القرضة",
+      "en": "Gardah",
+      "slug": "gardah"
+    },
+    "code": {
+      "id": "LY0319089_gardah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319089",
+      "level": 3,
+      "name": {
+        "local": "سبها",
+        "en": "Sabha",
+        "slug": "sabha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319089",
+        "level": 3,
+        "name": {
+          "local": "سبها",
+          "en": "Sabha",
+          "slug": "sabha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.015",
+      "lon": "14.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319089_ghodwa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "غدوة",
+      "en": "Ghodwa",
+      "slug": "ghodwa"
+    },
+    "code": {
+      "id": "LY0319089_ghodwa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319089",
+      "level": 3,
+      "name": {
+        "local": "سبها",
+        "en": "Sabha",
+        "slug": "sabha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319089",
+        "level": 3,
+        "name": {
+          "local": "سبها",
+          "en": "Sabha",
+          "slug": "sabha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.439",
+      "lon": "14.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319089_hai-aljadid",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "حي الجديد",
+      "en": "Hai Aljadid",
+      "slug": "hai-aljadid"
+    },
+    "code": {
+      "id": "LY0319089_hai-aljadid",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319089",
+      "level": 3,
+      "name": {
+        "local": "سبها",
+        "en": "Sabha",
+        "slug": "sabha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319089",
+        "level": 3,
+        "name": {
+          "local": "سبها",
+          "en": "Sabha",
+          "slug": "sabha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.05",
+      "lon": "14.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319089_hay-aqaid",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "حي اقعيد",
+      "en": "Hay Aqaid",
+      "slug": "hay-aqaid"
+    },
+    "code": {
+      "id": "LY0319089_hay-aqaid",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319089",
+      "level": 3,
+      "name": {
+        "local": "سبها",
+        "en": "Sabha",
+        "slug": "sabha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319089",
+        "level": 3,
+        "name": {
+          "local": "سبها",
+          "en": "Sabha",
+          "slug": "sabha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.039",
+      "lon": "14.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319089_haytahrir",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "حي التحرير",
+      "en": "HayTahrir",
+      "slug": "haytahrir"
+    },
+    "code": {
+      "id": "LY0319089_haytahrir",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319089",
+      "level": 3,
+      "name": {
+        "local": "سبها",
+        "en": "Sabha",
+        "slug": "sabha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319089",
+        "level": 3,
+        "name": {
+          "local": "سبها",
+          "en": "Sabha",
+          "slug": "sabha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.033",
+      "lon": "14.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319089_machrou-sakani",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المشروع السكني",
+      "en": "Machrou sakani",
+      "slug": "machrou-sakani"
+    },
+    "code": {
+      "id": "LY0319089_machrou-sakani",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319089",
+      "level": 3,
+      "name": {
+        "local": "سبها",
+        "en": "Sabha",
+        "slug": "sabha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319089",
+        "level": 3,
+        "name": {
+          "local": "سبها",
+          "en": "Sabha",
+          "slug": "sabha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.033",
+      "lon": "14.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319089_mahdia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المهدية",
+      "en": "Mahdia",
+      "slug": "mahdia"
+    },
+    "code": {
+      "id": "LY0319089_mahdia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319089",
+      "level": 3,
+      "name": {
+        "local": "سبها",
+        "en": "Sabha",
+        "slug": "sabha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319089",
+        "level": 3,
+        "name": {
+          "local": "سبها",
+          "en": "Sabha",
+          "slug": "sabha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.048",
+      "lon": "14.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319089_mansheya",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المنشية",
+      "en": "Mansheya",
+      "slug": "mansheya"
+    },
+    "code": {
+      "id": "LY0319089_mansheya",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319089",
+      "level": 3,
+      "name": {
+        "local": "سبها",
+        "en": "Sabha",
+        "slug": "sabha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319089",
+        "level": 3,
+        "name": {
+          "local": "سبها",
+          "en": "Sabha",
+          "slug": "sabha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.037",
+      "lon": "14.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319089_nasiriyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الناصرية",
+      "en": "Nasiriyah",
+      "slug": "nasiriyah"
+    },
+    "code": {
+      "id": "LY0319089_nasiriyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319089",
+      "level": 3,
+      "name": {
+        "local": "سبها",
+        "en": "Sabha",
+        "slug": "sabha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319089",
+        "level": 3,
+        "name": {
+          "local": "سبها",
+          "en": "Sabha",
+          "slug": "sabha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.021",
+      "lon": "14.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319089_sakra",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سكرة",
+      "en": "Sakra",
+      "slug": "sakra"
+    },
+    "code": {
+      "id": "LY0319089_sakra",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319089",
+      "level": 3,
+      "name": {
+        "local": "سبها",
+        "en": "Sabha",
+        "slug": "sabha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319089",
+        "level": 3,
+        "name": {
+          "local": "سبها",
+          "en": "Sabha",
+          "slug": "sabha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.049",
+      "lon": "14.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319089_taiouri",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الطيوري",
+      "en": "Taiouri",
+      "slug": "taiouri"
+    },
+    "code": {
+      "id": "LY0319089_taiouri",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319089",
+      "level": 3,
+      "name": {
+        "local": "سبها",
+        "en": "Sabha",
+        "slug": "sabha"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      },
+      {
+        "id": "LY0319089",
+        "level": 3,
+        "name": {
+          "local": "سبها",
+          "en": "Sabha",
+          "slug": "sabha"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.014",
+      "lon": "14.445"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

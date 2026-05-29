@@ -1,0 +1,56 @@
+{
+  "id": "LY0209032",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "الحوامد",
+    "en": "Al Hawamid",
+    "slug": "al-hawamid"
+  },
+  "code": {
+    "id": "LY0209032",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0209",
+    "level": 2,
+    "name": {
+      "local": "نالوت",
+      "en": "Nalut",
+      "slug": "nalut-ly0209"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    {
+      "id": "LY0209",
+      "level": 2,
+      "name": {
+        "local": "نالوت",
+        "en": "Nalut",
+        "slug": "nalut-ly0209"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "31.975",
+    "lon": "11.162"
+  },
+  "metadata": {},
+  "source": {}
+}

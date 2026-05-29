@@ -1,0 +1,443 @@
+[
+  {
+    "id": "LY0107025_abdul-ati",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عبدالعاطي",
+      "en": "Abdul Ati",
+      "slug": "abdul-ati"
+    },
+    "code": {
+      "id": "LY0107025_abdul-ati",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0107025",
+      "level": 3,
+      "name": {
+        "local": "تازربو",
+        "en": "Tazirbu",
+        "slug": "tazirbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0107",
+        "level": 2,
+        "name": {
+          "local": "الكفرة",
+          "en": "Alkufra",
+          "slug": "alkufra-ly0107"
+        }
+      },
+      {
+        "id": "LY0107025",
+        "level": 3,
+        "name": {
+          "local": "تازربو",
+          "en": "Tazirbu",
+          "slug": "tazirbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.68",
+      "lon": "21.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0107025_al-jazeera",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجزيرة",
+      "en": "Al Jazeera",
+      "slug": "al-jazeera"
+    },
+    "code": {
+      "id": "LY0107025_al-jazeera",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0107025",
+      "level": 3,
+      "name": {
+        "local": "تازربو",
+        "en": "Tazirbu",
+        "slug": "tazirbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0107",
+        "level": 2,
+        "name": {
+          "local": "الكفرة",
+          "en": "Alkufra",
+          "slug": "alkufra-ly0107"
+        }
+      },
+      {
+        "id": "LY0107025",
+        "level": 3,
+        "name": {
+          "local": "تازربو",
+          "en": "Tazirbu",
+          "slug": "tazirbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.678",
+      "lon": "21.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0107025_el-ain",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العين",
+      "en": "El Ain",
+      "slug": "el-ain"
+    },
+    "code": {
+      "id": "LY0107025_el-ain",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0107025",
+      "level": 3,
+      "name": {
+        "local": "تازربو",
+        "en": "Tazirbu",
+        "slug": "tazirbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0107",
+        "level": 2,
+        "name": {
+          "local": "الكفرة",
+          "en": "Alkufra",
+          "slug": "alkufra-ly0107"
+        }
+      },
+      {
+        "id": "LY0107025",
+        "level": 3,
+        "name": {
+          "local": "تازربو",
+          "en": "Tazirbu",
+          "slug": "tazirbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.673",
+      "lon": "21.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0107025_el-ouedi-charqui",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوادي الشرقي",
+      "en": "El Ouedi  Charqui",
+      "slug": "el-ouedi-charqui"
+    },
+    "code": {
+      "id": "LY0107025_el-ouedi-charqui",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0107025",
+      "level": 3,
+      "name": {
+        "local": "تازربو",
+        "en": "Tazirbu",
+        "slug": "tazirbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0107",
+        "level": 2,
+        "name": {
+          "local": "الكفرة",
+          "en": "Alkufra",
+          "slug": "alkufra-ly0107"
+        }
+      },
+      {
+        "id": "LY0107025",
+        "level": 3,
+        "name": {
+          "local": "تازربو",
+          "en": "Tazirbu",
+          "slug": "tazirbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.68",
+      "lon": "21.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0107025_el-ouedi-gharbi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوادي الغربي",
+      "en": "El Ouedi Gharbi",
+      "slug": "el-ouedi-gharbi"
+    },
+    "code": {
+      "id": "LY0107025_el-ouedi-gharbi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0107025",
+      "level": 3,
+      "name": {
+        "local": "تازربو",
+        "en": "Tazirbu",
+        "slug": "tazirbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0107",
+        "level": 2,
+        "name": {
+          "local": "الكفرة",
+          "en": "Alkufra",
+          "slug": "alkufra-ly0107"
+        }
+      },
+      {
+        "id": "LY0107025",
+        "level": 3,
+        "name": {
+          "local": "تازربو",
+          "en": "Tazirbu",
+          "slug": "tazirbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.68",
+      "lon": "21.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0107025_markaz-el-madina",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "مركز المدينة",
+      "en": "Markaz El madina",
+      "slug": "markaz-el-madina"
+    },
+    "code": {
+      "id": "LY0107025_markaz-el-madina",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0107025",
+      "level": 3,
+      "name": {
+        "local": "تازربو",
+        "en": "Tazirbu",
+        "slug": "tazirbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0107",
+        "level": 2,
+        "name": {
+          "local": "الكفرة",
+          "en": "Alkufra",
+          "slug": "alkufra-ly0107"
+        }
+      },
+      {
+        "id": "LY0107025",
+        "level": 3,
+        "name": {
+          "local": "تازربو",
+          "en": "Tazirbu",
+          "slug": "tazirbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.687",
+      "lon": "21.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0107025_tazirbu",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تازربو",
+      "en": "Tazirbu",
+      "slug": "tazirbu"
+    },
+    "code": {
+      "id": "LY0107025_tazirbu",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0107025",
+      "level": 3,
+      "name": {
+        "local": "تازربو",
+        "en": "Tazirbu",
+        "slug": "tazirbu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0107",
+        "level": 2,
+        "name": {
+          "local": "الكفرة",
+          "en": "Alkufra",
+          "slug": "alkufra-ly0107"
+        }
+      },
+      {
+        "id": "LY0107025",
+        "level": 3,
+        "name": {
+          "local": "تازربو",
+          "en": "Tazirbu",
+          "slug": "tazirbu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.664",
+      "lon": "21.045"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

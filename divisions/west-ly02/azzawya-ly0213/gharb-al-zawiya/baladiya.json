@@ -1,0 +1,56 @@
+{
+  "id": "LY0213100",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "غرب الزاوية",
+    "en": "Gharb Al Zawiya",
+    "slug": "gharb-al-zawiya"
+  },
+  "code": {
+    "id": "LY0213100",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0213",
+    "level": 2,
+    "name": {
+      "local": "الزاوية",
+      "en": "Azzawya",
+      "slug": "azzawya-ly0213"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY02",
+      "level": 1,
+      "name": {
+        "local": "الغرب",
+        "en": "West",
+        "slug": "west-ly02"
+      }
+    },
+    {
+      "id": "LY0213",
+      "level": 2,
+      "name": {
+        "local": "الزاوية",
+        "en": "Azzawya",
+        "slug": "azzawya-ly0213"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "32.767",
+    "lon": "12.626"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "LY0212057_el-aouina",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العوينية",
+      "en": "El Aouina",
+      "slug": "el-aouina"
+    },
+    "code": {
+      "id": "LY0212057_el-aouina",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212057",
+      "level": 3,
+      "name": {
+        "local": "مشاشية",
+        "en": "Mashashiya",
+        "slug": "mashashiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212057",
+        "level": 3,
+        "name": {
+          "local": "مشاشية",
+          "en": "Mashashiya",
+          "slug": "mashashiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.978",
+      "lon": "12.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212057_oumar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عومر",
+      "en": "Oumar",
+      "slug": "oumar"
+    },
+    "code": {
+      "id": "LY0212057_oumar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212057",
+      "level": 3,
+      "name": {
+        "local": "مشاشية",
+        "en": "Mashashiya",
+        "slug": "mashashiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212057",
+        "level": 3,
+        "name": {
+          "local": "مشاشية",
+          "en": "Mashashiya",
+          "slug": "mashashiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.987",
+      "lon": "12.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0212057_zawiyah-albacour",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "زاوية الباقور",
+      "en": "Zawiyah Albacour",
+      "slug": "zawiyah-albacour"
+    },
+    "code": {
+      "id": "LY0212057_zawiyah-albacour",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0212057",
+      "level": 3,
+      "name": {
+        "local": "مشاشية",
+        "en": "Mashashiya",
+        "slug": "mashashiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0212",
+        "level": 2,
+        "name": {
+          "local": "الجفارة",
+          "en": "Aljfara",
+          "slug": "aljfara-ly0212"
+        }
+      },
+      {
+        "id": "LY0212057",
+        "level": 3,
+        "name": {
+          "local": "مشاشية",
+          "en": "Mashashiya",
+          "slug": "mashashiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.989",
+      "lon": "12.48"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

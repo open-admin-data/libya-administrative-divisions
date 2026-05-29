@@ -1,0 +1,695 @@
+[
+  {
+    "id": "LY0103008_al-biar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الابيار",
+      "en": "Al Biar",
+      "slug": "al-biar"
+    },
+    "code": {
+      "id": "LY0103008_al-biar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103008",
+      "level": 3,
+      "name": {
+        "local": "الأبيار",
+        "en": "Al Abyar",
+        "slug": "al-abyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103008",
+        "level": 3,
+        "name": {
+          "local": "الأبيار",
+          "en": "Al Abyar",
+          "slug": "al-abyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.189",
+      "lon": "20.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103008_al-biar-el-jadida",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الابيار الجديدة",
+      "en": "Al Biar El jadida",
+      "slug": "al-biar-el-jadida"
+    },
+    "code": {
+      "id": "LY0103008_al-biar-el-jadida",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103008",
+      "level": 3,
+      "name": {
+        "local": "الأبيار",
+        "en": "Al Abyar",
+        "slug": "al-abyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103008",
+        "level": 3,
+        "name": {
+          "local": "الأبيار",
+          "en": "Al Abyar",
+          "slug": "al-abyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.19",
+      "lon": "20.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103008_al-biar-el-kadima",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الابيارالقديمة",
+      "en": "Al Biar El kadima",
+      "slug": "al-biar-el-kadima"
+    },
+    "code": {
+      "id": "LY0103008_al-biar-el-kadima",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103008",
+      "level": 3,
+      "name": {
+        "local": "الأبيار",
+        "en": "Al Abyar",
+        "slug": "al-abyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103008",
+        "level": 3,
+        "name": {
+          "local": "الأبيار",
+          "en": "Al Abyar",
+          "slug": "al-abyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.19",
+      "lon": "20.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103008_al-radmani",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الردماني",
+      "en": "Al radmani",
+      "slug": "al-radmani"
+    },
+    "code": {
+      "id": "LY0103008_al-radmani",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103008",
+      "level": 3,
+      "name": {
+        "local": "الأبيار",
+        "en": "Al Abyar",
+        "slug": "al-abyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103008",
+        "level": 3,
+        "name": {
+          "local": "الأبيار",
+          "en": "Al Abyar",
+          "slug": "al-abyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.19",
+      "lon": "20.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103008_alumlytaniah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المليطانية",
+      "en": "Alumlytaniah",
+      "slug": "alumlytaniah"
+    },
+    "code": {
+      "id": "LY0103008_alumlytaniah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103008",
+      "level": 3,
+      "name": {
+        "local": "الأبيار",
+        "en": "Al Abyar",
+        "slug": "al-abyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103008",
+        "level": 3,
+        "name": {
+          "local": "الأبيار",
+          "en": "Al Abyar",
+          "slug": "al-abyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.273",
+      "lon": "20.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103008_bou-meriam",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بومريم",
+      "en": "Bou meriam",
+      "slug": "bou-meriam"
+    },
+    "code": {
+      "id": "LY0103008_bou-meriam",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103008",
+      "level": 3,
+      "name": {
+        "local": "الأبيار",
+        "en": "Al Abyar",
+        "slug": "al-abyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103008",
+        "level": 3,
+        "name": {
+          "local": "الأبيار",
+          "en": "Al Abyar",
+          "slug": "al-abyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.133",
+      "lon": "20.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103008_ibrahim-abu-ras",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابراهيم ابو راس",
+      "en": "Ibrahim Abu Ras",
+      "slug": "ibrahim-abu-ras"
+    },
+    "code": {
+      "id": "LY0103008_ibrahim-abu-ras",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103008",
+      "level": 3,
+      "name": {
+        "local": "الأبيار",
+        "en": "Al Abyar",
+        "slug": "al-abyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103008",
+        "level": 3,
+        "name": {
+          "local": "الأبيار",
+          "en": "Al Abyar",
+          "slug": "al-abyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.363",
+      "lon": "20.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103008_janoub-al-biar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جنوب الابيار",
+      "en": "Janoub Al Biar",
+      "slug": "janoub-al-biar"
+    },
+    "code": {
+      "id": "LY0103008_janoub-al-biar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103008",
+      "level": 3,
+      "name": {
+        "local": "الأبيار",
+        "en": "Al Abyar",
+        "slug": "al-abyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103008",
+        "level": 3,
+        "name": {
+          "local": "الأبيار",
+          "en": "Al Abyar",
+          "slug": "al-abyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.633",
+      "lon": "20.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103008_jira",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جيره",
+      "en": "Jira",
+      "slug": "jira"
+    },
+    "code": {
+      "id": "LY0103008_jira",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103008",
+      "level": 3,
+      "name": {
+        "local": "الأبيار",
+        "en": "Al Abyar",
+        "slug": "al-abyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103008",
+        "level": 3,
+        "name": {
+          "local": "الأبيار",
+          "en": "Al Abyar",
+          "slug": "al-abyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.133",
+      "lon": "20.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103008_rajma",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الرجمة",
+      "en": "Rajma",
+      "slug": "rajma"
+    },
+    "code": {
+      "id": "LY0103008_rajma",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103008",
+      "level": 3,
+      "name": {
+        "local": "الأبيار",
+        "en": "Al Abyar",
+        "slug": "al-abyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103008",
+        "level": 3,
+        "name": {
+          "local": "الأبيار",
+          "en": "Al Abyar",
+          "slug": "al-abyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.07",
+      "lon": "20.344"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0103008_si-mahios",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سي مهيوس",
+      "en": "SI Mahios",
+      "slug": "si-mahios"
+    },
+    "code": {
+      "id": "LY0103008_si-mahios",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0103008",
+      "level": 3,
+      "name": {
+        "local": "الأبيار",
+        "en": "Al Abyar",
+        "slug": "al-abyar"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0103",
+        "level": 2,
+        "name": {
+          "local": "بنغازي",
+          "en": "Benghazi",
+          "slug": "benghazi-ly0103"
+        }
+      },
+      {
+        "id": "LY0103008",
+        "level": 3,
+        "name": {
+          "local": "الأبيار",
+          "en": "Al Abyar",
+          "slug": "al-abyar"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.247",
+      "lon": "20.738"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

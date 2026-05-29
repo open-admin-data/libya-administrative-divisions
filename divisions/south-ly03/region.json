@@ -1,0 +1,31 @@
+{
+  "id": "LY03",
+  "level": 1,
+  "level_name": {
+    "local": "إقليم",
+    "en": "Region"
+  },
+  "name": {
+    "local": "الجنوب",
+    "en": "South",
+    "slug": "south-ly03"
+  },
+  "code": {
+    "id": "LY03",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 6,
+    "muhalla": 137,
+    "baladiya": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "25.95",
+    "lon": "14.374"
+  },
+  "metadata": {},
+  "source": {}
+}

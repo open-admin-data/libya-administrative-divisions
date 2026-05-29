@@ -1,0 +1,254 @@
+[
+  {
+    "id": "LY0216077_al-gharbiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغربية",
+      "en": "Al gharbiyah",
+      "slug": "al-gharbiyah"
+    },
+    "code": {
+      "id": "LY0216077_al-gharbiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216077",
+      "level": 3,
+      "name": {
+        "local": "الرجبان",
+        "en": "Ar Rujban",
+        "slug": "ar-rujban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216077",
+        "level": 3,
+        "name": {
+          "local": "الرجبان",
+          "en": "Ar Rujban",
+          "slug": "ar-rujban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.994",
+      "lon": "12.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216077_al-wosta",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوسطى",
+      "en": "Al wosta",
+      "slug": "al-wosta"
+    },
+    "code": {
+      "id": "LY0216077_al-wosta",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216077",
+      "level": 3,
+      "name": {
+        "local": "الرجبان",
+        "en": "Ar Rujban",
+        "slug": "ar-rujban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216077",
+        "level": 3,
+        "name": {
+          "local": "الرجبان",
+          "en": "Ar Rujban",
+          "slug": "ar-rujban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.929",
+      "lon": "12.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216077_asharkiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشرقية",
+      "en": "Asharkiyah",
+      "slug": "asharkiyah"
+    },
+    "code": {
+      "id": "LY0216077_asharkiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216077",
+      "level": 3,
+      "name": {
+        "local": "الرجبان",
+        "en": "Ar Rujban",
+        "slug": "ar-rujban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216077",
+        "level": 3,
+        "name": {
+          "local": "الرجبان",
+          "en": "Ar Rujban",
+          "slug": "ar-rujban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.941",
+      "lon": "12.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216077_kassr-al-haj",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قصر الحاج",
+      "en": "Kassr Al Haj",
+      "slug": "kassr-al-haj"
+    },
+    "code": {
+      "id": "LY0216077_kassr-al-haj",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216077",
+      "level": 3,
+      "name": {
+        "local": "الرجبان",
+        "en": "Ar Rujban",
+        "slug": "ar-rujban"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216077",
+        "level": 3,
+        "name": {
+          "local": "الرجبان",
+          "en": "Ar Rujban",
+          "slug": "ar-rujban"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.045",
+      "lon": "12.169"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

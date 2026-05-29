@@ -1,0 +1,170 @@
+[
+  {
+    "id": "LY0319101",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "البوانيس",
+      "en": "Al Bwanees",
+      "slug": "al-bwanees"
+    },
+    "code": {
+      "id": "LY0319101",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319",
+      "level": 2,
+      "name": {
+        "local": "سبها",
+        "en": "Sebha",
+        "slug": "sebha-ly0319"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.267",
+      "lon": "14.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319090",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "القرضة الشاطئ",
+      "en": "Al Qardha AlShati",
+      "slug": "al-qardha-alshati"
+    },
+    "code": {
+      "id": "LY0319090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319",
+      "level": 2,
+      "name": {
+        "local": "سبها",
+        "en": "Sebha",
+        "slug": "sebha-ly0319"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.029",
+      "lon": "14.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0319089",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "سبها",
+      "en": "Sabha",
+      "slug": "sabha"
+    },
+    "code": {
+      "id": "LY0319089",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0319",
+      "level": 2,
+      "name": {
+        "local": "سبها",
+        "en": "Sebha",
+        "slug": "sebha-ly0319"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY03",
+        "level": 1,
+        "name": {
+          "local": "الجنوب",
+          "en": "South",
+          "slug": "south-ly03"
+        }
+      },
+      {
+        "id": "LY0319",
+        "level": 2,
+        "name": {
+          "local": "سبها",
+          "en": "Sebha",
+          "slug": "sebha-ly0319"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "27.033",
+      "lon": "14.432"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

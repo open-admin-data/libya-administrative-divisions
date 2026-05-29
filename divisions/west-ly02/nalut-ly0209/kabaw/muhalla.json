@@ -1,0 +1,632 @@
+[
+  {
+    "id": "LY0209031_al-jadida",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجديدة",
+      "en": "Al jadida",
+      "slug": "al-jadida"
+    },
+    "code": {
+      "id": "LY0209031_al-jadida",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209031",
+      "level": 3,
+      "name": {
+        "local": "كاباو",
+        "en": "Kabaw",
+        "slug": "kabaw"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209031",
+        "level": 3,
+        "name": {
+          "local": "كاباو",
+          "en": "Kabaw",
+          "slug": "kabaw"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.846",
+      "lon": "11.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209031_al-kadima",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القديمة",
+      "en": "Al kadima",
+      "slug": "al-kadima"
+    },
+    "code": {
+      "id": "LY0209031_al-kadima",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209031",
+      "level": 3,
+      "name": {
+        "local": "كاباو",
+        "en": "Kabaw",
+        "slug": "kabaw"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209031",
+        "level": 3,
+        "name": {
+          "local": "كاباو",
+          "en": "Kabaw",
+          "slug": "kabaw"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.846",
+      "lon": "11.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209031_capao",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "كاباو",
+      "en": "Capao",
+      "slug": "capao"
+    },
+    "code": {
+      "id": "LY0209031_capao",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209031",
+      "level": 3,
+      "name": {
+        "local": "كاباو",
+        "en": "Kabaw",
+        "slug": "kabaw"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209031",
+        "level": 3,
+        "name": {
+          "local": "كاباو",
+          "en": "Kabaw",
+          "slug": "kabaw"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.806",
+      "lon": "11.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209031_chamalia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشمالية",
+      "en": "Chamalia",
+      "slug": "chamalia"
+    },
+    "code": {
+      "id": "LY0209031_chamalia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209031",
+      "level": 3,
+      "name": {
+        "local": "كاباو",
+        "en": "Kabaw",
+        "slug": "kabaw"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209031",
+        "level": 3,
+        "name": {
+          "local": "كاباو",
+          "en": "Kabaw",
+          "slug": "kabaw"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.89",
+      "lon": "11.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209031_el-janoubia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجنوبية",
+      "en": "El janoubia",
+      "slug": "el-janoubia"
+    },
+    "code": {
+      "id": "LY0209031_el-janoubia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209031",
+      "level": 3,
+      "name": {
+        "local": "كاباو",
+        "en": "Kabaw",
+        "slug": "kabaw"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209031",
+        "level": 3,
+        "name": {
+          "local": "كاباو",
+          "en": "Kabaw",
+          "slug": "kabaw"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.778",
+      "lon": "11.328"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209031_ffersta",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "فرستا",
+      "en": "Ffersta",
+      "slug": "ffersta"
+    },
+    "code": {
+      "id": "LY0209031_ffersta",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209031",
+      "level": 3,
+      "name": {
+        "local": "كاباو",
+        "en": "Kabaw",
+        "slug": "kabaw"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209031",
+        "level": 3,
+        "name": {
+          "local": "كاباو",
+          "en": "Kabaw",
+          "slug": "kabaw"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.864",
+      "lon": "11.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209031_majabrah-el-jadida",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المجابرة الجديدة",
+      "en": "Majabrah El jadida",
+      "slug": "majabrah-el-jadida"
+    },
+    "code": {
+      "id": "LY0209031_majabrah-el-jadida",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209031",
+      "level": 3,
+      "name": {
+        "local": "كاباو",
+        "en": "Kabaw",
+        "slug": "kabaw"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209031",
+        "level": 3,
+        "name": {
+          "local": "كاباو",
+          "en": "Kabaw",
+          "slug": "kabaw"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.846",
+      "lon": "11.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209031_tendmirah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تندميرة",
+      "en": "Tendmirah",
+      "slug": "tendmirah"
+    },
+    "code": {
+      "id": "LY0209031_tendmirah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209031",
+      "level": 3,
+      "name": {
+        "local": "كاباو",
+        "en": "Kabaw",
+        "slug": "kabaw"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209031",
+        "level": 3,
+        "name": {
+          "local": "كاباو",
+          "en": "Kabaw",
+          "slug": "kabaw"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.863",
+      "lon": "11.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209031_tendmirah-el-jadida",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تندميرة الجديدة",
+      "en": "Tendmirah El jadida",
+      "slug": "tendmirah-el-jadida"
+    },
+    "code": {
+      "id": "LY0209031_tendmirah-el-jadida",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209031",
+      "level": 3,
+      "name": {
+        "local": "كاباو",
+        "en": "Kabaw",
+        "slug": "kabaw"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209031",
+        "level": 3,
+        "name": {
+          "local": "كاباو",
+          "en": "Kabaw",
+          "slug": "kabaw"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.846",
+      "lon": "11.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0209031_tmuchayt",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تموشايت",
+      "en": "Tmuchayt",
+      "slug": "tmuchayt"
+    },
+    "code": {
+      "id": "LY0209031_tmuchayt",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0209031",
+      "level": 3,
+      "name": {
+        "local": "كاباو",
+        "en": "Kabaw",
+        "slug": "kabaw"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0209",
+        "level": 2,
+        "name": {
+          "local": "نالوت",
+          "en": "Nalut",
+          "slug": "nalut-ly0209"
+        }
+      },
+      {
+        "id": "LY0209031",
+        "level": 3,
+        "name": {
+          "local": "كاباو",
+          "en": "Kabaw",
+          "slug": "kabaw"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.855",
+      "lon": "11.469"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

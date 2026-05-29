@@ -1,0 +1,1640 @@
+[
+  {
+    "id": "LY0216076_abu-madhi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ابو ماضي",
+      "en": "Abu Madhi",
+      "slug": "abu-madhi"
+    },
+    "code": {
+      "id": "LY0216076_abu-madhi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.069",
+      "lon": "12.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_al-abiyatt",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العبيات",
+      "en": "Al Abiyatt",
+      "slug": "al-abiyatt"
+    },
+    "code": {
+      "id": "LY0216076_al-abiyatt",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.081",
+      "lon": "12.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_al-akib",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العاقيب",
+      "en": "Al Akib",
+      "slug": "al-akib"
+    },
+    "code": {
+      "id": "LY0216076_al-akib",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.03",
+      "lon": "12.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_al-gharbiyah-kiklah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغربية / ككلة",
+      "en": "Al gharbiyah /kiklah",
+      "slug": "al-gharbiyah-kiklah"
+    },
+    "code": {
+      "id": "LY0216076_al-gharbiyah-kiklah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.069",
+      "lon": "12.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_al-kawalish",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القواليش",
+      "en": "Al kawalish",
+      "slug": "al-kawalish"
+    },
+    "code": {
+      "id": "LY0216076_al-kawalish",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.981",
+      "lon": "12.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_al-khasharibah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الخشاربة",
+      "en": "Al khasharibah",
+      "slug": "al-khasharibah"
+    },
+    "code": {
+      "id": "LY0216076_al-khasharibah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.073",
+      "lon": "12.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_al-maayfah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المعايفة",
+      "en": "Al maayfah",
+      "slug": "al-maayfah"
+    },
+    "code": {
+      "id": "LY0216076_al-maayfah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.047",
+      "lon": "12.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_al-mazaydah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المزائدة",
+      "en": "Al mazaydah",
+      "slug": "al-mazaydah"
+    },
+    "code": {
+      "id": "LY0216076_al-mazaydah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.066",
+      "lon": "12.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_al-umuriyin",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "العموريين",
+      "en": "Al umuriyin",
+      "slug": "al-umuriyin"
+    },
+    "code": {
+      "id": "LY0216076_al-umuriyin",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.129",
+      "lon": "12.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_al-wadi-kiklah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوادي / ككلة",
+      "en": "Al wadi / kiklah",
+      "slug": "al-wadi-kiklah"
+    },
+    "code": {
+      "id": "LY0216076_al-wadi-kiklah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.069",
+      "lon": "12.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_al-wasat-kiklah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوسط / ككلة",
+      "en": "Al wasat / kiklah",
+      "slug": "al-wasat-kiklah"
+    },
+    "code": {
+      "id": "LY0216076_al-wasat-kiklah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.069",
+      "lon": "12.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_ashamaliyah-kiklah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشمالية / ككلة",
+      "en": "Ashamaliyah / kiklah",
+      "slug": "ashamaliyah-kiklah"
+    },
+    "code": {
+      "id": "LY0216076_ashamaliyah-kiklah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.069",
+      "lon": "12.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_assudanah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السوادنة",
+      "en": "Assudanah",
+      "slug": "assudanah"
+    },
+    "code": {
+      "id": "LY0216076_assudanah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.033",
+      "lon": "12.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_awlad-abd-al-ulah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أولاد عبدالمولي",
+      "en": "Awlad Abd Al ;ulah",
+      "slug": "awlad-abd-al-ulah"
+    },
+    "code": {
+      "id": "LY0216076_awlad-abd-al-ulah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.083",
+      "lon": "12.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_awlad-ali",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أولاد علي",
+      "en": "Awlad ali",
+      "slug": "awlad-ali"
+    },
+    "code": {
+      "id": "LY0216076_awlad-ali",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.016",
+      "lon": "12.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_awlad-buziri",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أولاد بوزيري",
+      "en": "Awlad buziri",
+      "slug": "awlad-buziri"
+    },
+    "code": {
+      "id": "LY0216076_awlad-buziri",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.069",
+      "lon": "12.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_awlad-issa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أولاد عيسي",
+      "en": "Awlad issa",
+      "slug": "awlad-issa"
+    },
+    "code": {
+      "id": "LY0216076_awlad-issa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.076",
+      "lon": "12.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_awlad-naam",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أولاد نعم",
+      "en": "Awlad naam",
+      "slug": "awlad-naam"
+    },
+    "code": {
+      "id": "LY0216076_awlad-naam",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.069",
+      "lon": "12.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_awlad-said",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أولاد سعيد",
+      "en": "Awlad said",
+      "slug": "awlad-said"
+    },
+    "code": {
+      "id": "LY0216076_awlad-said",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.083",
+      "lon": "12.669"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_awlad-yussuf",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "أولاد يوسف",
+      "en": "Awlad yussuf",
+      "slug": "awlad-yussuf"
+    },
+    "code": {
+      "id": "LY0216076_awlad-yussuf",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.071",
+      "lon": "12.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_imzirr",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "امزير",
+      "en": "Imzirr",
+      "slug": "imzirr"
+    },
+    "code": {
+      "id": "LY0216076_imzirr",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.066",
+      "lon": "12.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_inzu",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "انزو",
+      "en": "Inzu",
+      "slug": "inzu"
+    },
+    "code": {
+      "id": "LY0216076_inzu",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.048",
+      "lon": "12.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_jahish",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جحيش",
+      "en": "Jahish",
+      "slug": "jahish"
+    },
+    "code": {
+      "id": "LY0216076_jahish",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.122",
+      "lon": "12.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_jarift",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "جارفت",
+      "en": "Jarift",
+      "slug": "jarift"
+    },
+    "code": {
+      "id": "LY0216076_jarift",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.054",
+      "lon": "12.702"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_khazur",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "خزور",
+      "en": "Khazur",
+      "slug": "khazur"
+    },
+    "code": {
+      "id": "LY0216076_khazur",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.126",
+      "lon": "12.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216076_tikbal",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تكبال",
+      "en": "Tikbal",
+      "slug": "tikbal"
+    },
+    "code": {
+      "id": "LY0216076_tikbal",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216076",
+      "level": 3,
+      "name": {
+        "local": "ككلة",
+        "en": "Kikla",
+        "slug": "kikla"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216076",
+        "level": 3,
+        "name": {
+          "local": "ككلة",
+          "en": "Kikla",
+          "slug": "kikla"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.124",
+      "lon": "12.631"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

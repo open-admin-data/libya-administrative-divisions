@@ -1,0 +1,317 @@
+[
+  {
+    "id": "LY0216082_al-shaqeqah-markaz",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشقيقة المركز",
+      "en": "Al Shaqeqah Markaz",
+      "slug": "al-shaqeqah-markaz"
+    },
+    "code": {
+      "id": "LY0216082_al-shaqeqah-markaz",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216082",
+      "level": 3,
+      "name": {
+        "local": "الشقيقة",
+        "en": "Al Shaqeqah",
+        "slug": "al-shaqeqah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216082",
+        "level": 3,
+        "name": {
+          "local": "الشقيقة",
+          "en": "Al Shaqeqah",
+          "slug": "al-shaqeqah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.649",
+      "lon": "12.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216082_al-wasat-el-charquia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوسطي الشرقية",
+      "en": "Al Wasat El Charquia",
+      "slug": "al-wasat-el-charquia"
+    },
+    "code": {
+      "id": "LY0216082_al-wasat-el-charquia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216082",
+      "level": 3,
+      "name": {
+        "local": "الشقيقة",
+        "en": "Al Shaqeqah",
+        "slug": "al-shaqeqah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216082",
+        "level": 3,
+        "name": {
+          "local": "الشقيقة",
+          "en": "Al Shaqeqah",
+          "slug": "al-shaqeqah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.642",
+      "lon": "12.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216082_al-wasat-el-gharbia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوسطي الغربية",
+      "en": "Al Wasat El Gharbia",
+      "slug": "al-wasat-el-gharbia"
+    },
+    "code": {
+      "id": "LY0216082_al-wasat-el-gharbia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216082",
+      "level": 3,
+      "name": {
+        "local": "الشقيقة",
+        "en": "Al Shaqeqah",
+        "slug": "al-shaqeqah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216082",
+        "level": 3,
+        "name": {
+          "local": "الشقيقة",
+          "en": "Al Shaqeqah",
+          "slug": "al-shaqeqah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.642",
+      "lon": "12.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216082_atallah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عطاء الله",
+      "en": "Atallah",
+      "slug": "atallah"
+    },
+    "code": {
+      "id": "LY0216082_atallah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216082",
+      "level": 3,
+      "name": {
+        "local": "الشقيقة",
+        "en": "Al Shaqeqah",
+        "slug": "al-shaqeqah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216082",
+        "level": 3,
+        "name": {
+          "local": "الشقيقة",
+          "en": "Al Shaqeqah",
+          "slug": "al-shaqeqah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.65",
+      "lon": "12.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0216082_quasr-wames",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قصر وامس",
+      "en": "Quasr Wames",
+      "slug": "quasr-wames"
+    },
+    "code": {
+      "id": "LY0216082_quasr-wames",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0216082",
+      "level": 3,
+      "name": {
+        "local": "الشقيقة",
+        "en": "Al Shaqeqah",
+        "slug": "al-shaqeqah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0216",
+        "level": 2,
+        "name": {
+          "local": "الجبل الغربي",
+          "en": "Al Jabal Al Gharbi",
+          "slug": "al-jabal-al-gharbi-ly0216"
+        }
+      },
+      {
+        "id": "LY0216082",
+        "level": 3,
+        "name": {
+          "local": "الشقيقة",
+          "en": "Al Shaqeqah",
+          "slug": "al-shaqeqah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.652",
+      "lon": "12.758"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

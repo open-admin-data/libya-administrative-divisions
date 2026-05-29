@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "LY0105020_alguenan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القنــان",
+      "en": "Alguenan",
+      "slug": "alguenan"
+    },
+    "code": {
+      "id": "LY0105020_alguenan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105020",
+      "level": 3,
+      "name": {
+        "local": "اجدابيا",
+        "en": "Ajdabiya",
+        "slug": "ajdabiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105020",
+        "level": 3,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ajdabiya",
+          "slug": "ajdabiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.734",
+      "lon": "20.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105020_antalat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "انتــلات",
+      "en": "Antalat",
+      "slug": "antalat"
+    },
+    "code": {
+      "id": "LY0105020_antalat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105020",
+      "level": 3,
+      "name": {
+        "local": "اجدابيا",
+        "en": "Ajdabiya",
+        "slug": "ajdabiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105020",
+        "level": 3,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ajdabiya",
+          "slug": "ajdabiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.086",
+      "lon": "20.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105020_bidhan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البيضان",
+      "en": "Bidhan",
+      "slug": "bidhan"
+    },
+    "code": {
+      "id": "LY0105020_bidhan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105020",
+      "level": 3,
+      "name": {
+        "local": "اجدابيا",
+        "en": "Ajdabiya",
+        "slug": "ajdabiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105020",
+        "level": 3,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ajdabiya",
+          "slug": "ajdabiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.501",
+      "lon": "20.304"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105020_el-chamalia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشمالية",
+      "en": "El Chamalia",
+      "slug": "el-chamalia"
+    },
+    "code": {
+      "id": "LY0105020_el-chamalia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105020",
+      "level": 3,
+      "name": {
+        "local": "اجدابيا",
+        "en": "Ajdabiya",
+        "slug": "ajdabiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105020",
+        "level": 3,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ajdabiya",
+          "slug": "ajdabiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.455",
+      "lon": "20.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105020_el-charquia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشرقية",
+      "en": "El Charquia",
+      "slug": "el-charquia"
+    },
+    "code": {
+      "id": "LY0105020_el-charquia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105020",
+      "level": 3,
+      "name": {
+        "local": "اجدابيا",
+        "en": "Ajdabiya",
+        "slug": "ajdabiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105020",
+        "level": 3,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ajdabiya",
+          "slug": "ajdabiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.455",
+      "lon": "20.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105020_el-fateh",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الفاتح",
+      "en": "El Fateh",
+      "slug": "el-fateh"
+    },
+    "code": {
+      "id": "LY0105020_el-fateh",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105020",
+      "level": 3,
+      "name": {
+        "local": "اجدابيا",
+        "en": "Ajdabiya",
+        "slug": "ajdabiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105020",
+        "level": 3,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ajdabiya",
+          "slug": "ajdabiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.755",
+      "lon": "20.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105020_el-gharbia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغربية",
+      "en": "El Gharbia",
+      "slug": "el-gharbia"
+    },
+    "code": {
+      "id": "LY0105020_el-gharbia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105020",
+      "level": 3,
+      "name": {
+        "local": "اجدابيا",
+        "en": "Ajdabiya",
+        "slug": "ajdabiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105020",
+        "level": 3,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ajdabiya",
+          "slug": "ajdabiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.443",
+      "lon": "20.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105020_el-karasa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الكراسة",
+      "en": "El Karasa",
+      "slug": "el-karasa"
+    },
+    "code": {
+      "id": "LY0105020_el-karasa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105020",
+      "level": 3,
+      "name": {
+        "local": "اجدابيا",
+        "en": "Ajdabiya",
+        "slug": "ajdabiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105020",
+        "level": 3,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ajdabiya",
+          "slug": "ajdabiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.443",
+      "lon": "20.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105020_el-wehda-el-arabia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوحدة العربية",
+      "en": "El Wehda El Arabia",
+      "slug": "el-wehda-el-arabia"
+    },
+    "code": {
+      "id": "LY0105020_el-wehda-el-arabia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105020",
+      "level": 3,
+      "name": {
+        "local": "اجدابيا",
+        "en": "Ajdabiya",
+        "slug": "ajdabiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105020",
+        "level": 3,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ajdabiya",
+          "slug": "ajdabiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.755",
+      "lon": "20.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105020_ezahf-el-akhthar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الزحف الاخضر",
+      "en": "Ezahf El Akhthar",
+      "slug": "ezahf-el-akhthar"
+    },
+    "code": {
+      "id": "LY0105020_ezahf-el-akhthar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105020",
+      "level": 3,
+      "name": {
+        "local": "اجدابيا",
+        "en": "Ajdabiya",
+        "slug": "ajdabiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105020",
+        "level": 3,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ajdabiya",
+          "slug": "ajdabiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.755",
+      "lon": "20.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105020_sidi-fredj",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي فرج",
+      "en": "Sidi Fredj",
+      "slug": "sidi-fredj"
+    },
+    "code": {
+      "id": "LY0105020_sidi-fredj",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105020",
+      "level": 3,
+      "name": {
+        "local": "اجدابيا",
+        "en": "Ajdabiya",
+        "slug": "ajdabiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105020",
+        "level": 3,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ajdabiya",
+          "slug": "ajdabiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.755",
+      "lon": "20.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105020_sultan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سلطان",
+      "en": "Sultan",
+      "slug": "sultan"
+    },
+    "code": {
+      "id": "LY0105020_sultan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105020",
+      "level": 3,
+      "name": {
+        "local": "اجدابيا",
+        "en": "Ajdabiya",
+        "slug": "ajdabiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105020",
+        "level": 3,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ajdabiya",
+          "slug": "ajdabiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.511",
+      "lon": "20.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105020_sultan-el-chamali",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سلطان الشمالية",
+      "en": "Sultan El Chamali",
+      "slug": "sultan-el-chamali"
+    },
+    "code": {
+      "id": "LY0105020_sultan-el-chamali",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105020",
+      "level": 3,
+      "name": {
+        "local": "اجدابيا",
+        "en": "Ajdabiya",
+        "slug": "ajdabiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105020",
+        "level": 3,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ajdabiya",
+          "slug": "ajdabiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.755",
+      "lon": "20.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105020_sultan-el-janoubi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سلطان الجنوبي",
+      "en": "Sultan El Janoubi",
+      "slug": "sultan-el-janoubi"
+    },
+    "code": {
+      "id": "LY0105020_sultan-el-janoubi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105020",
+      "level": 3,
+      "name": {
+        "local": "اجدابيا",
+        "en": "Ajdabiya",
+        "slug": "ajdabiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105020",
+        "level": 3,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ajdabiya",
+          "slug": "ajdabiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.755",
+      "lon": "20.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105020_thawra-echaabia",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الثورة الشعبية",
+      "en": "Thawra Echaabia",
+      "slug": "thawra-echaabia"
+    },
+    "code": {
+      "id": "LY0105020_thawra-echaabia",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105020",
+      "level": 3,
+      "name": {
+        "local": "اجدابيا",
+        "en": "Ajdabiya",
+        "slug": "ajdabiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105020",
+        "level": 3,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ajdabiya",
+          "slug": "ajdabiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.755",
+      "lon": "20.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105020_zouitina",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "زويتينة",
+      "en": "Zouitina",
+      "slug": "zouitina"
+    },
+    "code": {
+      "id": "LY0105020_zouitina",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105020",
+      "level": 3,
+      "name": {
+        "local": "اجدابيا",
+        "en": "Ajdabiya",
+        "slug": "ajdabiya"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105020",
+        "level": 3,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ajdabiya",
+          "slug": "ajdabiya"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.952",
+      "lon": "20.118"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

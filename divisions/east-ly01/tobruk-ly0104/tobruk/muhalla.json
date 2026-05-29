@@ -1,0 +1,884 @@
+[
+  {
+    "id": "LY0104016_alkarzbah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القرضبة",
+      "en": "Alkarzbah",
+      "slug": "alkarzbah"
+    },
+    "code": {
+      "id": "LY0104016_alkarzbah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104016",
+      "level": 3,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104016",
+        "level": 3,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.082",
+      "lon": "23.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104016_alqarah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "القعرة",
+      "en": "Alqarah",
+      "slug": "alqarah"
+    },
+    "code": {
+      "id": "LY0104016_alqarah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104016",
+      "level": 3,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104016",
+        "level": 3,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.566",
+      "lon": "24.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104016_bab-zitoun",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "باب الزيتون",
+      "en": "Bab Zitoun",
+      "slug": "bab-zitoun"
+    },
+    "code": {
+      "id": "LY0104016_bab-zitoun",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104016",
+      "level": 3,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104016",
+        "level": 3,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.022",
+      "lon": "24.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104016_belkhather",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بلخاثر",
+      "en": "Belkhather",
+      "slug": "belkhather"
+    },
+    "code": {
+      "id": "LY0104016_belkhather",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104016",
+      "level": 3,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104016",
+        "level": 3,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.075",
+      "lon": "23.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104016_comput",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "كمبوت",
+      "en": "Comput",
+      "slug": "comput"
+    },
+    "code": {
+      "id": "LY0104016_comput",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104016",
+      "level": 3,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104016",
+        "level": 3,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.907",
+      "lon": "24.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104016_ein-el-ghazala",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عين الغزالة",
+      "en": "Ein El Ghazala",
+      "slug": "ein-el-ghazala"
+    },
+    "code": {
+      "id": "LY0104016_ein-el-ghazala",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104016",
+      "level": 3,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104016",
+        "level": 3,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.144",
+      "lon": "23.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104016_el-mdina",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المدينة",
+      "en": "El Mdina",
+      "slug": "el-mdina"
+    },
+    "code": {
+      "id": "LY0104016_el-mdina",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104016",
+      "level": 3,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104016",
+        "level": 3,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.077",
+      "lon": "23.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104016_elchaba",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الشعبة",
+      "en": "Elchaba",
+      "slug": "elchaba"
+    },
+    "code": {
+      "id": "LY0104016_elchaba",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104016",
+      "level": 3,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104016",
+        "level": 3,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.857",
+      "lon": "24.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104016_gabes",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قابس",
+      "en": "Gabes",
+      "slug": "gabes"
+    },
+    "code": {
+      "id": "LY0104016_gabes",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104016",
+      "level": 3,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104016",
+        "level": 3,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.585",
+      "lon": "24.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104016_jaghbub",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجغبوب",
+      "en": "Jaghbub",
+      "slug": "jaghbub"
+    },
+    "code": {
+      "id": "LY0104016_jaghbub",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104016",
+      "level": 3,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104016",
+        "level": 3,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.741",
+      "lon": "24.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104016_lmrass",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المرصص",
+      "en": "Lmrass",
+      "slug": "lmrass"
+    },
+    "code": {
+      "id": "LY0104016_lmrass",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104016",
+      "level": 3,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104016",
+        "level": 3,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.055",
+      "lon": "23.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104016_omar-mukhtar",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عمر المختار",
+      "en": "Omar Mukhtar",
+      "slug": "omar-mukhtar"
+    },
+    "code": {
+      "id": "LY0104016_omar-mukhtar",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104016",
+      "level": 3,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104016",
+        "level": 3,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.096",
+      "lon": "23.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104016_shaher-rohou",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شاهر روحه",
+      "en": "Shaher Rohou",
+      "slug": "shaher-rohou"
+    },
+    "code": {
+      "id": "LY0104016_shaher-rohou",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104016",
+      "level": 3,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104016",
+        "level": 3,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.051",
+      "lon": "23.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0104016_souq-ajaj",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سوق العجاج",
+      "en": "Souq Ajaj",
+      "slug": "souq-ajaj"
+    },
+    "code": {
+      "id": "LY0104016_souq-ajaj",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0104016",
+      "level": 3,
+      "name": {
+        "local": "طبرق",
+        "en": "Tobruk",
+        "slug": "tobruk"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0104",
+        "level": 2,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk-ly0104"
+        }
+      },
+      {
+        "id": "LY0104016",
+        "level": 3,
+        "name": {
+          "local": "طبرق",
+          "en": "Tobruk",
+          "slug": "tobruk"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.045",
+      "lon": "23.565"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,821 @@
+[
+  {
+    "id": "LY0211045_adhohra",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الظهره",
+      "en": "Adhohra",
+      "slug": "adhohra"
+    },
+    "code": {
+      "id": "LY0211045_adhohra",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211045",
+      "level": 3,
+      "name": {
+        "local": "طرابلس",
+        "en": "Tripoli",
+        "slug": "tripoli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211045",
+        "level": 3,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.891",
+      "lon": "13.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211045_al-madina-al-kadima",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المدينه القديمه",
+      "en": "Al madina al kadima",
+      "slug": "al-madina-al-kadima"
+    },
+    "code": {
+      "id": "LY0211045_al-madina-al-kadima",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211045",
+      "level": 3,
+      "name": {
+        "local": "طرابلس",
+        "en": "Tripoli",
+        "slug": "tripoli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211045",
+        "level": 3,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.898",
+      "lon": "13.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211045_al-mansura",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المنصوره",
+      "en": "Al mansura",
+      "slug": "al-mansura"
+    },
+    "code": {
+      "id": "LY0211045_al-mansura",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211045",
+      "level": 3,
+      "name": {
+        "local": "طرابلس",
+        "en": "Tripoli",
+        "slug": "tripoli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211045",
+        "level": 3,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.879",
+      "lon": "13.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211045_al-masira-al-kubra",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المسيره الكبرى",
+      "en": "Al masira al kubra",
+      "slug": "al-masira-al-kubra"
+    },
+    "code": {
+      "id": "LY0211045_al-masira-al-kubra",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211045",
+      "level": 3,
+      "name": {
+        "local": "طرابلس",
+        "en": "Tripoli",
+        "slug": "tripoli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211045",
+        "level": 3,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.887",
+      "lon": "13.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211045_al-minshiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المنشيه",
+      "en": "Al minshiyah",
+      "slug": "al-minshiyah"
+    },
+    "code": {
+      "id": "LY0211045_al-minshiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211045",
+      "level": 3,
+      "name": {
+        "local": "طرابلس",
+        "en": "Tripoli",
+        "slug": "tripoli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211045",
+        "level": 3,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.878",
+      "lon": "13.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211045_assabaa-min-ibril",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السابع من ابريل",
+      "en": "Assabaa min ibril",
+      "slug": "assabaa-min-ibril"
+    },
+    "code": {
+      "id": "LY0211045_assabaa-min-ibril",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211045",
+      "level": 3,
+      "name": {
+        "local": "طرابلس",
+        "en": "Tripoli",
+        "slug": "tripoli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211045",
+        "level": 3,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.8",
+      "lon": "13.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211045_bab-tripoli",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "باب طرابلس",
+      "en": "Bab tripoli",
+      "slug": "bab-tripoli"
+    },
+    "code": {
+      "id": "LY0211045_bab-tripoli",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211045",
+      "level": 3,
+      "name": {
+        "local": "طرابلس",
+        "en": "Tripoli",
+        "slug": "tripoli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211045",
+        "level": 3,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.868",
+      "lon": "13.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211045_fashlum",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "فشلوم",
+      "en": "Fashlum",
+      "slug": "fashlum"
+    },
+    "code": {
+      "id": "LY0211045_fashlum",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211045",
+      "level": 3,
+      "name": {
+        "local": "طرابلس",
+        "en": "Tripoli",
+        "slug": "tripoli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211045",
+        "level": 3,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.531",
+      "lon": "13.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211045_maydan-ashuhadaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "ميدان الشهداء",
+      "en": "maydan ashuhadaa",
+      "slug": "maydan-ashuhadaa"
+    },
+    "code": {
+      "id": "LY0211045_maydan-ashuhadaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211045",
+      "level": 3,
+      "name": {
+        "local": "طرابلس",
+        "en": "Tripoli",
+        "slug": "tripoli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211045",
+        "level": 3,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.534",
+      "lon": "13.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211045_shari-azzaziyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شارع الزاويه",
+      "en": "Shari azzaziyah",
+      "slug": "shari-azzaziyah"
+    },
+    "code": {
+      "id": "LY0211045_shari-azzaziyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211045",
+      "level": 3,
+      "name": {
+        "local": "طرابلس",
+        "en": "Tripoli",
+        "slug": "tripoli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211045",
+        "level": 3,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.874",
+      "lon": "13.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211045_shuhadaa-abu-milyanah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شهداء ابومليانه",
+      "en": "Shuhadaa abu milyanah",
+      "slug": "shuhadaa-abu-milyanah"
+    },
+    "code": {
+      "id": "LY0211045_shuhadaa-abu-milyanah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211045",
+      "level": 3,
+      "name": {
+        "local": "طرابلس",
+        "en": "Tripoli",
+        "slug": "tripoli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211045",
+        "level": 3,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.897",
+      "lon": "13.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211045_shuhadaa-ashaatt",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شهداء الشط",
+      "en": "Shuhadaa Ashaatt",
+      "slug": "shuhadaa-ashaatt"
+    },
+    "code": {
+      "id": "LY0211045_shuhadaa-ashaatt",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211045",
+      "level": 3,
+      "name": {
+        "local": "طرابلس",
+        "en": "Tripoli",
+        "slug": "tripoli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211045",
+        "level": 3,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.871",
+      "lon": "13.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0211045_suhadaa-al-hani",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شهداء الهاني",
+      "en": "Suhadaa al hani",
+      "slug": "suhadaa-al-hani"
+    },
+    "code": {
+      "id": "LY0211045_suhadaa-al-hani",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0211045",
+      "level": 3,
+      "name": {
+        "local": "طرابلس",
+        "en": "Tripoli",
+        "slug": "tripoli"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0211",
+        "level": 2,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli-ly0211"
+        }
+      },
+      {
+        "id": "LY0211045",
+        "level": 3,
+        "name": {
+          "local": "طرابلس",
+          "en": "Tripoli",
+          "slug": "tripoli"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.876",
+      "lon": "13.227"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

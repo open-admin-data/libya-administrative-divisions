@@ -1,0 +1,48 @@
+{
+  "id": "LY0322",
+  "level": 2,
+  "level_name": {
+    "local": "شعبية",
+    "en": "District"
+  },
+  "name": {
+    "local": "مرزق",
+    "en": "Murzuq",
+    "slug": "murzuq-ly0322"
+  },
+  "code": {
+    "id": "LY0322",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY03",
+    "level": 1,
+    "name": {
+      "local": "الجنوب",
+      "en": "South",
+      "slug": "south-ly03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY03",
+      "level": 1,
+      "name": {
+        "local": "الجنوب",
+        "en": "South",
+        "slug": "south-ly03"
+      }
+    }
+  ],
+  "children_count": {
+    "baladiya": 4,
+    "muhalla": 33
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.529",
+    "lon": "15.321"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+{
+  "id": "LY0105017",
+  "level": 3,
+  "level_name": {
+    "local": "بلدية",
+    "en": "Baladiya"
+  },
+  "name": {
+    "local": "إجخرة",
+    "en": "Jakharrad",
+    "slug": "jakharrad"
+  },
+  "code": {
+    "id": "LY0105017",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY0105",
+    "level": 2,
+    "name": {
+      "local": "اجدابيا",
+      "en": "Ejdabia",
+      "slug": "ejdabia-ly0105"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY01",
+      "level": 1,
+      "name": {
+        "local": "الشرق",
+        "en": "East",
+        "slug": "east-ly01"
+      }
+    },
+    {
+      "id": "LY0105",
+      "level": 2,
+      "name": {
+        "local": "اجدابيا",
+        "en": "Ejdabia",
+        "slug": "ejdabia-ly0105"
+      }
+    }
+  ],
+  "children_count": {
+    "muhalla": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "29.296",
+    "lon": "21.65"
+  },
+  "metadata": {},
+  "source": {}
+}

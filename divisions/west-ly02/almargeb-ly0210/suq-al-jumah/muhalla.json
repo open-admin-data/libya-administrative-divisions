@@ -1,0 +1,1325 @@
+[
+  {
+    "id": "LY0210042_al-fath",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الفتح",
+      "en": "Al fath",
+      "slug": "al-fath"
+    },
+    "code": {
+      "id": "LY0210042_al-fath",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.522",
+      "lon": "13.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_al-ghararat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغرارات",
+      "en": "Al ghararat",
+      "slug": "al-ghararat"
+    },
+    "code": {
+      "id": "LY0210042_al-ghararat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.877",
+      "lon": "13.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_al-hani",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الهاني",
+      "en": "Al hani",
+      "slug": "al-hani"
+    },
+    "code": {
+      "id": "LY0210042_al-hani",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.523",
+      "lon": "13.132"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_al-harat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحارات",
+      "en": "Al harat",
+      "slug": "al-harat"
+    },
+    "code": {
+      "id": "LY0210042_al-harat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.262",
+      "lon": "13.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_al-harti",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحارتي",
+      "en": "Al harti",
+      "slug": "al-harti"
+    },
+    "code": {
+      "id": "LY0210042_al-harti",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.391",
+      "lon": "14.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_al-hashan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الحشان",
+      "en": "Al hashan",
+      "slug": "al-hashan"
+    },
+    "code": {
+      "id": "LY0210042_al-hashan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.528",
+      "lon": "13.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_al-jalaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجلاء",
+      "en": "Al jalaa",
+      "slug": "al-jalaa"
+    },
+    "code": {
+      "id": "LY0210042_al-jalaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.544",
+      "lon": "13.153"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_al-jihad",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الجهاد",
+      "en": "Al jihad",
+      "slug": "al-jihad"
+    },
+    "code": {
+      "id": "LY0210042_al-jihad",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.534",
+      "lon": "13.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_al-majd",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المجد",
+      "en": "Al majd",
+      "slug": "al-majd"
+    },
+    "code": {
+      "id": "LY0210042_al-majd",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.513",
+      "lon": "13.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_al-marghni",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "المرغني",
+      "en": "Al marghni",
+      "slug": "al-marghni"
+    },
+    "code": {
+      "id": "LY0210042_al-marghni",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.53",
+      "lon": "13.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_annasr",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "النصر",
+      "en": "Annasr",
+      "slug": "annasr"
+    },
+    "code": {
+      "id": "LY0210042_annasr",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.886",
+      "lon": "13.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_arada",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عرادة",
+      "en": "Arada",
+      "slug": "arada"
+    },
+    "code": {
+      "id": "LY0210042_arada",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.525",
+      "lon": "13.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_assahil",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الساحل",
+      "en": "Assahil",
+      "slug": "assahil"
+    },
+    "code": {
+      "id": "LY0210042_assahil",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.546",
+      "lon": "13.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_fuz-znatah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "فوز زناتة",
+      "en": "Fuz znatah",
+      "slug": "fuz-znatah"
+    },
+    "code": {
+      "id": "LY0210042_fuz-znatah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.262",
+      "lon": "13.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_okba-bin-nafaa",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عقبة بن نافع",
+      "en": "Okba bin nafaa",
+      "slug": "okba-bin-nafaa"
+    },
+    "code": {
+      "id": "LY0210042_okba-bin-nafaa",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.532",
+      "lon": "13.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_ras-hasan",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "رأس حسن",
+      "en": "Ras hasan",
+      "slug": "ras-hasan"
+    },
+    "code": {
+      "id": "LY0210042_ras-hasan",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.867",
+      "lon": "13.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_shurfat-al-milaha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "شرفة الملاحة",
+      "en": "Shurfat al milaha",
+      "slug": "shurfat-al-milaha"
+    },
+    "code": {
+      "id": "LY0210042_shurfat-al-milaha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.531",
+      "lon": "13.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_sidi-abu-gharara",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي ابو غرارة",
+      "en": "Sidi abu gharara",
+      "slug": "sidi-abu-gharara"
+    },
+    "code": {
+      "id": "LY0210042_sidi-abu-gharara",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.881",
+      "lon": "13.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_umar-bin-al-aas",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عمر بن العاص",
+      "en": "Umar bin al aas",
+      "slug": "umar-bin-al-aas"
+    },
+    "code": {
+      "id": "LY0210042_umar-bin-al-aas",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.54",
+      "lon": "13.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_warimah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "وريمه",
+      "en": "Warimah",
+      "slug": "warimah"
+    },
+    "code": {
+      "id": "LY0210042_warimah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.897",
+      "lon": "13.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0210042_znatah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "زناتة",
+      "en": "Znatah",
+      "slug": "znatah"
+    },
+    "code": {
+      "id": "LY0210042_znatah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0210042",
+      "level": 3,
+      "name": {
+        "local": "سوق الجمعة",
+        "en": "Suq al Jumah",
+        "slug": "suq-al-jumah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0210",
+        "level": 2,
+        "name": {
+          "local": "المرقب",
+          "en": "Almargeb",
+          "slug": "almargeb-ly0210"
+        }
+      },
+      {
+        "id": "LY0210042",
+        "level": 3,
+        "name": {
+          "local": "سوق الجمعة",
+          "en": "Suq al Jumah",
+          "slug": "suq-al-jumah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.517",
+      "lon": "13.138"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

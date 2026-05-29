@@ -1,0 +1,758 @@
+[
+  {
+    "id": "LY0215065_al-ghut",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الغوط",
+      "en": "Al ghut",
+      "slug": "al-ghut"
+    },
+    "code": {
+      "id": "LY0215065_al-ghut",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215065",
+      "level": 3,
+      "name": {
+        "local": "صبراتة",
+        "en": "Sabratah",
+        "slug": "sabratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215065",
+        "level": 3,
+        "name": {
+          "local": "صبراتة",
+          "en": "Sabratah",
+          "slug": "sabratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.715",
+      "lon": "12.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215065_al-khatatiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الخطاطية",
+      "en": "Al khatatiyah",
+      "slug": "al-khatatiyah"
+    },
+    "code": {
+      "id": "LY0215065_al-khatatiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215065",
+      "level": 3,
+      "name": {
+        "local": "صبراتة",
+        "en": "Sabratah",
+        "slug": "sabratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215065",
+        "level": 3,
+        "name": {
+          "local": "صبراتة",
+          "en": "Sabratah",
+          "slug": "sabratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.757",
+      "lon": "12.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215065_al-wadi",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الوادي",
+      "en": "Al wadi",
+      "slug": "al-wadi"
+    },
+    "code": {
+      "id": "LY0215065_al-wadi",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215065",
+      "level": 3,
+      "name": {
+        "local": "صبراتة",
+        "en": "Sabratah",
+        "slug": "sabratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215065",
+        "level": 3,
+        "name": {
+          "local": "صبراتة",
+          "en": "Sabratah",
+          "slug": "sabratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.807",
+      "lon": "12.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215065_annahdha",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "النهضة",
+      "en": "Annahdha",
+      "slug": "annahdha"
+    },
+    "code": {
+      "id": "LY0215065_annahdha",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215065",
+      "level": 3,
+      "name": {
+        "local": "صبراتة",
+        "en": "Sabratah",
+        "slug": "sabratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215065",
+        "level": 3,
+        "name": {
+          "local": "صبراتة",
+          "en": "Sabratah",
+          "slug": "sabratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.862",
+      "lon": "13.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215065_assuk-sabratah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "السوق  / صبراتة",
+      "en": "Assuk / sabratah",
+      "slug": "assuk-sabratah"
+    },
+    "code": {
+      "id": "LY0215065_assuk-sabratah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215065",
+      "level": 3,
+      "name": {
+        "local": "صبراتة",
+        "en": "Sabratah",
+        "slug": "sabratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215065",
+        "level": 3,
+        "name": {
+          "local": "صبراتة",
+          "en": "Sabratah",
+          "slug": "sabratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.755",
+      "lon": "12.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215065_dahman-al-sharkiyah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "دحمان الشرقية",
+      "en": "Dahman al sharkiyah",
+      "slug": "dahman-al-sharkiyah"
+    },
+    "code": {
+      "id": "LY0215065_dahman-al-sharkiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215065",
+      "level": 3,
+      "name": {
+        "local": "صبراتة",
+        "en": "Sabratah",
+        "slug": "sabratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215065",
+        "level": 3,
+        "name": {
+          "local": "صبراتة",
+          "en": "Sabratah",
+          "slug": "sabratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.792",
+      "lon": "12.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215065_dahman-al-wasat",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "دحمان الوسط",
+      "en": "Dahman Al wasat",
+      "slug": "dahman-al-wasat"
+    },
+    "code": {
+      "id": "LY0215065_dahman-al-wasat",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215065",
+      "level": 3,
+      "name": {
+        "local": "صبراتة",
+        "en": "Sabratah",
+        "slug": "sabratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215065",
+        "level": 3,
+        "name": {
+          "local": "صبراتة",
+          "en": "Sabratah",
+          "slug": "sabratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.786",
+      "lon": "12.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215065_kalil",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "قاليل",
+      "en": "Kalil",
+      "slug": "kalil"
+    },
+    "code": {
+      "id": "LY0215065_kalil",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215065",
+      "level": 3,
+      "name": {
+        "local": "صبراتة",
+        "en": "Sabratah",
+        "slug": "sabratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215065",
+        "level": 3,
+        "name": {
+          "local": "صبراتة",
+          "en": "Sabratah",
+          "slug": "sabratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.754",
+      "lon": "12.526"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215065_rass-al-dayun",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "راس الدايون",
+      "en": "Rass al dayun",
+      "slug": "rass-al-dayun"
+    },
+    "code": {
+      "id": "LY0215065_rass-al-dayun",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215065",
+      "level": 3,
+      "name": {
+        "local": "صبراتة",
+        "en": "Sabratah",
+        "slug": "sabratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215065",
+        "level": 3,
+        "name": {
+          "local": "صبراتة",
+          "en": "Sabratah",
+          "slug": "sabratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.792",
+      "lon": "12.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215065_sabratah-al-madina",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "صبراتة المدينة",
+      "en": "Sabratah Al madina",
+      "slug": "sabratah-al-madina"
+    },
+    "code": {
+      "id": "LY0215065_sabratah-al-madina",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215065",
+      "level": 3,
+      "name": {
+        "local": "صبراتة",
+        "en": "Sabratah",
+        "slug": "sabratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215065",
+        "level": 3,
+        "name": {
+          "local": "صبراتة",
+          "en": "Sabratah",
+          "slug": "sabratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.788",
+      "lon": "12.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215065_sidi-maaruf",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "سيدي معروف",
+      "en": "Sidi maaruf",
+      "slug": "sidi-maaruf"
+    },
+    "code": {
+      "id": "LY0215065_sidi-maaruf",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215065",
+      "level": 3,
+      "name": {
+        "local": "صبراتة",
+        "en": "Sabratah",
+        "slug": "sabratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215065",
+        "level": 3,
+        "name": {
+          "local": "صبراتة",
+          "en": "Sabratah",
+          "slug": "sabratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.792",
+      "lon": "12.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0215065_tlil",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "تليل",
+      "en": "Tlil",
+      "slug": "tlil"
+    },
+    "code": {
+      "id": "LY0215065_tlil",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0215065",
+      "level": 3,
+      "name": {
+        "local": "صبراتة",
+        "en": "Sabratah",
+        "slug": "sabratah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0215",
+        "level": 2,
+        "name": {
+          "local": "زوارة",
+          "en": "Zwara",
+          "slug": "zwara-ly0215"
+        }
+      },
+      {
+        "id": "LY0215065",
+        "level": 3,
+        "name": {
+          "local": "صبراتة",
+          "en": "Sabratah",
+          "slug": "sabratah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "32.815",
+      "lon": "12.401"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

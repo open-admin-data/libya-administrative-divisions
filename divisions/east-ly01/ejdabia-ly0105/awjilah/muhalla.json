@@ -1,0 +1,254 @@
+[
+  {
+    "id": "LY0105019_abdullah-bin-sarah",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "عبد الله بن سراح",
+      "en": "Abdullah bin Sarah",
+      "slug": "abdullah-bin-sarah"
+    },
+    "code": {
+      "id": "LY0105019_abdullah-bin-sarah",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105019",
+      "level": 3,
+      "name": {
+        "local": "أوجلة",
+        "en": "Awjilah",
+        "slug": "awjilah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105019",
+        "level": 3,
+        "name": {
+          "local": "أوجلة",
+          "en": "Awjilah",
+          "slug": "awjilah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.14",
+      "lon": "21.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105019_buatas",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "بوعطـــاس",
+      "en": "Buatas",
+      "slug": "buatas"
+    },
+    "code": {
+      "id": "LY0105019_buatas",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105019",
+      "level": 3,
+      "name": {
+        "local": "أوجلة",
+        "en": "Awjilah",
+        "slug": "awjilah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105019",
+        "level": 3,
+        "name": {
+          "local": "أوجلة",
+          "en": "Awjilah",
+          "slug": "awjilah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.173",
+      "lon": "21.321"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105019_el-bled",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "البـــــلاد",
+      "en": "El Bled",
+      "slug": "el-bled"
+    },
+    "code": {
+      "id": "LY0105019_el-bled",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105019",
+      "level": 3,
+      "name": {
+        "local": "أوجلة",
+        "en": "Awjilah",
+        "slug": "awjilah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105019",
+        "level": 3,
+        "name": {
+          "local": "أوجلة",
+          "en": "Awjilah",
+          "slug": "awjilah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.14",
+      "lon": "21.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0105019_sawani",
+    "level": 4,
+    "level_name": {
+      "local": "محلة",
+      "en": "Muhalla"
+    },
+    "name": {
+      "local": "الســــواني",
+      "en": "Sawani",
+      "slug": "sawani"
+    },
+    "code": {
+      "id": "LY0105019_sawani",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0105019",
+      "level": 3,
+      "name": {
+        "local": "أوجلة",
+        "en": "Awjilah",
+        "slug": "awjilah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY01",
+        "level": 1,
+        "name": {
+          "local": "الشرق",
+          "en": "East",
+          "slug": "east-ly01"
+        }
+      },
+      {
+        "id": "LY0105",
+        "level": 2,
+        "name": {
+          "local": "اجدابيا",
+          "en": "Ejdabia",
+          "slug": "ejdabia-ly0105"
+        }
+      },
+      {
+        "id": "LY0105019",
+        "level": 3,
+        "name": {
+          "local": "أوجلة",
+          "en": "Awjilah",
+          "slug": "awjilah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "29.161",
+      "lon": "21.294"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

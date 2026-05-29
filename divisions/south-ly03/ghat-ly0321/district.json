@@ -1,0 +1,48 @@
+{
+  "id": "LY0321",
+  "level": 2,
+  "level_name": {
+    "local": "شعبية",
+    "en": "District"
+  },
+  "name": {
+    "local": "غات",
+    "en": "Ghat",
+    "slug": "ghat-ly0321"
+  },
+  "code": {
+    "id": "LY0321",
+    "iso": null
+  },
+  "parent": {
+    "id": "LY03",
+    "level": 1,
+    "name": {
+      "local": "الجنوب",
+      "en": "South",
+      "slug": "south-ly03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LY03",
+      "level": 1,
+      "name": {
+        "local": "الجنوب",
+        "en": "South",
+        "slug": "south-ly03"
+      }
+    }
+  ],
+  "children_count": {
+    "baladiya": 1,
+    "muhalla": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "26.037",
+    "lon": "10.416"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "LY0208026",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "خليج السدرة",
+      "en": "As Sidr",
+      "slug": "as-sidr"
+    },
+    "code": {
+      "id": "LY0208026",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208",
+      "level": 2,
+      "name": {
+        "local": "سرت",
+        "en": "Sirt",
+        "slug": "sirt-ly0208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "30.632",
+      "lon": "18.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208027",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "هراوة",
+      "en": "Harawa",
+      "slug": "harawa"
+    },
+    "code": {
+      "id": "LY0208027",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208",
+      "level": 2,
+      "name": {
+        "local": "سرت",
+        "en": "Sirt",
+        "slug": "sirt-ly0208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.054",
+      "lon": "17.28"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LY0208028",
+    "level": 3,
+    "level_name": {
+      "local": "بلدية",
+      "en": "Baladiya"
+    },
+    "name": {
+      "local": "سرت",
+      "en": "Sirte",
+      "slug": "sirte"
+    },
+    "code": {
+      "id": "LY0208028",
+      "iso": null
+    },
+    "parent": {
+      "id": "LY0208",
+      "level": 2,
+      "name": {
+        "local": "سرت",
+        "en": "Sirt",
+        "slug": "sirt-ly0208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LY02",
+        "level": 1,
+        "name": {
+          "local": "الغرب",
+          "en": "West",
+          "slug": "west-ly02"
+        }
+      },
+      {
+        "id": "LY0208",
+        "level": 2,
+        "name": {
+          "local": "سرت",
+          "en": "Sirt",
+          "slug": "sirt-ly0208"
+        }
+      }
+    ],
+    "children_count": {
+      "muhalla": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "31.205",
+      "lon": "16.589"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]
