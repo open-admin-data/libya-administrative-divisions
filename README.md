@@ -13,7 +13,7 @@
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-05-29 |
+| Last Updated | 2026-06-01 |
 | Website | [openadmindata.org/ly](https://openadmindata.org/ly/) |
 | API | [openadmindata.org/api/ly](https://openadmindata.org/api/ly/) |
 

@@ -28,7 +28,11 @@
       "lon": "22.084"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ly/regions/east-ly01/",
+      "api": "https://openadmindata.org/api/ly/"
+    }
   },
   {
     "id": "LY02",
@@ -59,7 +63,11 @@
       "lon": "14.155"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ly/regions/west-ly02/",
+      "api": "https://openadmindata.org/api/ly/"
+    }
   },
   {
     "id": "LY03",
@@ -90,6 +98,10 @@
       "lon": "14.374"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ly/regions/south-ly03/",
+      "api": "https://openadmindata.org/api/ly/"
+    }
   }
 ]

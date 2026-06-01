@@ -3,7 +3,7 @@
 > 6 districts, 15 baladiyas, 137 muhallas
 > Code: LY03
 > Coordinates: 25.95, 14.374
-> Last updated: 2026-05-29. License: CC-BY-4.0.
+> Last updated: 2026-06-01. License: CC-BY-4.0.
 
 ## Districts
 
